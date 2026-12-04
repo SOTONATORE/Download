@@ -298,6 +298,7 @@ def test_run_custom_offer_filter(capsys, run_env, missing_file):
                               "--max-price-per-hour", "0.6",
                               "--min-reliability", "0.9",
                               "--min-inet-mbps", "1500",
+                              "--min-inet-up-mbps", "200",
                               "--max-inet-price-per-tb", "3.0"))
     assert code == 0
     _, kwargs = run_env.calls[0]
@@ -308,6 +309,7 @@ def test_run_custom_offer_filter(capsys, run_env, missing_file):
     assert f.max_price == 0.6
     assert f.min_reliability == 0.9
     assert f.min_inet_mbps == 1500.0
+    assert f.min_inet_up_mbps == 200.0
     assert f.max_inet_price_per_tb == 3.0
 
 

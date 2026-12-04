@@ -11,6 +11,10 @@ on:
           - "partial_i2v"
           - "photo_only"
         default: "partial_i2v"
+      total_video_percent:
+        description: "Общая доля I2V-видео от длительности ролика, % (0–100)"
+        type: number
+        default: 20
       intro_minutes:
         description: "Длина вступления для I2V, минут (по умолчанию 3)"
         type: number
@@ -19,18 +23,22 @@ on:
         description: "Доля I2V-видео во вступлении, % (0–100)"
         type: number
         default: 70
-      after_intro_video_percent:
-        description: "Доля I2V-видео после вступления, % (0–100)"
+      after_half_video_percent:
+        description: "Доля I2V-видео после 50% ролика, % (0–100)"
         type: number
-        default: 10
+        default: 5
       min_anim_sec:
         description: "Минимальная длительность сегмента для I2V-анимации, секунд"
         type: number
-        default: 2.0
+        default: 2.5
       srt_path:
         description: "Путь к файлу SRT"
         type: string
         default: "final.srt"
+      cues_path:
+        description: "Путь к montage_cues.json (в корне рядом с final.srt); none = не использовать"
+        type: string
+        default: "montage_cues.json"
       limit_clips:
         description: "0 = все сегменты SRT; N > 0 = первые N сегментов по возрастанию номера (пробный прогон)"
         type: string
@@ -95,9 +103,13 @@ on:
         type: string
         default: "0.90"
       min_inet_mbps:
-        description: "Минимальная скорость интернета карты для отбора предложений, Мбит/с"
+        description: "Минимальная скорость скачивания карты для отбора предложений, Мбит/с"
         type: string
         default: "500"
+      min_inet_up_mbps:
+        description: "Минимальная скорость выгрузки карты для отбора предложений, Мбит/с"
+        type: string
+        default: "150"
       max_inet_price_per_tb:
         description: "Максимальная цена трафика карты (USD за ТБ, загрузка и выгрузка)"
         type: string
@@ -112,7 +124,7 @@ on:
       disk_gb:
         description: "Размер диска карты Vast.ai, ГБ"
         type: number
-        default: 100
+        default: 60
       silent_host_timeout_min:
         description: "Таймаут первого ответа хоста, минут"
         type: number
@@ -180,16 +192,28 @@ jobs:
         if: steps.lang_need.outputs.needed == 'true'
         run: pip install -r Generate/requirements-lang.txt
 
-      - name: Preflight check
+      - name: Optimize SRT
         env:
           SRT_PATH: ${{ inputs.srt_path }}
+        run: |
+          opt_srt="$RUNNER_TEMP/final_optimized.srt"
+          art_dir="$RUNNER_TEMP/generate-artifact"
+          mkdir -p "$art_dir"
+          python -m Generate.core.srt_optimizer "$SRT_PATH" "$opt_srt" --min-sec 2.5 --max-sec 5.0
+          cp "$opt_srt" "$art_dir/final_optimized.srt"
+          echo "OPT_SRT_PATH=$opt_srt" >> "$GITHUB_ENV"
+
+      - name: Preflight check
+        env:
           MODE: ${{ inputs.mode }}
+          TOTAL_VIDEO_PERCENT: ${{ inputs.total_video_percent }}
           INTRO_MINUTES: ${{ inputs.intro_minutes }}
           INTRO_VIDEO_PERCENT: ${{ inputs.intro_video_percent }}
-          AFTER_INTRO_VIDEO_PERCENT: ${{ inputs.after_intro_video_percent }}
+          AFTER_HALF_VIDEO_PERCENT: ${{ inputs.after_half_video_percent }}
           MIN_ANIM_SEC: ${{ inputs.min_anim_sec }}
           PHOTO_PROFILE: ${{ env.PHOTO_PROFILE }}
           TEXT_MODEL: ${{ inputs.text_model }}
+          CUES_PATH: ${{ inputs.cues_path }}
           OPENROUTER1: ${{ secrets.OPENROUTER1 }}
           OPENROUTER2: ${{ secrets.OPENROUTER2 }}
           OPENROUTER3: ${{ secrets.OPENROUTER3 }}
@@ -202,17 +226,19 @@ jobs:
           OPENROUTER10: ${{ secrets.OPENROUTER10 }}
         run: |
           args=(
-            --srt "$SRT_PATH"
+            --srt "$OPT_SRT_PATH"
             --missing "missing.txt"
+            --cues "$CUES_PATH"
             --photo-profile "$PHOTO_PROFILE"
             --text-model "$TEXT_MODEL"
           )
           if [ "$MODE" = "partial_i2v" ]; then
             args+=(
               --i2v-mode
+              --total-video-percent "$TOTAL_VIDEO_PERCENT"
               --intro-minutes "$INTRO_MINUTES"
               --intro-video-percent "$INTRO_VIDEO_PERCENT"
-              --after-intro-video-percent "$AFTER_INTRO_VIDEO_PERCENT"
+              --after-half-video-percent "$AFTER_HALF_VIDEO_PERCENT"
               --min-anim-sec "$MIN_ANIM_SEC"
             )
           fi
@@ -260,11 +286,12 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           MODE: ${{ inputs.mode }}
+          TOTAL_VIDEO_PERCENT: ${{ inputs.total_video_percent }}
           INTRO_MINUTES: ${{ inputs.intro_minutes }}
           INTRO_VIDEO_PERCENT: ${{ inputs.intro_video_percent }}
-          AFTER_INTRO_VIDEO_PERCENT: ${{ inputs.after_intro_video_percent }}
+          AFTER_HALF_VIDEO_PERCENT: ${{ inputs.after_half_video_percent }}
           MIN_ANIM_SEC: ${{ inputs.min_anim_sec }}
-          SRT_PATH: ${{ inputs.srt_path }}
+          CUES_PATH: ${{ inputs.cues_path }}
           LIMIT_CLIPS: ${{ inputs.limit_clips }}
           RELEASE_TAG: ${{ inputs.release_tag }}
           MAX_CARDS: ${{ inputs.max_cards }}
@@ -279,6 +306,7 @@ jobs:
           MAX_PRICE: ${{ inputs.max_price_per_hour }}
           MIN_RELIABILITY: ${{ inputs.min_reliability }}
           MIN_INET: ${{ inputs.min_inet_mbps }}
+          MIN_INET_UP: ${{ inputs.min_inet_up_mbps }}
           MAX_INET_PRICE: ${{ inputs.max_inet_price_per_tb }}
           RENTAL_TYPE: ${{ inputs.rental_type }}
           WORKER_BUILD: ${{ github.sha }}
@@ -293,8 +321,9 @@ jobs:
           mkdir -p "$(dirname "$HB_PATH")" "$ART_DIR"
 
           args=(
-            --srt "$SRT_PATH"
+            --srt "$OPT_SRT_PATH"
             --missing "missing.txt"
+            --cues "$CUES_PATH"
             --limit-clips "$LIMIT_CLIPS"
             --max-cards "$MAX_CARDS"
             --budget-limit "$BUDGET_LIMIT"
@@ -308,6 +337,7 @@ jobs:
             --max-price-per-hour "$MAX_PRICE"
             --min-reliability "$MIN_RELIABILITY"
             --min-inet-mbps "$MIN_INET"
+            --min-inet-up-mbps "$MIN_INET_UP"
             --max-inet-price-per-tb "$MAX_INET_PRICE"
             --rental-type "$RENTAL_TYPE"
             --disk-gb "$DISK_GB"
@@ -322,9 +352,10 @@ jobs:
           if [ "$MODE" = "partial_i2v" ]; then
             args+=(
               --i2v-mode
+              --total-video-percent "$TOTAL_VIDEO_PERCENT"
               --intro-minutes "$INTRO_MINUTES"
               --intro-video-percent "$INTRO_VIDEO_PERCENT"
-              --after-intro-video-percent "$AFTER_INTRO_VIDEO_PERCENT"
+              --after-half-video-percent "$AFTER_HALF_VIDEO_PERCENT"
               --min-anim-sec "$MIN_ANIM_SEC"
             )
           fi
@@ -472,7 +503,7 @@ jobs:
         run: |
           args=(
             --repo "$REPO"
-            --srt "$SRT_PATH"
+            --srt "${OPT_SRT_PATH:-$SRT_PATH}"
             --model-profile "$MODEL_PROFILE"
             --run-id "$RUN_ID"
           )

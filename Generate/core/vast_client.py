@@ -388,6 +388,7 @@ class OfferFilter:
     max_price: float = 1.00
     min_reliability: float = 0.95
     min_inet_mbps: float = 800.0
+    min_inet_up_mbps: float = 0.0
     # по умолчанию обычная аренда (как rental_type в config.default.yaml); прерываемая — только явно
     interruptible: bool = False
     verified: bool = False
@@ -700,6 +701,8 @@ class VastClient:
         }
         if f.min_price > 0:
             q["dph_total"]["gte"] = f.min_price
+        if f.min_inet_up_mbps > 0:
+            q["inet_up"] = {"gte": f.min_inet_up_mbps}
         if f.verified:
             q["verified"] = {"eq": True}
         if f.min_vram_gb > 0:
@@ -753,7 +756,7 @@ class VastClient:
             )
         if not 0.0 <= filters.min_reliability <= 1.0:
             raise VastInputError("Неверный фильтр: min_reliability должен быть от 0 до 1")
-        if filters.min_inet_mbps < 0 or filters.min_vram_gb < 0:
+        if filters.min_inet_mbps < 0 or filters.min_inet_up_mbps < 0 or filters.min_vram_gb < 0:
             raise VastInputError("Неверный фильтр: отрицательные значения не допускаются")
         if not filters.max_inet_price_per_tb > 0:
             raise VastInputError("Неверный фильтр: max_inet_price_per_tb должен быть больше нуля")
@@ -807,6 +810,8 @@ class VastClient:
         if offer.reliability < filters.min_reliability:
             return "reliability", None
         if offer.inet_down_mbps < filters.min_inet_mbps:
+            return "network", None
+        if filters.min_inet_up_mbps > 0 and offer.inet_up_mbps < filters.min_inet_up_mbps:
             return "network", None
         if offer.vram_gb < filters.min_vram_gb:
             return "vram", None

@@ -19,7 +19,7 @@ from Generate.core.gemini_prompts import GeminiError, PromptConfig, generate_pro
 from Generate.core.srt_parser import Segment
 
 GEN = pathlib.Path(__file__).resolve().parents[1]
-NICHE = GEN / "Nishes" / "cartoon_photos"
+NICHE = GEN / "Nishes" / "cartoon"
 MODELS = GEN / "model_profiles" / "models"
 MARK = "SECRET-RAW-MARKER"
 GOOD = "A wide shot of a quiet street at dawn, a baker lifts a tray."
@@ -30,15 +30,15 @@ SEGMENTS = [
 ]
 
 # sha256 и длина системной инструкции до правки (старый код, профиль без refs; значения из test_rules_values.py)
-LTX_SHA256 = "50391333ebd2262acbd02c9a50cbb8d6f8e078d8371dc24eb9559c364edeaeb1"
-LTX_BYTES = 19940
-ZIM_SHA256 = "9a894f59b81b712a6f4aa87a8f4cf8f03ce95937525b4bd84527fc43ed2fe21e"
-ZIM_BYTES = 6735
+LTX_SHA256 = "c2c22f67e35f4ebba736cfe3b93555d33b65d93d1edd3fc9f50316c434439dbb"
+LTX_BYTES = 21778
+ZIM_SHA256 = "8d73370aa6d2a4cfc3f2a3a75775dd795f8b9942bc779ddab150eec649f687e0"
+ZIM_BYTES = 7249
 # то же до правки, но с включёнными refs без allowed_refs (старый текст блока «# Reference images»)
-LTX_REFS_OLD_SHA256 = "35f2e52254710dce665c56cbfca4b8b5024390fe20e2ce16f785c21252d525ca"
-LTX_REFS_OLD_BYTES = 20409
-ZIM_REFS_OLD_SHA256 = "a208d1c2b8f9fbfafb6cdcc197c9e4e4e73df0b86722583fb4aa7fbd4d7afac0"
-ZIM_REFS_OLD_BYTES = 7204
+LTX_REFS_OLD_SHA256 = "3878d8a97c5a215d57c9451d14423f5e59b9ccc9981331fe0586bdd246fe9889"
+LTX_REFS_OLD_BYTES = 22247
+ZIM_REFS_OLD_SHA256 = "ae5d0b100d96d32c1242d37c6553af2a2b8477f62d8265425526e09bd398b95a"
+ZIM_REFS_OLD_BYTES = 7718
 
 
 @pytest.fixture(autouse=True)
@@ -50,7 +50,7 @@ def no_network(monkeypatch):
 
 def _allowed_instruction(tmp_path) -> str:
     """Русский: системная инструкция для синтетического профиля в tmp_path (refs_enabled: true, свой allowed_refs).
-    Профиль cartoon_photos здесь не читается: в нём нет allowed_refs, и его текст дал бы ветку «без allowed_refs»."""
+    Профиль cartoon здесь не читается: в нём нет allowed_refs, и его текст дал бы ветку «без allowed_refs»."""
     prof = tmp_path / "refs_allowed"
     prof.mkdir()
     (prof / "profile.yaml").write_text(

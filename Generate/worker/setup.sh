@@ -11,12 +11,16 @@ if [ -z "${COMFY_DIR}" ]; then
 fi
 REPO_DIR="${REPO_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
 # Профиль модели и его список весов лежат в model_profiles/models/<MODEL_PROFILE>/ (weights.json, profile.yaml).
-# Если там папки нет, берётся папка режима Nishes/<MODEL_PROFILE>/ (тот же порядок, что core/config_loader.profile_dir).
+# Если там папки нет, берётся папка режима Nishes/<MODEL_PROFILE>/, а для суффикса _i2v — Nishes/<ниша>/i2v/ (тот же порядок, что core/config_loader.profile_dir).
 # Читает их core/weights_plan.py: новая модель = новая папка, без правок этого файла. По умолчанию ltx25.
 PROFILE_NAME="${MODEL_PROFILE:-ltx25}"
 PROFILE_DIR="${REPO_DIR}/model_profiles/models/${PROFILE_NAME}"
-if [ ! -d "${PROFILE_DIR}" ] && [ -d "${REPO_DIR}/Nishes/${PROFILE_NAME}" ]; then
-    PROFILE_DIR="${REPO_DIR}/Nishes/${PROFILE_NAME}"
+if [ ! -d "${PROFILE_DIR}" ]; then
+    if [ -d "${REPO_DIR}/Nishes/${PROFILE_NAME}" ]; then
+        PROFILE_DIR="${REPO_DIR}/Nishes/${PROFILE_NAME}"
+    elif [[ "${PROFILE_NAME}" == *_i2v ]] && [ "${#PROFILE_NAME}" -gt 4 ] && [ -d "${REPO_DIR}/Nishes/${PROFILE_NAME%_i2v}/i2v" ]; then
+        PROFILE_DIR="${REPO_DIR}/Nishes/${PROFILE_NAME%_i2v}/i2v"
+    fi
 fi
 META="$(python3 "${REPO_DIR}/core/weights_plan.py" meta "${PROFILE_DIR}")" || { echo "[setup] ОШИБКА: профиль модели не читается: ${PROFILE_DIR} (код 1)."; exit 1; }
 # Проверка описания весов профиля (META из weights_plan.py meta): ровно три строки, значения по форме.
@@ -169,6 +173,13 @@ restart_comfy() {
         log "Перезапуск ComfyUI: ОШИБКА: COMFYUI_ARGS пуст, ComfyUI не запущен заново."
         return 1
     fi
+    local attn_str
+    local -a ATTN_ARGS=()
+    attn_str="$(comfy_attention_args "${1:-1}")"
+    if [ -n "${attn_str}" ]; then
+        read -r -a ATTN_ARGS <<< "${attn_str}"
+        ARGS+=("${ATTN_ARGS[@]}")
+    fi
     # Тот же способ, что в bootstrap.sh шаг 4б: cd в отдельном процессе шелла, вывод дописывается в лог
     (
         cd "${COMFY_DIR}" || exit 1
@@ -259,6 +270,43 @@ else
     log "ComfyUI пока не отвечает: он запущен на шаге 4б bootstrap и грузится параллельно с весами."
 fi
 
+# --- 2б. Проверка реальной скорости диска (256 МБ, запись >= 400 МБ/с, чтение >= 1000 МБ/с) ---
+MIN_DISK_WRITE_MBPS="${MIN_DISK_WRITE_MBPS:-400}"
+MIN_DISK_READ_MBPS="${MIN_DISK_READ_MBPS:-1000}"
+_parse_dd_mbps() {
+    python3 -c '
+import re, sys
+txt = sys.stdin.read()
+m = re.search(r"([\d.]+)\s*(GB|MB|kB|B)/s", txt)
+if not m:
+    print("0")
+    sys.exit(0)
+val, unit = float(m.group(1)), m.group(2)
+mult = {"GB": 1000.0, "MB": 1.0, "kB": 0.001, "B": 1e-6}[unit]
+print(f"{val * mult:.1f}")
+'
+}
+check_disk_speed() {
+    local bench_file="${COMFY_MODELS_DIR}/._disk_bench_$$.tmp"
+    mkdir -p "${COMFY_MODELS_DIR}"
+    local w_out r_out w_mbps r_mbps
+    w_out="$(dd if=/dev/zero of="${bench_file}" bs=1M count=256 oflag=direct 2>&1)" || \
+        w_out="$(dd if=/dev/zero of="${bench_file}" bs=1M count=256 conv=fdatasync 2>&1)" || true
+    w_mbps="$(printf '%s\n' "${w_out}" | _parse_dd_mbps)"
+    r_out="$(dd if="${bench_file}" of=/dev/null bs=1M iflag=direct 2>&1)" || \
+        r_out="$(dd if="${bench_file}" of=/dev/null bs=1M 2>&1)" || true
+    r_mbps="$(printf '%s\n' "${r_out}" | _parse_dd_mbps)"
+    rm -f "${bench_file}"
+    log "[setup] Скорость диска: запись ${w_mbps} MB/s (мин ${MIN_DISK_WRITE_MBPS}), чтение ${r_mbps} MB/s (мин ${MIN_DISK_READ_MBPS})."
+    python3 -c "import sys; sys.exit(0 if float('${w_mbps}') >= float('${MIN_DISK_WRITE_MBPS}') and float('${r_mbps}') >= float('${MIN_DISK_READ_MBPS}') else 1)"
+}
+if ! check_disk_speed; then
+    log "ОШИБКА: скорость диска ниже порога (запись >= ${MIN_DISK_WRITE_MBPS} MB/s, чтение >= ${MIN_DISK_READ_MBPS} MB/s)."
+    printf '%s\n' "disk_speed_low" > "${WORKER_FAIL_FILE}" 2>/dev/null || true
+    wait "${SERVER_PID}"
+    exit $?
+fi
+
 # --- 3. Загрузка файлов модели: список из weights.json профиля (через weights_plan.py files), файлы параллельно ---
 log "Запускаю параллельную загрузку весов: ${MODEL_FILES_TOTAL} файлов."
 # Строки: подкаталог, имя, путь в репо HF (пусто для LTX), базовый URL, разделитель TAB.
@@ -280,6 +328,18 @@ fi
 if [ "${ROWS_OK}" != 1 ]; then
     echo "[setup] ОШИБКА: список весов профиля некорректен: ${PROFILE_DIR} (код 1)."
     exit 1
+fi
+# Условная установка ComfyUI-GGUF + патч gemma4 до скачивания весов (fail-fast за ~5 с)
+# shellcheck source=install_gguf.sh
+. "${REPO_DIR}/worker/install_gguf.sh"
+if ! install_gguf_if_needed "${ROWS}"; then
+    log "ОШИБКА: не удалось установить ComfyUI-GGUF / патч gemma4."
+    printf '%s\n' "gguf_install_failed" > "${WORKER_FAIL_FILE}" 2>/dev/null || true
+    wait "${SERVER_PID}"
+    exit $?
+fi
+if printf '%s\n' "${ROWS}" | grep -q '\.gguf'; then
+    COMFY_UP_EARLY=1
 fi
 while IFS= read -r line; do
     sub="${line%%$'\t'*}"; rest="${line#*$'\t'}"
@@ -335,6 +395,7 @@ log "Веса перед ожиданием ComfyUI: все файлы на ме
 log "Ожидаю готовности ComfyUI на порту 18188 (до ${COMFY_TIMEOUT_SEC} сек)..."
 ELAPSED=0
 READY=0
+ATTN_ATTEMPT=1
 while [ "${ELAPSED}" -lt "${COMFY_TIMEOUT_SEC}" ]; do
     if curl -sf -o /dev/null "${COMFY_READY_URL}"; then
         READY=1
@@ -343,6 +404,12 @@ while [ "${ELAPSED}" -lt "${COMFY_TIMEOUT_SEC}" ]; do
     if ! kill -0 "${SERVER_PID}" 2>/dev/null; then
         log "ОШИБКА: процесс сервера воркера неожиданно завершился."
         exit 1
+    fi
+    comfy_pid="$(cat "${COMFY_PID_FILE}" 2>/dev/null || true)"
+    if [ -n "${comfy_pid}" ] && ! kill -0 "${comfy_pid}" 2>/dev/null && [ "${ATTN_ATTEMPT}" -lt 3 ]; then
+        ATTN_ATTEMPT=$((ATTN_ATTEMPT + 1))
+        log "ComfyUI завершился, пробую fallback attention (попытка ${ATTN_ATTEMPT})..."
+        restart_comfy "${ATTN_ATTEMPT}" || true
     fi
     sleep "${COMFY_POLL_SEC}"
     ELAPSED=$((ELAPSED + COMFY_POLL_SEC))

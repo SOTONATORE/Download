@@ -295,15 +295,26 @@ while :; do
 done
 log "Шаг 3: все файлы нового профиля на месте, размеры совпадают."
 
+# Условная установка ComfyUI-GGUF + патч gemma4, если в профиле есть .gguf
+# shellcheck source=install_gguf.sh
+. "${REPO_DIR}/worker/install_gguf.sh"
+PYTHON_BIN="${COMFY_PYTHON}" install_gguf_if_needed "${NEW_ROWS}" || exit 1
+
 # --- S4 запуск ComfyUI с повторами (та же команда, что bootstrap.sh шаг 4б) ---
 READY=0
 ATTEMPT=0
 while [ "${ATTEMPT}" -lt "${COMFY_START_ATTEMPTS_MAX}" ]; do
     ATTEMPT=$((ATTEMPT + 1))
-    log "Шаг 4: запуск ComfyUI, попытка ${ATTEMPT} из ${COMFY_START_ATTEMPTS_MAX}."
+    ATTN_STR="$(comfy_attention_args "${ATTEMPT}")"
+    RUN_ARGS=("${ARGS[@]}")
+    if [ -n "${ATTN_STR}" ]; then
+        read -r -a ATTN_ARGS <<< "${ATTN_STR}"
+        RUN_ARGS+=("${ATTN_ARGS[@]}")
+    fi
+    log "Шаг 4: запуск ComfyUI, попытка ${ATTEMPT} из ${COMFY_START_ATTEMPTS_MAX} (attention: ${ATTN_STR:-default SDPA})."
     (
         cd "${COMFY_DIR}" || exit 1
-        nohup "${COMFY_PYTHON}" main.py "${ARGS[@]}" >> "${COMFY_LOG_FILE}" 2>&1 &
+        nohup "${COMFY_PYTHON}" main.py "${RUN_ARGS[@]}" >> "${COMFY_LOG_FILE}" 2>&1 &
         printf '%s\n' "$!" > "${COMFY_PID_FILE}"
     )
     rc=$?

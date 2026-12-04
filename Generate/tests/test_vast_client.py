@@ -985,3 +985,19 @@ def test_search_summary_line_carries_console_flag(key, caplog):
     recs = [r for r in caplog.records if "Поиск предложений Vast" in r.getMessage()]
     assert len(recs) == 1
     assert all(getattr(recs[0], k, None) == v for k, v in vc._console_extra().items())
+
+
+def test_min_inet_up_mbps_query_and_filter(key):
+    assert "inet_up" not in vc.VastClient._build_query(OfferFilter())
+    assert vc.VastClient._build_query(OfferFilter(min_inet_up_mbps=150.0))["inet_up"] == {"gte": 150.0}
+
+    low = bundle(1)
+    low["inet_up"] = 149.9
+    ok = bundle(2)
+    ok["inet_up"] = 150.0
+    c = make(lambda r: httpx.Response(200, json={"offers": [low, ok]}))
+    offers = c.search_offers(OfferFilter(min_inet_up_mbps=150.0))
+    assert [o.offer_id for o in offers] == [2]
+
+    with pytest.raises(vc.VastInputError):
+        c.search_offers(OfferFilter(min_inet_up_mbps=-1.0))

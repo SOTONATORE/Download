@@ -12,15 +12,15 @@ from Generate.core import prompt_check as pc
 from Generate.core.gemini_prompts import GeminiInputError, PromptConfig, RulesValues
 
 GEN = Path(__file__).resolve().parents[1]
-NICHE_DIR = GEN / "Nishes" / "cartoon_photos"
+NICHE_DIR = GEN / "Nishes" / "cartoon"
 LTX_DIR = GEN / "model_profiles" / "models" / "ltx25"
 ZIM_DIR = GEN / "model_profiles" / "models" / "zimage_turbo"
 
 # sha256 и длина системной инструкции до правки (старый код, конфиг по умолчанию, preset none)
-LTX_SHA256 = "50391333ebd2262acbd02c9a50cbb8d6f8e078d8371dc24eb9559c364edeaeb1"
-LTX_BYTES = 19940
-ZIM_SHA256 = "9a894f59b81b712a6f4aa87a8f4cf8f03ce95937525b4bd84527fc43ed2fe21e"
-ZIM_BYTES = 6735
+LTX_SHA256 = "c2c22f67e35f4ebba736cfe3b93555d33b65d93d1edd3fc9f50316c434439dbb"
+LTX_BYTES = 21778
+ZIM_SHA256 = "8d73370aa6d2a4cfc3f2a3a75775dd795f8b9942bc779ddab150eec649f687e0"
+ZIM_BYTES = 7249
 
 
 # (a) нет файла rules.yaml — значения по умолчанию
@@ -39,7 +39,7 @@ def test_unknown_key_fails_with_russian_message_naming_it(tmp_path):
     assert "Ошибка входных данных" in message
 
 
-# (c) значения cartoon_photos: нет удалённых фраз, лимит животных 3
+# (c) значения cartoon: нет удалённых фраз, лимит животных 3
 def test_cartoon_system_instruction_drops_removed_sentences_and_uses_animal_limit_three():
     rules = gp.load_rules(NICHE_DIR / "prompts" / "rules.yaml")
     cfg = PromptConfig(style_file=str(NICHE_DIR / "prompts" / "style.md"), media="image", preset="none",

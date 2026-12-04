@@ -656,7 +656,7 @@ def test_run_labels_show_missing_number_and_run_position(tmp_path, monkeypatch, 
     assert "клип 7 (в запуске 1 из 3): начало" in caplog.text
     assert "клип 7 (в запуске 1 из 3): готов" in caplog.text
     assert "клип 9 (в запуске 3 из 3): готов" in caplog.text
-    assert "готово 3 из 3 клипов (100%)" in caplog.text
+    assert "[видео] готово 3 из 3 (100%)" in caplog.text
 
 
 # ---------------------------------------------------------------------------
@@ -2953,3 +2953,138 @@ def test_cleanup_gives_log_fetch_the_remaining_limit_and_stays_within_it(tmp_pat
     assert fake.request_calls > 1          # бюджет использован: повторы были
     assert elapsed <= orch.ARTIFACT_SAVE_LIMIT_SEC
     assert fake.label_destroyed == [LABEL]   # уборка по метке всё равно выполнена (фейк, поставленный в orc)
+
+
+def _make_switch_orchestrator():
+    """Минимальный оркестратор для модульных тестов _tick_slot и _start_switch."""
+    orc = orch.Orchestrator.__new__(orch.Orchestrator)
+    orc._slots = {}
+    orc._video_queue = orch.deque()
+    orc._photo_queue = orch.deque()
+    orc.video_profile = "video_prof"
+    orc.photo_profile = "photo_prof"
+    orc._oom_stopped = False
+    orc._fail_fast_stopped = False
+    orc._silent_sec = 600.0
+    orc.i2v_mode = False
+    orc._state_lock = threading.RLock()
+    orc._make_monitor = lambda slot, profile: None
+    return orc
+
+
+def test_tick_slot_waits_for_pending_acks_before_switch():
+    """Пока slot.pending_acks > 0, _tick_slot не запускает переключение и не снимает карту."""
+    orc = _make_switch_orchestrator()
+    orc._photo_queue.append(1)
+    slot = orch._CardSlot(
+        index=1, generation=1, instance_id=101, machine_id=10, price=0.5, created=0.0,
+        last_vast_poll=1e9, role="video", state="ready",
+        contacted=True, accepted=True, pending_acks=1,
+    )
+    orc._slots[1] = slot
+
+    started: list[tuple] = []
+    retired: list[tuple] = []
+    orc._start_switch = lambda s, target, now: started.append((s, target, now))
+    orc._retire = lambda s, reason, bad=False: retired.append((s, reason))
+
+    orc._step_slot(slot, 10.0, stopping=False)
+    assert started == []
+    assert retired == []
+
+    slot.pending_acks = 0
+    orc._step_slot(slot, 11.0, stopping=False)
+    assert started == [(slot, "photo", 11.0)]
+    assert retired == []
+
+
+def test_start_switch_409_retries_and_succeeds_on_retry():
+    """При 409 от POST /profile оркестратор повторяет попытку с задержками 15, 30, 60 с и сбрасывает счётчик при 202."""
+    orc = _make_switch_orchestrator()
+    orc._photo_queue.append(1)
+    slot = orch._CardSlot(
+        index=1, generation=1, instance_id=101, machine_id=10, price=0.5, created=0.0,
+        last_vast_poll=1e9, role="video", state="ready",
+        contacted=True, accepted=True,
+    )
+    orc._slots[1] = slot
+
+    calls: list[float] = []
+    responses = [
+        orch._WorkerHttpError(409),
+        orch._WorkerHttpError(409),
+        orch._WorkerHttpError(409),
+        object(),  # 4-й вызов (3-й повтор) -> 202
+    ]
+
+    def fake_call(s, method, path, payload=None):
+        calls.append((method, path))
+        res = responses.pop(0)
+        if isinstance(res, Exception):
+            raise res
+        return res
+
+    retired: list[str] = []
+    orc._call = fake_call
+    orc._retire = lambda s, reason, bad=False: retired.append(reason)
+
+    # Первая попытка -> 409, повтор 1/3 через 15 с
+    orc._step_slot(slot, 100.0, stopping=False)
+    assert len(calls) == 1
+    assert slot.switch_retry_count == 1
+    assert slot.switch_retry_at == 115.0
+    assert retired == []
+
+    # До наступления времени повтора _tick_slot ничего не шлёт
+    orc._step_slot(slot, 114.0, stopping=False)
+    assert len(calls) == 1
+
+    # Повтор 1 -> 409, повтор 2/3 через 30 с
+    orc._step_slot(slot, 115.0, stopping=False)
+    assert len(calls) == 2
+    assert slot.switch_retry_count == 2
+    assert slot.switch_retry_at == 145.0
+
+    # Повтор 2 -> 409, повтор 3/3 через 60 с
+    orc._step_slot(slot, 145.0, stopping=False)
+    assert len(calls) == 3
+    assert slot.switch_retry_count == 3
+    assert slot.switch_retry_at == 205.0
+
+    # Повтор 3 -> 202, переключение началось, счётчики сброшены
+    orc._step_slot(slot, 205.0, stopping=False)
+    assert len(calls) == 4
+    assert slot.state == "switching"
+    assert slot.switch_role == "photo"
+    assert slot.switch_retry_count == 0
+    assert slot.switch_retry_at == 0.0
+    assert slot.switch_retry_target == ""
+    assert retired == []
+
+
+def test_start_switch_409_retires_after_three_retries_exhausted():
+    """После исчерпания 3 повторов (4-й ответ 409) карта снимается с причиной «переключение отклонено»."""
+    orc = _make_switch_orchestrator()
+    orc._photo_queue.append(1)
+    slot = orch._CardSlot(
+        index=1, generation=1, instance_id=101, machine_id=10, price=0.5, created=0.0,
+        last_vast_poll=1e9, role="video", state="ready",
+        contacted=True, accepted=True,
+    )
+    orc._slots[1] = slot
+
+    def always_409(s, method, path, payload=None):
+        raise orch._WorkerHttpError(409)
+
+    retired: list[str] = []
+    orc._call = always_409
+    orc._retire = lambda s, reason, bad=False: retired.append(reason)
+
+    for t in (100.0, 115.0, 145.0):
+        orc._step_slot(slot, t, stopping=False)
+        assert retired == []
+
+    # 4-й 409 -> снятие карты
+    orc._step_slot(slot, 205.0, stopping=False)
+    assert slot.state == "failed"
+    assert retired == ["переключение отклонено"]

@@ -23,6 +23,7 @@ from typing import Any, Callable, Optional, Protocol
 
 try:  # пакетный и «плоский» импорт (как в остальных модулях core)
     from .srt_parser import Segment
+    from .cues_loader import build_batch_cue_guide, format_segment_cue
     from .model_constants import PRESET_NONE, PROFILE_NAME_PATTERN
     from .frame_rules import rephrase_note  # правило для запрещённых типов кадра (шаг 4)
     from .prompt_check import (PROBLEM_CAMERA_MOTION, find_camera_motion, find_problems,  # проверка промптов (шаг 6)
@@ -35,6 +36,7 @@ try:  # пакетный и «плоский» импорт (как в оста�
                            PROBLEM_DANGLING_TEXT, PROBLEM_LETTERING_NOT_IN_SEGMENT, frame_has_lettering)
 except ImportError:  # pragma: no cover
     from srt_parser import Segment  # type: ignore
+    from cues_loader import build_batch_cue_guide, format_segment_cue  # type: ignore
     from model_constants import PRESET_NONE, PROFILE_NAME_PATTERN  # type: ignore
     from frame_rules import rephrase_note  # type: ignore
     from prompt_check import (PROBLEM_CAMERA_MOTION, find_camera_motion, find_problems,  # type: ignore
@@ -153,6 +155,11 @@ class PromptConfig:
     batch_passage: bool = False
     # fix_batch_size: размер пакета исправлений профиля (batch_size профиля задаёт и обычные батчи); None — FIX_BATCH_SIZE
     fix_batch_size: Optional[int] = None
+    # I2V-режим: словарь {номер_сегмента: фото-промпт без хвоста preset.md} и {номер_сегмента: длительность_сек}
+    source_photo_prompts: Optional[dict] = None
+    segment_durations: Optional[dict] = None
+    # Опциональные монтажные подсказки (montage_cues.json): словарь {номер_сегмента: SegmentCue}
+    segment_cues: Optional[dict] = None
 
     def __post_init__(self) -> None:
         # Русский: fix_batch_size, если задан, — целое не меньше 1 (bool не принимается)
@@ -220,8 +227,24 @@ class GeminiTransport(Protocol):
 SENTENCE_END_CHARS = ".?!\u2026\u3002\uff01\uff1f"
 SENTENCE_CLOSERS = "\"'\u00bb\u201d\u2019)]"
 SENTENCE_OPENERS = "\"'\u00ab\u201c\u2018\u201e(["
-NO_BREAK_ABBREVIATIONS = frozenset({"Mr.", "Mrs.", "Ms.", "Dr.", "St.", "No.", "Jr.", "Sr.", "vs."})
-LOWERCASE_CONTINUES_ABBREVIATIONS = frozenset({"etc."})
+NO_BREAK_ABBREVIATIONS = frozenset({
+    "Mr.", "Mrs.", "Ms.", "Dr.", "St.", "No.", "Jr.", "Sr.", "vs.",
+    # French
+    "M.", "Mme.", "Mlle.", "MM.", "av.", "apr.", "env.", "cf.", "Ste.",
+    # German
+    "Hr.", "Fr.", "Prof.", "z.B.", "bzw.", "ca.",
+    # Spanish
+    "Sra.", "Srta.", "Ud.",
+    # Russian
+    "ул.", "см.",
+})
+LOWERCASE_CONTINUES_ABBREVIATIONS = frozenset({
+    "etc.",
+    # French
+    "J.-C.",
+    # Russian
+    "г.", "гг.", "т.д.", "т.п.", "др.",
+})
 
 
 @dataclass
@@ -237,7 +260,7 @@ class Sentence:
 
 
 def _strip_closers(text: str) -> str:
-    return text.rstrip(SENTENCE_CLOSERS + " ")
+    return text.rstrip(SENTENCE_CLOSERS + " \u00a0\u202f")
 
 
 def _ends_sentence(text: str, next_text: Optional[str]) -> bool:
@@ -332,12 +355,31 @@ def _collect_context_sentences(sentences: list, start: int, step: int, window_wo
     return out
 
 
-def _format_segment_block(seg: Segment, sentences: list, by_segment: dict, allowed_items=frozenset()) -> str:
+def _format_segment_block(
+    seg: Segment,
+    sentences: list,
+    by_segment: dict,
+    allowed_items=frozenset(),
+    *,
+    source_photo: Optional[str] = None,
+    duration_sec: Optional[float] = None,
+    segment_cues: Optional[dict] = None,
+) -> str:
     """Блок одного сегмента для пользовательского запроса. Номер идёт только как служебное
     поле segment_index (его модель вернёт в ответе), в смысловой текст он не входит.
-    allowed_items: разрешённые типы кадра ниши (rules.yaml allowed_shot_items) для правила перефразирования."""
+    allowed_items: разрешённые типы кадра ниши (rules.yaml allowed_shot_items) для правила перефразирования.
+    source_photo / duration_sec: опциональные данные I2V (фото-промпт без хвоста стиля и длительность клипа)."""
     sen = by_segment[seg.num]
-    lines = [f"segment_index: {seg.num}"]
+    header = f"segment_index: {seg.num}"
+    if segment_cues:
+        cue_str = format_segment_cue(segment_cues.get(seg.num))
+        if cue_str:
+            header += f" | Cue: {cue_str}"
+    lines = [header]
+    if duration_sec is not None:
+        lines.append(f"Duration: {duration_sec:.2f}s")
+    if source_photo:
+        lines.append(f"Source photo (animate ONLY what is already drawn here): {source_photo}")
     text = " ".join((seg.text or "").split())
 
     if text:
@@ -491,7 +533,7 @@ _RULES_BOOL_KEYS = ("animals_count", "static_frame", "forbid_thick_vector", "ske
 _RULES_SWITCH_FIELDS = {"small_objects": "small_objects_allowed", "speech": "speech_allowed",
                         "weapons": "weapons_allowed", "close_faces": "close_faces_allowed",
                         "object_sets": "object_sets_forbidden", "fire_hands": "fire_hands_allowed"}
-SCENE_MOTION_VALUES = ("keep", "drop")
+SCENE_MOTION_VALUES = ("keep", "drop", "allow")
 _NUMBER_WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight",
                  9: "nine", 10: "ten"}
 _EMOTION_SENTENCE = {
@@ -628,7 +670,7 @@ def _rule_scalar(key: str, value: str, source: str):
         return None
     if key == "scene_motion_wording":
         if value not in SCENE_MOTION_VALUES:
-            raise rules_error(source, f"ключ scene_motion_wording должен быть keep или drop; получено «{value}».")
+            raise rules_error(source, f"ключ scene_motion_wording должен быть keep, drop или allow; получено «{value}».")
         return value
     choices = EMOTION_VALUES if key == "emotion" else SUBJECT_SOURCE_VALUES
     if value not in choices:
@@ -726,12 +768,13 @@ def _content_rules(media: str, max_characters: Optional[int] = None, rules: Opti
 
 
 _BATCH_TEXT_FRAMING = (
-    "Most frames are text-free visual illustrations. Decide each segment independently and do not copy a label-card "
-    "pattern from earlier items in the batch. Never place label cards, plaques, header bands or lettering on ordinary "
-    "wide, medium, macro, overhead, spotlight, podium or neat-arrangement scenes, unless the frame shows a number, date "
-    "or measurement. Keep on-frame text strictly for maps, charts, timelines, split comparisons, balance scales, labeled "
-    "scientific cutaways or diagrams, and dedicated number, date or proper-name frames. Never split an incomplete "
-    "modifier across segments: a lone adjective without its noun is forbidden. ")
+    "Over 90 percent of frames are completely text-free pure visual illustrations. Decide each segment independently "
+    "and do not copy a text pattern from earlier items in the batch. Strictly forbid all floating or overlaid text "
+    "carriers: never place label cards, title plaques, accent plaques, framed plaques, header bands, pointer-arrow "
+    "labels, number cards or standalone text slides in any frame. Only rare physical diegetic in-world signs "
+    "(such as a storefront shop sign, wooden harbor sign or street plaque mounted on a building or post) are allowed "
+    "when the physical setting genuinely calls for it. Never split an incomplete modifier across segments: a lone "
+    "adjective without its noun is forbidden. ")
 
 
 def _output_language_sentence(cfg: PromptConfig) -> str:
@@ -763,6 +806,11 @@ def _output_language_sentence(cfg: PromptConfig) -> str:
                  "from words that appear in the " + frame_source + " of the current segment" + example + ". Change only "
                  "the grammatical case or number; never invent, translate or add words, and never take words from the "
                  "Before or After lines. ")
+    if cfg.source_photo_prompts is not None:
+        if "frame_text" in cfg.relaxed_rules:
+            return ("Keep any existing on-frame text from the Source photo stationary and sharp; "
+                    "always write the animation prompt in English.")
+        return "Always write the animation prompt in English."
     if cfg.text_language is None:
         return text + "Always write the output in English."
     if not cfg.frame_language:
@@ -792,14 +840,14 @@ def build_system_instruction(cfg: PromptConfig) -> str:
     rules = cfg.rules
     # строки art_medium и frame_text: при отключении правила строки нет; без отключения текст тот же, что раньше
     if cfg.media == "video":
-        kind = "text-to-video prompt"
+        kind = "image-to-video animation prompt" if cfg.source_photo_prompts is not None else "text-to-video prompt"
         camera_end = _ONE_CAMERA_MOVE_LINE
         medium = "" if "art_medium" in cfg.relaxed_rules else _MEDIUM_LINE_VIDEO
     elif cfg.media == "image":
         # static_frame true: один неподвижный кадр и запрет движения камеры; false — без них (rules.yaml)
         kind = "text-to-image prompt, one still frame" if rules.static_frame else "text-to-image prompt"
         camera_end = _NO_CAMERA_MOVE_LINE if rules.static_frame else ""
-        image_line = _MEDIUM_LINE_IMAGE if rules.scene_motion_wording == "keep" else _MEDIUM_LINE_IMAGE_STILL
+        image_line = _MEDIUM_LINE_IMAGE if rules.scene_motion_wording in ("keep", "allow") else _MEDIUM_LINE_IMAGE_STILL
         medium = "" if "art_medium" in cfg.relaxed_rules else image_line
     else:
         raise GeminiInputError(f"media должен быть «video» или «image», получено: {cfg.media!r}.")
@@ -893,7 +941,8 @@ def _passage_context(sentences: list, first: int, last: int) -> tuple:
 
 def _needs_full_sentence(text: str) -> bool:
     """Фрагмент без визуального контекста: короткий (до _FRAGMENT_NOTE_MAX_WORDS слов) или без конечного знака."""
-    return len(text.split()) <= _FRAGMENT_NOTE_MAX_WORDS or text[-1] not in ".!?\u2026"
+    core = _strip_closers(text)
+    return len(text.split()) <= _FRAGMENT_NOTE_MAX_WORDS or not core or core[-1] not in SENTENCE_END_CHARS
 
 
 def _shares_sentence(chunk: list, by_segment: dict) -> bool:
@@ -902,7 +951,8 @@ def _shares_sentence(chunk: list, by_segment: dict) -> bool:
     return any(by_segment[a].number == by_segment[b].number for a, b in zip(nums, nums[1:]))
 
 
-def _format_passage(chunk: list, by_num: dict, sentences: list, by_segment: dict, allowed_items=frozenset()) -> str:
+def _format_passage(chunk: list, by_num: dict, sentences: list, by_segment: dict,
+                    allowed_items=frozenset(), segment_cues: Optional[dict] = None) -> str:
     """Батч одним текстом для cartoon_photos: контекст до и после (только смысл, целые предложения),
     затем по одной строке на сегмент: segment_index, Text и Sentence с маркером >>...<<.
     Контекст не повторяется внутри батча. Правило перефразирования добавляется один раз, если нужно."""
@@ -928,6 +978,10 @@ def _format_passage(chunk: list, by_num: dict, sentences: list, by_segment: dict
             line = f"segment_index: {n} | Text (what this segment says): (silence / no text)"
             if sen.text:
                 line += f" | Sentence: {sen.text}"
+        if segment_cues:
+            cue_str = format_segment_cue(segment_cues.get(n))
+            if cue_str:
+                line += f" | Cue: {cue_str}"
         lines.append(line)
         note = rephrase_note(text, allowed_items)
         if note and note not in notes:
@@ -974,19 +1028,29 @@ class _Builder:
     def batches(self, nums: list) -> list:
         nums = sorted(set(nums))
         size = self.cfg.batch_size
+        cues_map = self.cfg.segment_cues or None
         out = []
         for i in range(0, len(nums), size):
             chunk = nums[i:i + size]
             if self.cfg.batch_passage:
                 # cartoon_photos: батч одним текстом, строка на сегмент (см. _format_passage)
                 body = _format_passage(chunk, self.by_num, self.sentences, self.by_segment,
-                                       self.cfg.rules.allowed_shot_items)
+                                       self.cfg.rules.allowed_shot_items, segment_cues=cues_map)
             else:
+                src_photos = self.cfg.source_photo_prompts or {}
+                durs = self.cfg.segment_durations or {}
                 blocks = [_format_segment_block(self.by_num[n], self.sentences, self.by_segment,
-                                                self.cfg.rules.allowed_shot_items)
+                                                self.cfg.rules.allowed_shot_items,
+                                                source_photo=src_photos.get(n),
+                                                duration_sec=durs.get(n),
+                                                segment_cues=cues_map)
                           for n in chunk]
                 body = "\n\n".join(blocks)
             user = ("Write prompts for the following segments. Return only the JSON array.\n\n" + body)
+            if cues_map:
+                cue_guide = build_batch_cue_guide(cues_map.get(n) for n in chunk)
+                if cue_guide:
+                    user += "\n\n" + cue_guide
             out.append(BatchRequest(tuple(chunk), self.system, user, self.schema))
         return out
 
@@ -1038,6 +1102,7 @@ _HERO_CANON_PARTS = ("round head", "stick")
 # Русский: per-clip проверки batch_passage (без квот по пакету); английские подсказки — в _parse_hint_en
 _BLANK_CARD_REASON = "надпись: пустая табличка или карточка без текста"
 _UNAUTH_TEXT_REASON = "надпись: текст на обычной сцене без разрешения"
+_OVERLAY_CARRIER_REASON = "надпись: запрещённая плашка или карточка поверх кадра"
 _ZERO_PHRASE_REASON = "стиль: «zero» вместо позитивного описания"
 _TYPE_B_ON_HERO_REASON = "персонаж: одежда типа B на главном герое типа A"
 _MOUTH_REASON = "персонаж: рот противоречит себе или вынесен над головой"
@@ -1048,11 +1113,16 @@ _SITUATIONAL_REASON = "стиль: служебное слово «situational»
 _TYPE_LABEL_RX = re.compile(r"\btype\s+[abc]\b(?:\s+(?:mascot|character|cartoon|figure))?", re.IGNORECASE)
 _SITUATIONAL_RX = re.compile(r"\bsituational\b", re.IGNORECASE)
 _CARD_WORDS_RX = re.compile(r"\b(?:label card|title plaque|accent plaque|framed plaque|header band|nameplate)s?\b", re.I)
+_OVERLAY_CARRIER_RX = re.compile(
+    r"\b(?:label card|title plaque|accent plaque|framed plaque|header band|number card)s?\b", re.I)
+_DIEGETIC_SIGN_RX = re.compile(
+    r"\b(?:shop sign|storefront sign|street sign|harbor sign|harbour sign|wooden sign|signboard|"
+    r"awning|street plaque|market sign|bakery sign)s?\b", re.I)
 _READ_WORDS_RX = re.compile(r"\b(?:read|reads|reading)\b|:", re.I)
 _ORDINARY_MODES = frozenset({"wide", "medium", "macro", "overhead", "spotlight", "podium", "neat"})
 _ORDINARY_OPENER_RX = re.compile(r"^\W*(?:an?|the)?\s*(?:[\w-]+\s+){0,2}?(wide|medium|macro|overhead|spotlight|podium|neat)\b",
                                  re.I)
-_ANALYTIC_RX = re.compile(r"\b(?:map|chart|timeline|split|scale|balance|diagram|cutaway|cross-section|checklist|process)\b"
+_ANALYTIC_RX = re.compile(r"\b(?:chart|timeline|split|scale|balance|diagram|cutaway|cross-section|checklist|process)\b"
                           r"|(?<!label )(?<!title )\bcard\b", re.I)
 _ROMAN_TOKEN_RX = re.compile(r"\b[IVXLCDM]{2,6}\b")
 _ZERO_RX = re.compile(r"\bzero\s+(?:characters?|people|persons?|figures?|text|labels?|words?|plaques?|signs?|numbers?|"
@@ -1083,8 +1153,12 @@ _CLAUSE_SPLIT_RX = re.compile(r";|,\s*while\b|\s+and\s+(?=(?:the\s+|an?\s+)?(?:m
                               r"figures?|farmers?|scientists?|chefs?|miners?|men|man|women|woman|persons?|microbes?|"
                               r"villagers?|boys?|girls?|one|another|other)\b)", re.I)
 # «reads/reading <LABEL>»: метка до «in … lettering», запятой, точки, строчного продолжения или конца
-_READ_LABEL_RX = re.compile(r"\b(?i:reads?|reading)\s+(?:the\s+)?(?:words?\s+|text\s+|label\s+)?[\"'\u201c\u00ab]?"
-                            r"([^\n,.;\"'\u201d\u00bb]+?)(?=\s+(?i:in)\s|\s+[a-z\u0430-\u044f\u0451]|[\"'\u201d\u00bb]?\s*[,.;]|$)")
+# Французские апострофы внутри метки (L'EAU, D'OR, C'EST) не обрезают надпись; строчные латинские с диакритикой включены
+_READ_LABEL_RX = re.compile(
+    r"\b(?i:reads?|reading)\s+(?:the\s+)?(?:words?\s+|text\s+|label\s+)?[\"'\u201c\u00ab]?"
+    r"([^\n,.;\"\u201d\u00bb]+?)"
+    r"(?=\s+(?i:in)\s|\s+[a-z\u00e0-\u00ff\u0153\u0430-\u044f\u0451]|[\"'\u201d\u00bb]?\s*[,.;]|$)"
+)
 _FREE_OF_RX = re.compile(r"\bfree of\s+(?:[\w-]+\s+){0,2}?(?:words?|text|labels?|smoke|fire|wood|clothing|headwear|"
                          r"expressions?|smiling|smile|stick limbs?|crowds?)\b", re.I)
 _STYLE_RULES = [
@@ -1271,6 +1345,9 @@ def _parse_hint_en(item: str) -> str:
     if reason == _UNAUTH_TEXT_REASON:
         return ("Remove all plaques, label cards, header bands, pointer-arrow text and lettering; keep this "
                 "ordinary scene text-free.")
+    if reason == _OVERLAY_CARRIER_REASON:
+        return ("Remove all floating or overlaid text carriers (label cards, title plaques, accent plaques, "
+                "framed plaques, header bands, number cards); keep the frame as a pure text-free visual illustration.")
     if reason == _ZERO_PHRASE_REASON:
         return ("Do not write zero with a count; describe only the visible elements in positive wording, for example "
                 "an empty path or one figure.")
@@ -1866,8 +1943,13 @@ def _batch_style_reasons(text: str, setting: str = "") -> list:
         reasons.append(_FREE_OF_REASON)
     if _blank_card(text):
         reasons.append(_BLANK_CARD_REASON)
-    if (frame_has_lettering(text) and _ordinary_layout(text, setting) and not _ANALYTIC_RX.search(text)
-            and not _ANALYTIC_RX.search(setting or "") and not re.search(r"\d", text)
+    if _OVERLAY_CARRIER_RX.search(text):
+        reasons.append(_OVERLAY_CARRIER_REASON)
+    if (frame_has_lettering(text) and _ordinary_layout(text, setting)
+            and not _DIEGETIC_SIGN_RX.search(text)
+            and not _ANALYTIC_RX.search(text)
+            and not _ANALYTIC_RX.search(setting or "")
+            and not re.search(r"\d", text)
             and not _ROMAN_TOKEN_RX.search(text)):
         reasons.append(_UNAUTH_TEXT_REASON)
     if _ZERO_RX.search(text):
@@ -2554,15 +2636,23 @@ class _WaveJob:
         rnd = self.pkg_round.get(fix_no, self.round_no)
         log.info("%sФикс: круг %d, пакет %d, клипы %s, начало, клипов в пакете: %d.",
                  self.tag, rnd, fix_no, _nums_ranges(nums), len(clips), extra=KEY_EVENT_EXTRA)
-        lines = [f"Prompt for segment_index {c.num}: {c.prompt_raw} {_rework_text(c.rework_pending)}"
-                 + _rework_subtitle_note(c, builder.texts, getattr(builder, "by_segment", None))
-                 # Русский: на 4-м и далее круге клипа только с надписями — кадр без текста; иначе строка прежняя
-                 + (" " + TEXTLESS_REWORK_TEXT
-                    if _textless_round(builder.cfg, c.rework_pending, (c.rework_round or 0) + 1) else "")
-                 + (f" Refs for segment_index {c.num}: "
-                    f"{json.dumps(c.extra['refs']) if 'refs' in c.extra else 'missing or invalid, return a valid refs list'}."
-                    if builder.cfg.refs_enabled else "")
-                 for c in clips]
+        src_photos = builder.cfg.source_photo_prompts or {}
+        durs = builder.cfg.segment_durations or {}
+        lines = []
+        for c in clips:
+            line = (f"Prompt for segment_index {c.num}: {c.prompt_raw} {_rework_text(c.rework_pending)}"
+                    + _rework_subtitle_note(c, builder.texts, getattr(builder, "by_segment", None))
+                    # Русский: на 4-м и далее круге клипа только с надписями — кадр без текста; иначе строка прежняя
+                    + (" " + TEXTLESS_REWORK_TEXT
+                       if _textless_round(builder.cfg, c.rework_pending, (c.rework_round or 0) + 1) else "")
+                    + (f" Refs for segment_index {c.num}: "
+                       f"{json.dumps(c.extra['refs']) if 'refs' in c.extra else 'missing or invalid, return a valid refs list'}."
+                       if builder.cfg.refs_enabled else ""))
+            if c.num in durs and durs[c.num] is not None:
+                line += f" Duration: {durs[c.num]:.2f}s."
+            if c.num in src_photos and src_photos[c.num]:
+                line += f" Source photo (animate ONLY what is already drawn here): {src_photos[c.num]}"
+            lines.append(line)
         user = "\n".join(lines) + "\n\nReturn only the JSON array with one item per segment_index."
         try:
             t_req = time.monotonic()

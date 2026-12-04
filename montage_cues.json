@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "language": "pt",
+  "mood_segments": [
+    {
+      "start": 0.0,
+      "end": 133.9,
+      "mood": "curiosity",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 133.9,
+      "end": 326.6,
+      "mood": "calm",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 326.6,
+      "end": 452.4,
+      "mood": "curiosity",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 452.4,
+      "end": 742.6,
+      "mood": "tension",
+      "fade_out_sec": 18.0
+    },
+    {
+      "start": 742.6,
+      "end": 825.4,
+      "mood": "reveal",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 825.4,
+      "end": 1053.3,
+      "mood": "tension",
+      "fade_out_sec": 18.0
+    },
+    {
+      "start": 1053.3,
+      "end": 1136.6,
+      "mood": "reveal",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 1136.6,
+      "end": 1299.2,
+      "mood": "tension",
+      "fade_out_sec": 0.0
+    }
+  ],
+  "hard_music_cuts": [
+    {
+      "start": 133.9,
+      "duration": 2.5,
+      "reason": "origin_shift"
+    },
+    {
+      "start": 369.5,
+      "duration": 2.5,
+      "reason": "pasteurization_twist"
+    },
+    {
+      "start": 452.4,
+      "duration": 3.0,
+      "reason": "midpoint_reset"
+    },
+    {
+      "start": 624.4,
+      "duration": 2.5,
+      "reason": "highway_seizures"
+    },
+    {
+      "start": 825.4,
+      "duration": 3.0,
+      "reason": "fda_1949_wall"
+    },
+    {
+      "start": 1053.3,
+      "duration": 2.5,
+      "reason": "france_gold_reversal"
+    },
+    {
+      "start": 1136.6,
+      "duration": 3.0,
+      "reason": "remaining_trap"
+    }
+  ],
+  "ambience_segments": [],
+  "accent_subtitles": [
+    {
+      "start": 7.44,
+      "end": 9.57,
+      "text": "BARRA O PRODUTO",
+      "style": "danger"
+    },
+    {
+      "start": 13.36,
+      "end": 15.36,
+      "text": "MEDALHAS DE OURO",
+      "style": "positive"
+    },
+    {
+      "start": 89.07,
+      "end": 91.67,
+      "text": "PAREDE RÍGIDA",
+      "style": "danger"
+    },
+    {
+      "start": 111.2,
+      "end": 113.44,
+      "text": "CORRIDA DO OURO",
+      "style": "neutral"
+    },
+    {
+      "start": 130.8,
+      "end": 133.08,
+      "text": "DENTRO DE CASA",
+      "style": "danger"
+    },
+    {
+      "start": 172.72,
+      "end": 175.44,
+      "text": "LEITE CRU",
+      "style": "neutral"
+    },
+    {
+      "start": 212.65,
+      "end": 215.21,
+      "text": "O PINGO",
+      "style": "positive"
+    },
+    {
+      "start": 261.74,
+      "end": 263.94,
+      "text": "ASSINATURA ÚNICA",
+      "style": "positive"
+    },
+    {
+      "start": 315.38,
+      "end": 316.89,
+      "text": "CICLO VIVO",
+      "style": "positive"
+    },
+    {
+      "start": 329.11,
+      "end": 331.35,
+      "text": "TÁBUAS DE MADEIRA",
+      "style": "neutral"
+    },
+    {
+      "start": 348.43,
+      "end": 351.31,
+      "text": "DESASTRE TÉCNICO",
+      "style": "danger"
+    },
+    {
+      "start": 397.78,
+      "end": 400.5,
+      "text": "VARRE DO MAPA",
+      "style": "danger"
+    },
+    {
+      "start": 421.88,
+      "end": 424.44,
+      "text": "PERDE A ALMA",
+      "style": "danger"
+    },
+    {
+      "start": 469.83,
+      "end": 472.31,
+      "text": "ARMADILHA GIGANTE",
+      "style": "danger"
+    },
+    {
+      "start": 502.62,
+      "end": 505.22,
+      "text": "NÃO FECHA",
+      "style": "danger"
+    },
+    {
+      "start": 526.42,
+      "end": 528.94,
+      "text": "ARMADILHA LEGAL",
+      "style": "danger"
+    },
+    {
+      "start": 622.07,
+      "end": 623.59,
+      "text": "CLANDESTINIDADE",
+      "style": "danger"
+    },
+    {
+      "start": 673.52,
+      "end": 676.92,
+      "text": "ATRAVESSADORES",
+      "style": "danger"
+    },
+    {
+      "start": 712.12,
+      "end": 713.56,
+      "text": "MERCADO PARALELO",
+      "style": "danger"
+    },
+    {
+      "start": 771.86,
+      "end": 774.18,
+      "text": "DEFESA NATURAL",
+      "style": "positive"
+    },
+    {
+      "start": 853.2,
+      "end": 856.48,
+      "text": "SEM EXCEÇÕES",
+      "style": "danger"
+    },
+    {
+      "start": 931.24,
+      "end": 933.48,
+      "text": "TOLERÂNCIA ZERO",
+      "style": "danger"
+    },
+    {
+      "start": 954.36,
+      "end": 956.68,
+      "text": "NA MALA",
+      "style": "neutral"
+    },
+    {
+      "start": 971.68,
+      "end": 973.85,
+      "text": "NA BAGAGEM",
+      "style": "danger"
+    },
+    {
+      "start": 1017.19,
+      "end": 1018.95,
+      "text": "ROQUEFORT",
+      "style": "positive"
+    },
+    {
+      "start": 1049.51,
+      "end": 1052.51,
+      "text": "PATRIMÔNIO SUFOCADO",
+      "style": "danger"
+    },
+    {
+      "start": 1102.59,
+      "end": 1104.88,
+      "text": "SELO ARTE",
+      "style": "positive"
+    },
+    {
+      "start": 1152.89,
+      "end": 1155.41,
+      "text": "BUROCRACIA",
+      "style": "danger"
+    },
+    {
+      "start": 1180.14,
+      "end": 1182.86,
+      "text": "ARMADILHA ECONÔMICA",
+      "style": "danger"
+    },
+    {
+      "start": 1222.54,
+      "end": 1223.86,
+      "text": "PREÇO DE BANANA",
+      "style": "danger"
+    },
+    {
+      "start": 1256.47,
+      "end": 1258.71,
+      "text": "MERCADO FECHADO",
+      "style": "danger"
+    },
+    {
+      "start": 1297.08,
+      "end": 1299.24,
+      "text": "NA ORIGEM",
+      "style": "positive"
+    }
+  ]
+}

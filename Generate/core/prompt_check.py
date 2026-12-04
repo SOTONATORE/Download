@@ -38,6 +38,10 @@ FORBIDDEN_IMAGE_WORDS_EN = (
     "parchment",  # пергамент
     "form",
     "spreadsheet",
+    "atlas",
+    "globe",
+    "cartograph",
+    "topographic",
 )
 
 # Исключения для основ, которые являются началом обычных слов. «form» входит в «format», «formal»,
@@ -46,7 +50,10 @@ FORBIDDEN_IMAGE_WORDS_EN = (
 # «lettering» (надпись) — не запрещённое слово: ALLOWED_SHOT_ITEM_TERMS["lettering"] пуст, поэтому основа «letter»
 # не должна его ловить без разрешения «letter» в профиле.
 _STEM_EXCLUDE = {
-    "form": ("format", "formal", "formation", "formula", "forming", "formed"),
+    "form": (
+        "format", "formal", "formation", "formula", "forming", "formed",
+        "forme", "formes", "former", "formant", "formée", "formées", "formés",
+    ),
     "letter": ("lettering",),
 }
 
@@ -93,6 +100,9 @@ FORBIDDEN_IMAGE_PHRASES_EN = (
     "blank sheet",
     "sheet of paper",
     "sheet of parchment",
+    "topographic chart",
+    "nautical chart",
+    "navigation chart",
 )
 # Точное сочетание целиком, без учёта регистра.
 FORBIDDEN_IMAGE_PHRASE_RE = re.compile(
@@ -178,6 +188,7 @@ PROBLEM_SPEECH = "speech"
 PROBLEM_FIRE_HANDS = "hands_near_fire"
 PROBLEM_CHAOS = "battle_or_chaos"
 PROBLEM_WEAPON = "weapon"
+PROBLEM_GORE_OR_CRUELTY = "gore_or_cruelty"
 PROBLEM_CLOSE_FACE = "close_face"
 PROBLEM_ETHNICITY = "ethnicity_not_in_text"
 # наборы предметов (стопки, кучи, ряды, линии): только при rules object_sets: forbidden
@@ -248,6 +259,7 @@ CONTENT_REASON_RU = {
     PROBLEM_FIRE_HANDS: "руки рядом с огнём",
     PROBLEM_CHAOS: "битва, атака или хаотичное движение",
     PROBLEM_WEAPON: "оружие в кадре",
+    PROBLEM_GORE_OR_CRUELTY: "кровь, травмы, боль или жестокость к животным",
     PROBLEM_CLOSE_FACE: "крупный план лица",
     PROBLEM_ETHNICITY: "внешность или происхождение не из текста сегмента",
     PROBLEM_OBJECT_SET: "стопки, кучи, ряды или линии предметов",
@@ -262,6 +274,7 @@ CONTENT_LABEL_EN = {
     PROBLEM_FIRE_HANDS: "hands near fire",
     PROBLEM_CHAOS: "battle or chaotic motion",
     PROBLEM_WEAPON: "weapon in frame",
+    PROBLEM_GORE_OR_CRUELTY: "blood, injury, pain or cruelty to animals",
     PROBLEM_CLOSE_FACE: "close-up of a face",
     PROBLEM_ETHNICITY: "origin or features not in the segment text",
     PROBLEM_OBJECT_SET: "stacks, piles, rows or lines of objects",
@@ -286,6 +299,8 @@ CONTENT_HINT_EN = {
     PROBLEM_CHAOS: "Remove battles, charges, gallops in formation, gunfire, explosions, smoke puffs and dust "
                    "clouds. Show a calm, static or slowly moving scene.",
     PROBLEM_WEAPON: "Remove all firearms, sabres, swords, spears and other weapons from the frame.",
+    PROBLEM_GORE_OR_CRUELTY: "Remove all blood, wounds, injuries, bruises, physical pain, corpses and any harm or "
+                             "cruelty to animals. Show intact, unharmed subjects or a clean symbolic visual instead.",
     PROBLEM_CLOSE_FACE: "Remove close-ups and portraits. Show people from a medium or wide distance, with "
                         "faces small in the frame.",
     PROBLEM_ETHNICITY: "Describe people's origin, skin tone and features only as the segment text supports them. "
@@ -445,7 +460,21 @@ _CONTENT_RX = (
     (PROBLEM_CHAOS, re.compile(
         r"\b(?:charg\w*|gallop\w*|battles?|battling|skirmish\w*|explo\w*|gunfire|firing|" + _SHOOT_RX_PART + r"|bullets?|"
         r"smoke puffs?|smoke clouds?|clouds? of (?:dust|smoke)|in formation|assault\w*|attack\w*|ambush\w*|"
-        r"rush\w*|stampede\w*|riot\w*|fight\w*|blood\w*|wounded)\b", re.IGNORECASE)),
+        r"rush\w*|stampede\w*|riot\w*|fight\w*)\b", re.IGNORECASE)),
+    (PROBLEM_GORE_OR_CRUELTY, re.compile(
+        r"\b(?:blood(?!stream\b|\s+(?:vessels?|cells?|sugar|pressure|oranges?)\b)\w*|"
+        r"bleed\w*|bled|gore|gory|hemorrhag\w*|haemorrhag\w*|"
+        r"wounded|(?:open|bleeding|deep)\s+wounds?|wounds?(?!\s+(?:around|up|into|through)\b)|"
+        r"injur\w*|bruis\w*|lacerat\w*|gash(?:es|ed)?|open sores?|scarred|fractur\w*|broken bones?|"
+        r"mutilat\w*|maim\w*|dismember\w*|severed|dissect\w*|corpses?|dead bod(?:y|ies)|carcass\w*|"
+        r"detached\s+(?:claws?|limbs?|legs?|arms?|pincers?|body\s+parts?)|limb\s+stumps?|"
+        r"viscera|innards|entrails|raw\s+flesh|muscle\s+fibers?|digestive\s+fluid|carapace\s+lifted|"
+        r"cut-open\s+(?:shell|carapace|body|animal|crab|fish)|"
+        r"tortur\w*|agony|agoniz\w*|excruciating|in pain|painful\w*|severe pain|physical pain|"
+        r"animal cruelty|animal abuse|abused animals?|slaughter\w*|cruelty|torment\w*|mistreat\w*|"
+        r"(?:beating|kicking|hitting|whipping|starving|harming|hurting|butcher(?:ing|ed)?|dead)\s+"
+        r"(?:(?:a|an|the)\s+)?(?:animals?|dogs?|cats?|horses?|cows?|goats?|sheep|birds?|donkeys?|oxen|ox|pigs?|rabbits?|chickens?))\b",
+        re.IGNORECASE)),
     (PROBLEM_WEAPON, re.compile(
         r"\b(?:rifles?|guns?|machine ?guns?|automatics?|submachine guns?|pistols?|sabres?|sabers?|swords?|"
         r"bayonets?|muskets?|carbines?|knives|knife|daggers?|spears?|lances?|whips?)\b", re.IGNORECASE)),
@@ -535,6 +564,7 @@ ETHNIC_ROOTS = (
     "japan", "korean", "mongol", "middle east", "south asia",
     # европейские написания (немецкий, испанский, французский, польский и др.); сравнение без диакритики
     "áfrica", "afrika", "indien", "asien", "orient",
+    "afrique", "africain", "chine", "chinois", "japon", "japonais", "corée", "coréen", "asiatique", "inde",
 )
 
 
@@ -826,6 +856,15 @@ DANGLING_TEXT_WORDS = frozenset({
     "aren't", "isn't", "wasn't", "weren't", "don't", "doesn't", "didn't", "can't", "won't",
     "that", "this", "with", "from", "into", "about", "at", "on", "in", "as", "or", "if", "than", "then",
     "which", "who",
+    # French
+    "de", "du", "des", "le", "la", "les", "un", "une", "et", "ou", "à", "au", "aux", "en", "dans", "par",
+    "pour", "sur", "avec", "que", "qui", "est", "sont", "ne", "pas", "l'", "d'",
+    # Russian
+    "и", "в", "на", "с", "по", "к", "от", "из", "за", "о", "у", "но", "а", "или", "что", "как", "не", "ни",
+    # German
+    "der", "die", "das", "und", "oder", "mit", "von", "zu", "auf", "für",
+    # Spanish
+    "el", "los", "las", "del", "y", "o", "con", "por", "para",
 })
 # Типографский апостроф и хвостовая пунктуация последнего слова надписи
 _TYPO_APOSTROPHE = "\u2019"
@@ -921,6 +960,12 @@ _NEGATION_WORDS = frozenset({
     "can't", "cannot", "don't", "not", "never", "no", "won't", "isn't", "aren't",
     "doesn't", "didn't", "without",
     "не", "нет", "ни", "без",  # русские отрицания: «не является», «нет», «ни», «без»
+    # French
+    "ne", "pas", "n'est", "n'a", "n'ont", "jamais", "aucun", "aucune", "sans", "rien", "non",
+    # German
+    "nicht", "kein", "keine", "nie", "ohne",
+    # Spanish (folded и с диакритикой)
+    "nunca", "sin", "ningún", "ningun", "ninguna",
 })
 _WORD_CHAR_CATEGORIES = ("L", "N", "M")
 _APOSTROPHE_VARIANTS = ("\u2019", "\u2018", "\u02bc")
@@ -953,12 +998,13 @@ def _word_tokens(text: str) -> list:
 
 
 def _fold(text: str) -> str:
-    """Сравнительная форма: casefold и NFKD (ß → ss, İ → i̇), турецкое ı → i.
+    """Сравнительная форма: casefold, лигатуры (œ → oe, æ → ae, ß → ss), NFKD и турецкое ı → i.
 
     У текста с латиницей или кириллицей диакритика снимается («Áfrika» = «Afrika», «ёлка» = «елка»).
     Деванагари, тайский и арабский не трогаются: их комбинирующие знаки — часть слова.
     """
-    s = unicodedata.normalize("NFKD", (text or "").casefold()).replace("ı", "i")
+    raw = (text or "").casefold().replace("œ", "oe").replace("æ", "ae").replace("ß", "ss")
+    s = unicodedata.normalize("NFKD", raw).replace("ı", "i")
     if _LATIN_CYR_RX.search(s):
         s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
     return s
@@ -1017,7 +1063,17 @@ def _ru_word_matches(a: str, b: str) -> bool:
 
 # Окончания европейских слов после общей основы: немецкий, испанский, польский, турецкий, французский и др.
 _EURO_TAILS = frozenset({"s", "n", "e", "en", "er", "ern", "es", "em", "ie", "ien", "ia", "os", "as", "ow",
-                         "ler", "lar"})
+                         "ler", "lar", "x", "aux", "ee", "ees", "ée", "ées"})
+# Французские элизии перед гласной/немой h (в нижнем регистре, прямой апостроф)
+_FR_ELISION_PREFIXES = ("l'", "d'", "n'", "qu'", "j'", "s'", "c'", "m'", "t'")
+
+
+def _strip_fr_elision(word: str) -> Optional[str]:
+    """Снимает французский префикс элизии («l'histoire» → «histoire», «l'eau» → «eau»); иначе None."""
+    for pref in _FR_ELISION_PREFIXES:
+        if word.startswith(pref) and len(word) > len(pref):
+            return word[len(pref):]
+    return None
 
 
 def _latin_forms(word: str) -> set:
@@ -1056,11 +1112,25 @@ def _euro_prefix_match(a: str, b: str) -> bool:
 
 def _latin_word_matches(a: str, b: str) -> bool:
     """Латиница: точно, либо через варианты английской флексии, либо европейская флексия.
-    Апостроф: «istanbul'da» совпадает с «istanbul» (турецкий падежный суффикс после апострофа)."""
-    if "'" in b and _latin_word_matches(a, b.split("'")[0]):
+    Апостроф: французские элизии («l'histoire» → «histoire», «l'eau» → «eau») и турецкие суффиксы («istanbul'da»)."""
+    a = a.replace(_TYPO_APOSTROPHE, "'")
+    b = b.replace(_TYPO_APOSTROPHE, "'")
+    if a == b:
         return True
-    if "'" in a and _latin_word_matches(a.split("'")[0], b):
+    b_elided = _strip_fr_elision(b)
+    if b_elided is not None and _latin_word_matches(a, b_elided):
         return True
+    a_elided = _strip_fr_elision(a)
+    if a_elided is not None and _latin_word_matches(a_elided, b):
+        return True
+    if "'" in b:
+        head = b.split("'")[0]
+        if len(head) >= 3 and _latin_word_matches(a, head):
+            return True
+    if "'" in a:
+        head = a.split("'")[0]
+        if len(head) >= 3 and _latin_word_matches(head, b):
+            return True
     if len(a) < 4 or len(b) < 4 or abs(len(a) - len(b)) > 3:
         return False
     if not (_LATIN_RX.search(a) and _LATIN_RX.search(b)):
@@ -1133,7 +1203,7 @@ def segment_lettering_mismatch(prompt: str, segment_text: str) -> list:
 
 
 # Строгие символы: их не снимает даже заглавная надпись в кадре (флаг, паспорт, герб, эмблема, удостоверение)
-_STRICT_LABEL_STEMS = ("flag", "passport", "coat of arms", "emblem", "id card")
+_STRICT_LABEL_STEMS = ("flag", "passport", "coat of arms", "emblem", "id card", "map")
 
 
 def _in_spans(m, spans) -> bool:

@@ -37,8 +37,10 @@ Rules marked **(recommendation)** are not from the official LTX documentation; t
 - One clip is one continuous take. Write a **single flowing paragraph** in **present tense**.
 - The model animates verbs. Give every sentence something that happens (walks, turns, drifts, lifts), not only how things look. A description of appearance alone gives the model little to animate.
 - Concrete and physical beats abstract. Translate ideas, emotions and concepts into things a camera can film.
-- Keep the scene focused: one main subject, one or two actions, a few clear characters at most. Crowded frames reduce clarity.
-- Use one coherent light logic per shot. Mixed or contradictory light sources confuse the model.
+- Keep the scene focused: 1 to 2 clear focal subjects, one or two actions, strong brightness/colour separation from an uncluttered background (no visual mush), and a few clear characters at most. Crowded frames reduce clarity.
+- Literal visual communication: directly film the concrete object, action or physical consequence named in the narration beat rather than vague decorative filler.
+- Eye-trace continuity: keep the primary focal subject inside a readable central or smoothly shifting zone across consecutive clips so the viewer's eyes never jump abruptly between opposite corners on every cut.
+- Match lighting and colour temperature to the emotional tone of the beat (cool overcast or shadowed contrast for tension/risk; warm amber or daylight for discovery/history; soft neutral light for calm breathers) using one coherent light logic per shot. Mixed or contradictory light sources confuse the model.
 - Be internally consistent. Do not combine contradictory states (a still lake with crashing waves).
 - Plain natural language, not numbers. Do not specify angles, speeds or counts ("exactly 3 birds", "pan at 2 degrees per second").
 - Do not use tag lists, keyword spam, brackets, parameters, shot lists or numbered beats. Formatting from other video models does not carry over to LTX.
@@ -73,6 +75,12 @@ Cover these elements in roughly this order, as flowing prose (not as labels):
 - Describe subject motion with specific verbs and a direction ("walks toward the camera", "turns her head to the left").
 - Vocabulary the official guide lists: follows, tracks, pans across, circles around, tilts upward, pushes in / pulls back, overhead view, handheld movement, over-the-shoulder, wide establishing shot, static frame, slow motion, time-lapse, lingering shot, continuous shot.
 - Never combine several simultaneous camera moves.
+- **(recommendation) Visual diversity across consecutive clips:** Vary shots contextually across independent axes rather than a rigid repeating loop; adjacent clips must differ on at least two axes and never repeat the same shot scale and angle back to back:
+  - Shot scale: extreme wide establishing, wide shot, medium wide, medium shot, tight object/detail shot (avoid repetitive static mid-shots).
+  - Camera angle: eye-level, low angle, high angle, overhead bird's-eye, three-quarter angle, side profile, over-the-shoulder / back view.
+  - Subject placement: left third, right third, deep background, foreground-depth view, or environment-only scene.
+  - Camera motion: vary between static frame, slow pan, gentle tracking, slow push-in, pull-back, and slow tilt up/down (one move per clip).
+  - Lighting and atmosphere: vary lighting setup and time of day to fit the story beat instead of reusing one identical backdrop.
 
 ## 7. Light, colour, atmosphere, style
 
@@ -88,6 +96,7 @@ Cover these elements in roughly this order, as flowing prose (not as labels):
 - **No small objects.** Do not show small objects or hand actions with them (needles, thread, abacus, beads, cloth, bundles, cups, dung cakes, stacking, stitching, tucking). Show one large object or the wide scene instead.
 - **No fire contact.** Keep hands and fingers away from fire, flames, candles and lanterns.
 - **No battles or weapons.** No charges, gallops in formation, gunfire, explosions or smoke puffs. No firearms, sabres, swords, spears or knives.
+- **No blood, injury, pain or animal cruelty.** Never show blood, wounds, injuries, bruises, physical pain or agony, corpses, or any harm, mistreatment or cruelty to animals. Keep all people and animals intact and unharmed.
 - **Few identical objects.** At most one or two horses, vehicles or animals, each described distinctly; no herds or rows.
 - When the text says something is absent (for example no saddle), describe the visible state instead (for example a bare horse back).
 - **On-screen text is unreliable** (spelling and consistency across frames are not guaranteed). Do not include readable text, captions, signs with words, subtitles, numbers, dates or titles in the frame. Do not quote the subtitle text as on-screen text. If the passage mentions a sign or a date, show something else that carries the idea.

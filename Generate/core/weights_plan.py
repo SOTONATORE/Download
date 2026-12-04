@@ -60,7 +60,7 @@ def file_rows(profile_dir: str) -> list:
     for idx, entry in enumerate(data["files"], 1):
         if not isinstance(entry, dict) or not entry.get("subdir") or not entry.get("name"):
             raise ValueError(f"у файла №{idx} в weights.json нет subdir или name")
-        base = entry.get("base_url", default_base)
+        base = entry.get("url") or entry.get("base_url", default_base)
         if not isinstance(base, str) or not base:
             raise ValueError(f"у файла №{idx} в weights.json не задан base_url")
         rows.append((entry["subdir"], entry["name"], entry.get("repo_path", "") or "", base))
@@ -70,6 +70,8 @@ def file_rows(profile_dir: str) -> list:
 def download_url(row) -> str:
     """URL загрузки по тому же правилу, что download_model в setup.sh."""
     subdir, name, repo_path, base = row
+    if base.endswith("/" + name):
+        return base
     if repo_path:
         return base + "/" + repo_path
     return base + "/" + subdir + "/" + name
