@@ -312,4 +312,4 @@ def wanted_segment_numbers(segments: list, missing_path, segments_all: bool) -> 
         return numbers
     return parse_missing(missing_path, segments)
 
-
+__all__ = [k for k in list(globals()) if not (k.startswith(chr(95)*2) and k.endswith(chr(95)*2))]

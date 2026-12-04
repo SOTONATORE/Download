@@ -27,6 +27,8 @@ Generate/core/config_loader.py (схема проверяется, см. SPEC 3)
 """
 from __future__ import annotations
 
+import argparse
+
 try:
     from .cli_config import *  # noqa: F401,F403
     from .cli_prompts import *  # noqa: F401,F403

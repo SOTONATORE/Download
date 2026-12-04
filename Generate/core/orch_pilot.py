@@ -469,3 +469,5 @@ class _PilotMixin:
             log.warning("PILOT: onstart.log не скопирован: %s.", type(exc).__name__)
 
     # --- промпты -------------------------------------------------------------
+
+__all__ = [k for k in list(globals()) if not (k.startswith(chr(95)*2) and k.endswith(chr(95)*2))]
