@@ -14,7 +14,7 @@ on:
       total_video_percent:
         description: "Общая доля I2V-видео от длительности ролика, % (0–100)"
         type: number
-        default: 20
+        default: 15
       intro_minutes:
         description: "Длина вступления для I2V, минут (по умолчанию 3)"
         type: number
