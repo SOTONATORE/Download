@@ -13,8 +13,8 @@ from urllib.parse import parse_qs
 
 try:
     from .worker_constants import (
-        CHUNK_SIZE, LOGS_PATH, LOG_NEXT_HEADER, MAX_BODY_BYTES, TOKEN_HEADER,
-        _RE_ACK, _RE_FILE, _RE_TASK,
+        CHUNK_SIZE, LOGS_PATH, LOG_NEXT_HEADER, MAX_BODY_BYTES, MAX_INPUT_IMAGE_BYTES, TOKEN_HEADER,
+        _RE_ACK, _RE_FILE, _RE_INPUT_IMAGE, _RE_TASK,
     )
     from .task_manager import (
         BacklogFullError, RangeNotSatisfiableError, SwitchingError, parse_range,
@@ -24,8 +24,8 @@ try:
     )
 except ImportError:
     from worker_constants import (
-        CHUNK_SIZE, LOGS_PATH, LOG_NEXT_HEADER, MAX_BODY_BYTES, TOKEN_HEADER,
-        _RE_ACK, _RE_FILE, _RE_TASK,
+        CHUNK_SIZE, LOGS_PATH, LOG_NEXT_HEADER, MAX_BODY_BYTES, MAX_INPUT_IMAGE_BYTES, TOKEN_HEADER,
+        _RE_ACK, _RE_FILE, _RE_INPUT_IMAGE, _RE_TASK,
     )
     from task_manager import (
         BacklogFullError, RangeNotSatisfiableError, SwitchingError, parse_range,

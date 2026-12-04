@@ -4,6 +4,7 @@ import re
 
 try:
     from .gq_config import (
+        CONTEXT_WINDOW,
         DEFAULT_MEDIA_MODE,
         DEFAULT_SOURCES_MODE,
         FORBIDDEN_QUERY_RE,
@@ -18,6 +19,7 @@ try:
     from .gq_srt import Sentence
 except ImportError:
     from gq_config import (
+        CONTEXT_WINDOW,
         DEFAULT_MEDIA_MODE,
         DEFAULT_SOURCES_MODE,
         FORBIDDEN_QUERY_RE,

@@ -12,6 +12,11 @@ from pathlib import Path
 from typing import Any, Callable, Deque, Optional, Tuple
 
 try:
+    from Generate.worker.comfy_output import COMFY_LOG_LOGGER, COMFY_MARK, PIECE_LIMIT
+except ImportError:
+    from worker.comfy_output import COMFY_LOG_LOGGER, COMFY_MARK, PIECE_LIMIT
+
+try:
     from .worker_constants import (
         BUILD_ENV, BUILD_UNKNOWN, DEFAULT_LOG_DIR, LOG_DIR_ENV, LOG_FORMAT,
         LOG_LEVEL_ENV, LOG_LEVELS, SEGMENT_LINES, SEGMENT_NAME, STDOUT_HANDLER_NAME,
