@@ -20,5 +20,5 @@
 - `model_profiles/` - профили моделей (`ltx25`, `zimage_turbo`) и пресеты.
 - `Nishes/` - изолированные конфигурации ниш (`cartoon`, `pov_cartoon`).
 - `worker/` - HTTP-сервер воркера и bash-скрипты развёртывания ComfyUI на GPU-инстансе.
-- `tools/` - вспомогательные скрипты (`bench_openrouter_parallel.py`, `vast_probe.py`).
+- `tools/` - вспомогательные скрипты (`vast_probe.py`).
 - `tests/` - unit-тесты (запускаются в Linux CI).

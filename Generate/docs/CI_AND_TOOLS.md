@@ -15,14 +15,11 @@
 - `test-cartoon-workflows.yml` - проверка workflow ниши `cartoon` на GPU.
 - `cleanup_vast.yml` - принудительная очистка/остановка инстансов Vast.ai.
 
-### Диагностика и бенчмарки
-- `bench_openrouter_parallel.yml` - бенчмарк параллельных запросов к OpenRouter (`Generate/tools/bench_openrouter_parallel.py`).
+### Диагностика
 - `probe_openrouter.yml` - проверка доступности OpenRouter.
 - `vast-probe.yml` - диагностика офферов Vast.ai (`Generate/tools/vast_probe.py`).
-- `diagnose_runner_ips.yml` - диагностика IP раннеров GitHub Actions.
 
 ## Утилиты `Generate/tools/`
-- `bench_openrouter_parallel.py` - замер скорости и стабильности пула ключей OpenRouter.
 - `vast_probe.py` - проверка доступных GPU-офферов и плана весов на Vast.ai.
 
 ## Тестирование
