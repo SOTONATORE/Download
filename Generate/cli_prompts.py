@@ -1,6 +1,8 @@
 """Prompt preparation and verification helpers for Generate.cli."""
 from __future__ import annotations
 
+from dataclasses import dataclass
+
 try:
     from .cli_config import *  # noqa: F401,F403
 except ImportError:
