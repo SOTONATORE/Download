@@ -574,16 +574,8 @@ def test_reader_masks_secret_straddling_part_boundary(tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# Структура: Dockerfile, setup.sh
+# Структура: setup.sh
 # ---------------------------------------------------------------------------
-
-def test_dockerfile_copies_every_worker_module():
-    flat = (WORKER_DIR / "Dockerfile").read_text(encoding="utf-8").replace("\\\n", " ")
-    for py in sorted(WORKER_DIR.glob("*.py")):
-        if py.name == "__init__.py":
-            continue
-        assert f"Generate/worker/{py.name}" in flat, f"{py.name} не копируется в образ"
-    assert "COMFY_LOG_PATH=/workspace/comfyui.log" in flat
 
 
 def test_setup_sh_is_valid_bash_and_does_not_start_comfyui():

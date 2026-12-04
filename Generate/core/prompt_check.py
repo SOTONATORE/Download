@@ -951,11 +951,6 @@ def dangling_text_hits(text: str) -> list:
     return hits
 
 
-def _norm_lettering(text: str) -> str:
-    """Нормализация для сравнения надписи с репликой: нижний регистр, прямой апостроф, одиночные пробелы."""
-    return " ".join(text.replace(_TYPO_APOSTROPHE, "'").lower().split())
-
-
 # Слова-отрицания перед фразой надписи (нижний регистр, прямой апостроф); токен слова — \w с апострофом
 _NEGATION_WORDS = frozenset({
     "can't", "cannot", "don't", "not", "never", "no", "won't", "isn't", "aren't",

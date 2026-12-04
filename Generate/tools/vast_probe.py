@@ -50,7 +50,6 @@ import json
 import logging
 import math
 import os
-import re
 import statistics
 import sys
 import traceback

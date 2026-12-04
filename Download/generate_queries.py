@@ -1013,11 +1013,6 @@ def build_segment_block(
     return "\n".join(lines)
 
 
-def _format_context_line(s: Segment) -> str:
-    text = s.text if s.text else "(silence / no text)"
-    return f"[{s.index}] {text}"
-
-
 def _repair_round_rule(mode: int) -> str:
     """Дополнительное правило круга 2 REPAIR (только для него), зависит от режима источников."""
     base = (
@@ -2274,9 +2269,6 @@ def save_checkpoint(path: str, src_hash: str, results: dict, exhausted_models: d
 # ---------------------------------------------------------------------------
 # Общий пул ключей: параллельный запуск батчей и чанков REPAIR
 # ---------------------------------------------------------------------------
-
-class PoolRunStop(Exception):
-    """Внутренний сигнал: жёсткая ошибка одного работника останавливает новые задания."""
 
 
 def _make_client_cache(keys_pairs, http_timeout_ms: int) -> dict[str, "genai.Client"]:

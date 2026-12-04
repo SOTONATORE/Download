@@ -89,7 +89,7 @@ LOG_FORMAT = "%(asctime)s %(levelname)s %(name)s: %(message)s"
 STDOUT_HANDLER_NAME = "worker-stdout"
 # Файл вывода ComfyUI, который пишет setup.sh через tee (пусто = чтение не запускается)
 COMFY_LOG_ENV = "COMFY_LOG_PATH"
-# Сборка образа (WORKER_BUILD из Dockerfile, аргумент docker_build.yml): первая строка вывода и GET /logs
+# Версия/идентификатор сборки воркера (если задан WORKER_BUILD): первая строка вывода и GET /logs
 BUILD_ENV = "WORKER_BUILD"
 BUILD_UNKNOWN = "unknown"
 # Заголовок ответа GET /logs: номер последней строки; передаётся обратно как since (SPEC 8.4)

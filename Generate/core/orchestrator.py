@@ -436,25 +436,6 @@ def limit_log_lines(text: str, head: int = VAST_LOG_HEAD_LINES, tail: int = VAST
     return "\n".join(lines[:head] + [marker] + lines[-tail:]) + "\n"
 
 
-def _mapped_port(info: InstanceInfo, port: int) -> Optional[int]:
-    """Внешний порт Vast, проброшенный на внутренний port (поле ports экземпляра); None, если проброса нет."""
-    ports = info.raw.get("ports")
-    if isinstance(ports, str):
-        try:
-            ports = json.loads(ports)
-        except ValueError:
-            return None
-    if not isinstance(ports, dict):
-        return None
-    mapped = ports.get(f"{port}/tcp")
-    if isinstance(mapped, list) and mapped and isinstance(mapped[0], dict):
-        try:
-            return int(mapped[0].get("HostPort"))
-        except (TypeError, ValueError):
-            return None
-    return None
-
-
 def _pilot_verdict(code: Optional[int]) -> Optional[str]:
     """Вердикт пробы GET /system_stats: ok (200), auth_required (401/403), None — ждём дальше."""
     if code == 200:

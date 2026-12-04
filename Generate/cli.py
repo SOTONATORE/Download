@@ -34,7 +34,6 @@ import logging
 import math
 import os
 import re
-import shutil
 import signal
 import sys
 import tempfile
