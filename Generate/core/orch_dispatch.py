@@ -1,6 +1,11 @@
 from __future__ import annotations
 
 try:
+    from .orch_split import *  # noqa: F401,F403
+except ImportError:
+    from orch_split import *  # noqa: F401,F403
+
+try:
     from .orch_pilot import *  # noqa: F401,F403
     from .orch_artifacts import *  # noqa: F401,F403
 except ImportError:
@@ -675,7 +680,7 @@ class _DispatchMixin:
         else:
             entry = self._prompts.get(str(num))
             entry = entry if isinstance(entry, dict) else {}
-            is_i2v_video = Orchestrator._needs_input_image(self, slot)
+            is_i2v_video = type(self)._needs_input_image(self, slot)
             if is_i2v_video:
                 with self._lock_state():
                     if not hasattr(self, "_i2v_phase2_nums") or not isinstance(self._i2v_phase2_nums, set):

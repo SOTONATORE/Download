@@ -1,6 +1,11 @@
 from __future__ import annotations
 
 try:
+    from .orch_split import *  # noqa: F401,F403
+except ImportError:
+    from orch_split import *  # noqa: F401,F403
+
+try:
     from .orch_pilot import *  # noqa: F401,F403
     from .orch_artifacts import *  # noqa: F401,F403
 except ImportError:

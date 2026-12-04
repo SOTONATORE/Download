@@ -11,6 +11,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Callable, Optional
 
+LIST_RETRY_ATTEMPTS = 3
+LIST_RETRY_PAUSE_SEC = 5.0
+
 try:
     from .cli_config import *  # noqa: F401,F403
 except ImportError:

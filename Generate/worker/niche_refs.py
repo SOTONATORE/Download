@@ -1,11 +1,14 @@
 """Валидация профилей, payload и копирование референсов ниши."""
 from __future__ import annotations
 
+import logging
 import os
 import re
 import shutil
 from pathlib import Path
 from typing import Any, Dict, Optional, Tuple
+
+log = logging.getLogger("videogen.worker")
 
 try:
     from Generate.worker.comfy_client import REF_SLOTS
