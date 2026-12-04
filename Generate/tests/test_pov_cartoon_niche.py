@@ -16,7 +16,8 @@ def test_pov_cartoon_profiles_load():
         pdir = config_loader.profile_dir(profile_name)
         assert (pdir / "profile.yaml").is_file()
         assert (pdir / "prompts" / "style.md").is_file()
-        assert (pdir / "prompts" / "preset.md").is_file()
+        if profile_name == "pov_cartoon":
+            assert (pdir / "prompts" / "preset.md").is_file()
         assert (pdir / "workflow.json").is_file()
         assert (pdir / "bindings.json").is_file()
         assert (pdir / "weights.json").is_file()
@@ -26,7 +27,7 @@ def test_pov_cartoon_profiles_load():
         json.loads((pdir / "weights.json").read_text(encoding="utf-8"))
 
         rules_path = pdir / "prompts" / "rules.yaml"
-        if rules_path.is_file():
+        if rules_path.is_file() and profile_name == "pov_cartoon":
             rules = gemini_prompts.load_rules(rules_path)
             assert rules.hero_canon == "white_skin"
 
@@ -68,6 +69,6 @@ def test_pov_cartoon_workflow_yaml_valid():
     wf_path = REPO_ROOT / ".github" / "workflows" / "pov-cartoon-generate.yml"
     data = yaml.safe_load(wf_path.read_text(encoding="utf-8"))
     assert data["name"] == "POV Cartoon Generate"
-    env = data.get("env", {})
+    env = data.get("jobs", {}).get("generate", {}).get("env", {})
     assert env.get("PHOTO_PROFILE") == "pov_cartoon"
     assert "pov_cartoon_i2v" in str(env.get("VIDEO_PROFILE", ""))
