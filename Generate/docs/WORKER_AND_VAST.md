@@ -7,10 +7,12 @@
 - `switch_profile.sh` - переключение активного профиля модели на уже работающем воркере (например, с фото на I2V) с дозагрузкой недостающих весов.
 - `weights_download.sh` - скачивание весов через `aria2c` по плану из `core/weights_plan.py` с логированием прогресса (`core/weights_log.py`).
 - `install_gguf.sh` - установка кастомных нод GGUF в ComfyUI, если они требуются профилем.
-- `server.py` - HTTP-сервер воркера (порт `WORKER_HTTP_PORT`, по умолчанию `8000`):
-  - `GET /health` - статус готовности (`ok`, `comfy_alive`, `reason`).
-  - `GET /logs` - потоковое чтение логов с заголовком `X-Log-Next`.
-  - Приём задач генерации, загрузка входных изображений для I2V, выдача готовых файлов.
+- `server.py` - точка входа HTTP-сервера воркера (`WorkerApp`, порт `WORKER_HTTP_PORT`, по умолчанию `8000`) и re-export подмодулей:
+  - `worker_constants.py` - общие константы, пути и регулярные выражения.
+  - `worker_logging.py` - маскирование секретов, буфер логов (`LogBuffer`, `LogSegmentStore`) и настройка логирования.
+  - `task_manager.py` - очередь задач (`TaskManager`), `DeadManSwitch` и переключение профиля.
+  - `niche_refs.py` - копирование референсов ниш и валидация входных данных.
+  - `http_handler.py` - HTTP-маршруты (`/health`, `/logs`, `/profile`, `/task`, `/file`, `/ack`).
 - `comfy_client.py` и `comfy_output.py` - взаимодействие с API ComfyUI (`127.0.0.1:18188`) и извлечение результатов.
 - `telemetry.py` - сбор телеметрии GPU/VRAM и прогресса генерации.
 - `pilot_start.sh` - скрипт запуска для пилотных проверок (`pilot-comfyui.yml`).
