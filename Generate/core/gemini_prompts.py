@@ -527,13 +527,14 @@ RULES_FILE_NAME = "rules.yaml"
 RULES_KEYS = ("max_characters", "animals_count", "max_people_per_image", "small_objects", "speech", "weapons",
               "close_faces", "static_frame", "emotion", "subject_source", "horses_vehicles_animals_max", "children",
               "scene_motion_wording", "object_sets", "allowed_shot_items", "forbid_thick_vector", "sketch_style",
-              "dangling_text_check", "fire_hands")
+              "dangling_text_check", "fire_hands", "hero_canon")
 _RULES_INT_KEYS = ("max_characters", "max_people_per_image", "horses_vehicles_animals_max")
 _RULES_BOOL_KEYS = ("animals_count", "static_frame", "forbid_thick_vector", "sketch_style", "dangling_text_check")
 _RULES_SWITCH_FIELDS = {"small_objects": "small_objects_allowed", "speech": "speech_allowed",
                         "weapons": "weapons_allowed", "close_faces": "close_faces_allowed",
                         "object_sets": "object_sets_forbidden", "fire_hands": "fire_hands_allowed"}
 SCENE_MOTION_VALUES = ("keep", "drop", "allow")
+HERO_CANON_VALUES = ("stick", "white_skin")
 _NUMBER_WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight",
                  9: "nine", 10: "ten"}
 _EMOTION_SENTENCE = {
@@ -672,6 +673,10 @@ def _rule_scalar(key: str, value: str, source: str):
         if value not in SCENE_MOTION_VALUES:
             raise rules_error(source, f"ключ scene_motion_wording должен быть keep, drop или allow; получено «{value}».")
         return value
+    if key == "hero_canon":
+        if value not in HERO_CANON_VALUES:
+            raise rules_error(source, f"ключ hero_canon должен быть stick или white_skin; получено «{value}».")
+        return value
     choices = EMOTION_VALUES if key == "emotion" else SUBJECT_SOURCE_VALUES
     if value not in choices:
         raise rules_error(source, f"ключ {key} должен быть одним из: {', '.join(choices)}; получено «{value}».")
@@ -750,7 +755,7 @@ def _content_rules(media: str, max_characters: Optional[int] = None, rules: Opti
         _SHOW_ONLY_LINE
         + _people_line(media, max_characters, rv)
         + _CHILDREN_LINE
-        + (_NUDITY_LINE if max_characters is None else _TYPE_AB_CLOTHING_LINE)
+        + (_NUDITY_LINE if max_characters is None or rv.hero_canon == "white_skin" else _TYPE_AB_CLOTHING_LINE)
         + _horses_line(rv.horses_vehicles_animals_max)
         + ("" if rv.small_objects_allowed else _SMALL_OBJECTS_LINE)
         + (_OBJECT_SET_LINE if rv.object_sets_forbidden else "")
@@ -1929,7 +1934,7 @@ def _mouth_conflict(text: str) -> bool:
     return False
 
 
-def _batch_style_reasons(text: str, setting: str = "") -> list:
+def _batch_style_reasons(text: str, setting: str = "", hero_canon: str = "stick") -> list:
     """cartoon_photos (batch_passage): причины разбора по одному клипу. Пусто — всё в порядке.
 
     Русский: все проверки — по этому клипу (без квот на пакет): канон героя, «free of X», пустая табличка,
@@ -1937,7 +1942,8 @@ def _batch_style_reasons(text: str, setting: str = "") -> list:
     """
     reasons: list = []
     low = text.lower()
-    if _HERO_NAME_RX.search(text) and not all(part in low for part in _HERO_CANON_PARTS):
+    hero_parts = ("white skin",) if hero_canon == "white_skin" else _HERO_CANON_PARTS
+    if _HERO_NAME_RX.search(text) and not all(part in low for part in hero_parts):
         reasons.append(_HERO_CANON_REASON)
     if _FREE_OF_RX.search(text):
         reasons.append(_FREE_OF_REASON)
@@ -1954,7 +1960,7 @@ def _batch_style_reasons(text: str, setting: str = "") -> list:
         reasons.append(_UNAUTH_TEXT_REASON)
     if _ZERO_RX.search(text):
         reasons.append(_ZERO_PHRASE_REASON)
-    if _type_b_on_hero(text):
+    if hero_canon != "white_skin" and _type_b_on_hero(text):
         reasons.append(_TYPE_B_ON_HERO_REASON)
     if _mouth_conflict(text):
         reasons.append(_MOUTH_REASON)
@@ -1985,7 +1991,7 @@ def _find_all_problems(text: str, cfg: PromptConfig, refs=None, segment_text=Non
             problems.append(f"{REF_CODE_INVALID}: «{REF_COMBO_HINT}»")
     if cfg.batch_passage:
         # Русский: причины разбора — как у прочих флагов стиля, чтобы повтор получил английскую подсказку
-        problems += [_PARSE_PREFIX + r for r in _batch_style_reasons(text, setting)]
+        problems += [_PARSE_PREFIX + r for r in _batch_style_reasons(text, setting, cfg.rules.hero_canon)]
     return list(dict.fromkeys(problems))
 
 

@@ -26,6 +26,7 @@ on:
         options:
           - "none"
           - "cartoon"
+          - "pov_cartoon"
         default: "none"
       cartoon_i2v:
         description: "Для ниши cartoon: проверить двухэтапный I2V-конвейер (фото для всех + I2V-видео для выбранных)"

@@ -375,6 +375,7 @@ class RulesValues:
     sketch_style: bool = False                   # стиль эскиза (rules: sketch_style); отдельной проверки не включает
     dangling_text_check: bool = False            # незаконченный текст в кадре запрещён (rules: dangling_text_check)
     fire_hands_allowed: bool = False             # руки рядом с огнём разрешены (rules: fire_hands; по умолчанию запрещены)
+    hero_canon: str = "stick"                    # канон главного героя: stick (cartoon) | white_skin (pov_cartoon)
 
 
 def rule_skipped_codes(rules: RulesValues) -> frozenset:
