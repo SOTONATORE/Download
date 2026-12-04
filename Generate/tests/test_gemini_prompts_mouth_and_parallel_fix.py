@@ -61,9 +61,13 @@ class ParallelFixWithoutMainBatchesTest(unittest.TestCase):
                 for c in clips:
                     self.out[c.num] = c
 
+        from Generate.core import gemini_waves as _gw
         with mock.patch.object(gp, "_Builder", _FakeBuilder), \
+                mock.patch.object(_gw, "_Builder", _FakeBuilder), \
                 mock.patch.object(gp, "preset_text", return_value=""), \
+                mock.patch.object(_gw, "preset_text", return_value=""), \
                 mock.patch.object(gp, "_provider_key_count", return_value=10), \
+                mock.patch.object(_gw, "_provider_key_count", return_value=10), \
                 mock.patch.object(gp._WaveJob, "process_fix", stub_process_fix):
             results = gp.generate_prompts(
                 [], [], cfg, transport=object(), model="m", max_workers=10, provider="openrouter",

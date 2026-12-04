@@ -372,6 +372,8 @@ def test_cleanup_command_writes_summary_file(tmp_path, cleanup_env, monkeypatch)
     FakeCleanupVast.instances = [_inst(1, "gen-10", time.time() - 3600), _inst(2, "gen-11", time.time() - 3600)]
     monkeypatch.setattr(cli, "gh_run_status",
                         lambda repo, rid, runner=None: "completed" if rid == "10" else "in_progress")
+    monkeypatch.setattr(cli_vast_ops, "gh_run_status",
+                        lambda repo, rid, runner=None: "completed" if rid == "10" else "in_progress")
     summary = tmp_path / "summary.md"
     code = cli.main(["cleanup-vast", "--repo", "o/r", "--summary-file", str(summary)])
     text = summary.read_text(encoding="utf-8")
@@ -386,6 +388,7 @@ def test_cleanup_command_vast_client_error_is_runtime(capsys, monkeypatch):
         raise cli.VastRuntimeError("Vast API вернул HTTP 503: GET /api/v1/instances/")
 
     monkeypatch.setattr(cli, "VastClient", boom)
+    monkeypatch.setattr(cli_vast_ops, "VastClient", boom)
     assert cli.main(["cleanup-vast", "--repo", "o/r"]) == 3
 
 
@@ -487,6 +490,7 @@ def test_kill_cards_list_error_exits_nonzero_and_prints_warning(capsys, monkeypa
     client = _ListBrokenVast()
     client.list_exc = VastRuntimeError("сбой списка")
     monkeypatch.setattr(cli, "VastClient", lambda *a, **k: client)
+    monkeypatch.setattr(cli_vast_ops, "VastClient", lambda *a, **k: client)
     monkeypatch.setattr(cli.time, "sleep", lambda s: None)
     code = cli.cmd_kill_cards(argparse.Namespace(label=None, run_id="10", card_dir=""))
     captured = capsys.readouterr()

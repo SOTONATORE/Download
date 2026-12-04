@@ -1,5 +1,10 @@
 from __future__ import annotations
 
+try:
+    from .gq_config import *  # noqa: F401,F403
+except ImportError:
+    from gq_config import *  # noqa: F401,F403
+
 import json
 import logging
 import os
