@@ -280,7 +280,13 @@ class TaskManager:
         return None
 
     def get_input_dir(self) -> Path:
-        return self._input_dir if self._input_dir is not None else comfy_input_dir()
+        if self._input_dir is not None:
+            return self._input_dir
+        try:
+            from .niche_refs import comfy_input_dir
+        except ImportError:
+            from niche_refs import comfy_input_dir
+        return comfy_input_dir()
 
     def submit(self, num: int, prompt: str, num_frames: int, seed: int,
                refs: Optional[Tuple[int, ...]] = None,
