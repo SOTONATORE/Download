@@ -1,6 +1,16 @@
 """Vast card lifecycle, heartbeat watcher, cleanup, and release finalization for Generate.cli."""
 from __future__ import annotations
 
+import json
+import os
+import re
+import tempfile
+import time
+from dataclasses import dataclass
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Callable, Optional
+
 try:
     from .cli_config import *  # noqa: F401,F403
 except ImportError:

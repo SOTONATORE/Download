@@ -1,7 +1,9 @@
 """Prompt preparation and verification helpers for Generate.cli."""
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass
+from pathlib import Path
 
 try:
     from .cli_config import *  # noqa: F401,F403

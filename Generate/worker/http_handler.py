@@ -5,6 +5,7 @@ import hmac
 import json
 import logging
 import os
+import tempfile
 import traceback
 from http.server import BaseHTTPRequestHandler
 from typing import Any, Dict, Optional

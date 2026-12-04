@@ -6,9 +6,10 @@ import logging
 import os
 import re
 import sys
+import tempfile
 import threading
 from pathlib import Path
-from typing import Deque, Optional, Tuple
+from typing import Any, Callable, Deque, Optional, Tuple
 
 try:
     from .worker_constants import (

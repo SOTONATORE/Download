@@ -1,6 +1,12 @@
 """Main execution commands (cmd_check, cmd_run) for Generate.cli."""
 from __future__ import annotations
 
+import argparse
+import os
+import re
+import threading
+from pathlib import Path
+
 try:
     from .cli_config import *  # noqa: F401,F403
     from .cli_prompts import *  # noqa: F401,F403
