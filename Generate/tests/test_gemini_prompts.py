@@ -10,6 +10,7 @@ import httpx
 import pytest
 
 from Generate.core import gemini_prompts as gp
+from Generate.core import gemini_rules
 from Generate.core.gemini_prompts import (
     GeminiInputError, GeminiRuntimeError, PromptConfig, RealTransport,
     attach_style, build_requests, generate_prompts, merge_segments_into_sentences,
@@ -614,6 +615,7 @@ def test_generate_prompts_with_preset_ends_with_style(tmp_path, monkeypatch):
     presets.mkdir()
     (presets / "test.md").write_text("test\n", encoding="utf-8")
     monkeypatch.setattr(gp, "PRESETS_DIR", presets)
+    monkeypatch.setattr(gemini_rules, "PRESETS_DIR", presets)
     cfg = make_cfg(tmp_path, preset="test")
     t = FakeTransport([ok([1, 3], "A baker lifts a tray at dawn.")])
     res = generate_prompts(make_segments(), [1, 3], cfg, t, "m")

@@ -8,7 +8,7 @@ from types import SimpleNamespace
 import pytest
 import yaml
 
-from Generate import cli
+from Generate import cli, cli_config, cli_run, cli_vast_ops
 from Generate.core import config_loader as cl
 from Generate.core import openrouter_transport as ort
 from Generate.core.gemini_prompts import GeminiInputError
@@ -151,6 +151,7 @@ def test_make_transport_gemini_keeps_realtransport_kwargs(monkeypatch):
             captured.update(kwargs)
 
     monkeypatch.setattr(cli, "_find_symbol", lambda name, modules: FakeRealTransport)
+    monkeypatch.setattr(cli_config, "_find_symbol", lambda name, modules: FakeRealTransport)
     cfg = _cfg()
     # семейство задано явно: по умолчанию теперь openrouter
     cli._make_transport(cfg, cli.resolve_text_family(cfg, "gemini"))
@@ -204,7 +205,8 @@ def test_check_gemma_without_openrouter_key_fails_before_vast(capsys, missing_fi
     def vast_must_not_run(*args, **kwargs):
         raise AssertionError("VastClient не должен создаваться при check")
 
-    monkeypatch.setattr(cli, "VastClient", vast_must_not_run)
+    for mod in (cli, cli_run, cli_vast_ops):
+        monkeypatch.setattr(mod, "VastClient", vast_must_not_run)
     code = cli.main(["check", "--srt", str(DATA), "--missing", str(missing_file), "--text-model", "gemma"])
     cap = capsys.readouterr()
     assert code == cli.EXIT_INPUT

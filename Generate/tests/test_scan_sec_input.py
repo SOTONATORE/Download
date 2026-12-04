@@ -4,7 +4,7 @@
 """
 import pytest
 
-from Generate import cli
+from Generate import cli, cli_config, cli_prompts, cli_run, cli_vast_ops
 from Generate.core.config_loader import load_config
 
 
@@ -33,9 +33,10 @@ def test_value_below_five_times_step_is_rejected_before_rental(monkeypatch, miss
     def must_not_run(*_a, **_k):
         raise AssertionError("вызов Vast до проверки конфигурации")
 
-    monkeypatch.setattr(cli, "VastClient", must_not_run, raising=False)
-    monkeypatch.setattr(cli, "_make_transport", must_not_run, raising=False)
-    monkeypatch.setattr(cli, "_make_release_store", must_not_run, raising=False)
+    for mod in (cli, cli_config, cli_prompts, cli_run, cli_vast_ops):
+        monkeypatch.setattr(mod, "VastClient", must_not_run, raising=False)
+        monkeypatch.setattr(mod, "_make_transport", must_not_run, raising=False)
+        monkeypatch.setattr(mod, "_make_release_store", must_not_run, raising=False)
 
     code = cli.main(["run", "--scan-sec", "99", "--srt", "unused.srt",
                      "--missing", str(missing_file)])
@@ -51,7 +52,8 @@ def test_non_numeric_or_non_positive_value_is_rejected(bad, monkeypatch, missing
     def must_not_run(*_a, **_k):
         raise AssertionError("вызов Vast при неверном входе")
 
-    monkeypatch.setattr(cli, "VastClient", must_not_run, raising=False)
+    for mod in (cli, cli_run, cli_vast_ops):
+        monkeypatch.setattr(mod, "VastClient", must_not_run, raising=False)
     code = cli.main(["run", "--scan-sec", bad, "--srt", "unused.srt",
                      "--missing", str(missing_file)])
     assert code == cli.EXIT_INPUT

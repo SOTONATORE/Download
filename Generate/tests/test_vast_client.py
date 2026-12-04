@@ -776,12 +776,13 @@ def test_v1_ports_as_json_string_is_parsed(key):
 @pytest.fixture
 def cli_run(monkeypatch):
     """Внешнее для run подменено: оркестратор считает вызовы, Gemini и Release не трогаются."""
-    from Generate import cli
+    from Generate import cli, cli_run as cli_run_mod
     orchestrator_calls = []
-    monkeypatch.setattr(cli, "_build_timing", lambda cfg, profile: "T")
-    monkeypatch.setattr(cli, "_build_prompt_config", lambda *a, **k: "P")
-    monkeypatch.setattr(cli, "_make_transport", lambda cfg, family: "X")
-    monkeypatch.setattr(cli, "_make_release_store", lambda repo: "S")
+    for mod in (cli, cli_run_mod):
+        monkeypatch.setattr(mod, "_build_timing", lambda cfg, profile: "T")
+        monkeypatch.setattr(mod, "_build_prompt_config", lambda *a, **k: "P")
+        monkeypatch.setattr(mod, "_make_transport", lambda cfg, family: "X")
+        monkeypatch.setattr(mod, "_make_release_store", lambda repo: "S")
 
     def fake_run(*a, **k):
         orchestrator_calls.append(1)
@@ -789,11 +790,14 @@ def cli_run(monkeypatch):
         return types.SimpleNamespace(exit_code=0)
 
     monkeypatch.setattr(cli, "run_generation", fake_run)
+    monkeypatch.setattr(cli_run_mod, "run_generation", fake_run)
     return cli, orchestrator_calls
 
 
 def _cli_run(cli, monkeypatch, tmp_path, handler):
+    from Generate import cli_run as cli_run_mod
     monkeypatch.setattr(cli, "VastClient", lambda *a, **k: make(handler))
+    monkeypatch.setattr(cli_run_mod, "VastClient", lambda *a, **k: make(handler))
     m = tmp_path / "missing.txt"
     m.write_text("1\n", encoding="utf-8")
     return cli.main(["run", "--srt", str(SRT), "--missing", str(m)])

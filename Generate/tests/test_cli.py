@@ -10,7 +10,14 @@ from types import SimpleNamespace
 import httpx
 import pytest
 
-from Generate import cli
+from Generate import cli, cli_config, cli_prompts, cli_run, cli_vast_ops
+
+_CLI_MODS = (cli, cli_config, cli_prompts, cli_vast_ops, cli_run)
+
+
+def _patch_cli(monkeypatch, name, value):
+    for mod in _CLI_MODS:
+        monkeypatch.setattr(mod, name, value, raising=False)
 from Generate.core import vast_client
 from Generate.core.srt_parser import parse_srt, srt_hash
 from Generate.core import config_loader as _config_loader
@@ -136,7 +143,7 @@ def test_unexpected_exception_gives_3(capsys, monkeypatch):
     def boom(args):
         raise RuntimeError("СЕКРЕТНЫЙ-ТЕКСТ-ИСКЛЮЧЕНИЯ")
 
-    monkeypatch.setattr(cli, "cmd_run", boom)
+    _patch_cli(monkeypatch, "cmd_run", boom)
     code = cli.main(["run"])
     cap = capsys.readouterr()
     assert code == 3
@@ -178,12 +185,12 @@ def run_env(monkeypatch):
     FakeVast.instances = []
     FakeVast.credit = 10.0
     FakeVast.credit_error = None
-    monkeypatch.setattr(cli, "_build_timing", lambda cfg, profile: "TIMING")
-    monkeypatch.setattr(cli, "_build_prompt_config",
+    _patch_cli(monkeypatch, "_build_timing", lambda cfg, profile: "TIMING")
+    _patch_cli(monkeypatch, "_build_prompt_config",
                         lambda profile, batch_size, preset="none", **kw: ("CFG", profile, batch_size))
-    monkeypatch.setattr(cli, "_make_transport", lambda cfg, family: "TRANSPORT")
-    monkeypatch.setattr(cli, "_make_release_store", lambda repo: ("STORE", repo))
-    monkeypatch.setattr(cli, "VastClient", FakeVast)
+    _patch_cli(monkeypatch, "_make_transport", lambda cfg, family: "TRANSPORT")
+    _patch_cli(monkeypatch, "_make_release_store", lambda repo: ("STORE", repo))
+    _patch_cli(monkeypatch, "VastClient", FakeVast)
 
     def fake_run(*args, **kwargs):
         calls.append((args, kwargs))
@@ -193,7 +200,7 @@ def run_env(monkeypatch):
         total_needed=2, completed=2, failed=0, pending=0, skipped_done=1,
         spent_usd=0.5, exit_code=0, deadline_reached=False,
         budget_exceeded=False, cleanup_ok=True, cards_rented=1)
-    monkeypatch.setattr(cli, "run_generation", fake_run)
+    _patch_cli(monkeypatch, "run_generation", fake_run)
     fake_run.calls = calls
     return fake_run
 
@@ -353,7 +360,7 @@ def loaded_cfgs(monkeypatch):
         seen.append(cfg)
         return cfg, code
 
-    monkeypatch.setattr(cli, "_load_cfg", spy)
+    _patch_cli(monkeypatch, "_load_cfg", spy)
     return seen
 
 
@@ -449,7 +456,7 @@ def test_run_vast_key_missing_gives_2(capsys, run_env, missing_file, monkeypatch
     def boom(*a, **k):
         raise NoKey("Не задан ключ Vast")
 
-    monkeypatch.setattr(cli, "VastClient", boom)
+    _patch_cli(monkeypatch, "VastClient", boom)
     code = cli.main(_run_args(DATA, missing_file))
     cap = capsys.readouterr()
     assert code == 2
@@ -526,7 +533,7 @@ def test_credit_http_error_does_not_leak_key(capsys, run_env, missing_file, monk
         return httpx.Response(401, text=f"bad header {req.headers['Authorization']}")
 
     real = vast_client.VastClient(client=httpx.Client(transport=httpx.MockTransport(echo)))
-    monkeypatch.setattr(cli, "VastClient", lambda *a, **k: real)
+    _patch_cli(monkeypatch, "VastClient", lambda *a, **k: real)
     code = cli.main(_run_args(DATA, missing_file))
     cap = capsys.readouterr()
     assert code == 3
@@ -539,7 +546,7 @@ def test_run_setup_error_hides_text(capsys, run_env, missing_file, monkeypatch):
     def boom(cfg, family):
         raise ValueError(SECRET_VALUE)
 
-    monkeypatch.setattr(cli, "_make_transport", boom)
+    _patch_cli(monkeypatch, "_make_transport", boom)
     code = cli.main(_run_args(DATA, missing_file))
     cap = capsys.readouterr()
     assert code == 3
@@ -581,7 +588,7 @@ def kill_env(monkeypatch):
     KillVast.error = None
     KillVast.labels = []
     monkeypatch.delenv("GITHUB_RUN_ID", raising=False)
-    monkeypatch.setattr(cli, "VastClient", KillVast)
+    _patch_cli(monkeypatch, "VastClient", KillVast)
     return KillVast
 
 
@@ -636,7 +643,7 @@ def test_kill_client_init_failure_gives_3(capsys, monkeypatch):
     def boom(*a, **k):
         raise cli.VastError("Не задан ключ Vast")
 
-    monkeypatch.setattr(cli, "VastClient", boom)
+    _patch_cli(monkeypatch, "VastClient", boom)
     assert cli.main(["kill-cards", "--label", "x"]) == 3
 
 
@@ -695,8 +702,8 @@ def fin_env(monkeypatch):
     FakeUploader.done = {1, 2}
     FakeUploader.error = None
     store = FakeStore([SimpleNamespace(tag="x")])
-    monkeypatch.setattr(cli, "_make_release_store", lambda repo: store)
-    monkeypatch.setattr(cli, "ReleaseUploader", FakeUploader)
+    _patch_cli(monkeypatch, "_make_release_store", lambda repo: store)
+    _patch_cli(monkeypatch, "ReleaseUploader", FakeUploader)
     store.fake_uploader = FakeUploader
     return store
 
@@ -795,7 +802,7 @@ def test_finalize_failure_gives_3_and_hides_text(capsys, fin_env, prompts_file):
 
 # ---------------------------------------------------------------- структура
 
-CLI_SOURCE = pathlib.Path(cli.__file__).read_text(encoding="utf-8")
+CLI_SOURCE = "\n".join(pathlib.Path(m.__file__).read_text(encoding="utf-8") for m in _CLI_MODS)
 
 
 def test_no_api_key_names_in_code():
@@ -873,7 +880,7 @@ def test_check_rejects_removed_image_args(capsys, missing_file):
 
 def test_run_passes_loaded_bad_hosts_to_orchestrator(capsys, run_env, missing_file, monkeypatch):
     """Список плохих машин загружается один раз и передаётся оркестратору (SPEC 3, 8.2)."""
-    monkeypatch.setattr(cli, "load_bad_hosts", lambda *a, **k: frozenset({58482}))
+    _patch_cli(monkeypatch, "load_bad_hosts", lambda *a, **k: frozenset({58482}))
     assert cli.main(_run_args(DATA, missing_file)) == 0
     _, kwargs = run_env.calls[0]
     assert kwargs["excluded_machines"] == frozenset({58482})
@@ -883,7 +890,7 @@ def test_run_bad_hosts_error_stops_before_any_spend(capsys, run_env, missing_fil
     """Ошибка формата bad_hosts.txt: код 2, оркестратор не вызывается, в stderr назван номер строки."""
     def boom(*a, **k):
         raise cli.BadHostsError("неверный формат файла bad_hosts.txt: строка 2: test")
-    monkeypatch.setattr(cli, "load_bad_hosts", boom)
+    _patch_cli(monkeypatch, "load_bad_hosts", boom)
     assert cli.main(_run_args(DATA, missing_file)) == 2
     assert run_env.calls == []
     assert "строка 2" in capsys.readouterr().err
@@ -903,7 +910,7 @@ def test_orchestrator_input_error_is_exit_2_in_russian(capsys, run_env, missing_
     """Ошибка входа из оркестратора (нет run_id) — код 2 и текст на русском, без трейсбека."""
     def refuse(*args, **kwargs):
         raise cli.GeminiInputError("Не задан номер запуска (run_id): без него карты нельзя пометить меткой.")
-    monkeypatch.setattr(cli, "run_generation", refuse)
+    _patch_cli(monkeypatch, "run_generation", refuse)
     code = cli.main(_run_args(DATA, missing_file, "--worker-build", SHA))
     err = capsys.readouterr().err
     assert code == 2
@@ -917,7 +924,7 @@ def test_release_start_error_is_exit_2_in_russian(capsys, run_env, missing_file,
     """E1: служебный релиз не открыт или файл не загружен — код 2 до трат, текст на русском."""
     def refuse(*args, **kwargs):
         raise cli.ReleaseStartError("Не удалось загрузить missing.txt в служебный релиз: сбой. Запуск остановлен до трат.")
-    monkeypatch.setattr(cli, "run_generation", refuse)
+    _patch_cli(monkeypatch, "run_generation", refuse)
     code = cli.main(_run_args(DATA, missing_file, "--worker-build", SHA, "--run-id", "9"))
     err = capsys.readouterr().err
     assert code == 2
@@ -1105,7 +1112,7 @@ def _stop_after_kill(monkeypatch, hb):
         cli.finished_marker_path(hb).write_text("finished\n", encoding="utf-8")
         return code
 
-    monkeypatch.setattr(cli, "_watch_kill", kill_then_finish)
+    _patch_cli(monkeypatch, "_watch_kill", kill_then_finish)
 
 
 # проверка каждую 1 с: реальный сон наблюдателя короткий (по умолчанию 30 с)
@@ -1290,7 +1297,7 @@ def test_preset_reaches_prompt_config(capsys, run_env, missing_file, monkeypatch
         seen.append(preset)
         return ("CFG",)
 
-    monkeypatch.setattr(cli, "_build_prompt_config", fake_build)
+    _patch_cli(monkeypatch, "_build_prompt_config", fake_build)
     code = cli.main(_run_args(DATA, missing_file, "--preset", "pz"))
     assert code == cli.EXIT_OK
     assert seen == ["pz"]
@@ -1314,8 +1321,8 @@ def test_photo_profile_validator_rejects_video_type(tmp_path, monkeypatch, capsy
     folder = tmp_path / "vidonly"
     folder.mkdir()
     (folder / "profile.yaml").write_text("type: video\n", encoding="utf-8")
-    monkeypatch.setattr(cli, "profile_dir", lambda name: folder)
-    monkeypatch.setattr(cli, "load_profile_type", lambda name: "video")
+    _patch_cli(monkeypatch, "profile_dir", lambda name: folder)
+    _patch_cli(monkeypatch, "load_profile_type", lambda name: "video")
     assert cli._check_photo_profile("vidonly") == cli.EXIT_INPUT
     out = capsys.readouterr()
     assert "image" in out.out + out.err

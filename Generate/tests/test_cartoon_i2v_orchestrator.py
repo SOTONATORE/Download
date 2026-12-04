@@ -25,6 +25,7 @@ for _p in (_HERE.parents[2], _HERE.parents[1]):
 
 try:
     from Generate.core import orchestrator as orch
+    from Generate.core import orch_split
     from Generate.core import prompt_pipeline as pp
     from Generate.core import release_adapter as ra
     from Generate.core import vast_client as vc
@@ -33,6 +34,7 @@ try:
     )
 except ImportError:  # pragma: no cover
     from core import orchestrator as orch  # type: ignore
+    from core import orch_split  # type: ignore
     from core import prompt_pipeline as pp  # type: ignore
     from core import release_adapter as ra  # type: ignore
     from core import vast_client as vc  # type: ignore
@@ -206,6 +208,7 @@ def _make_i2v_rig(tmp_path, monkeypatch, *, missing=(1, 2, 3), entries: dict | N
     segs = _segments(range(1, max(missing) + 1))
 
     monkeypatch.setattr(orch, "parse_missing", lambda path, s: list(missing))
+    monkeypatch.setattr(orch_split, "parse_missing", lambda path, s: list(missing))
     monkeypatch.setattr(ra, "srt_hash", lambda s: FULL_HASH)
     monkeypatch.setattr(orch.go, "srt_hash", lambda s: FULL_HASH)
 

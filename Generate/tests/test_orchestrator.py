@@ -29,10 +29,12 @@ for _p in (_HERE.parents[2], _HERE.parents[1]):
 
 try:
     from Generate.core import orchestrator as orch
+    from Generate.core import orch_split
     from Generate.core import release_adapter as ra
     from Generate.core import vast_client as vc
 except ImportError:  # pragma: no cover
     from core import orchestrator as orch  # type: ignore
+    from core import orch_split  # type: ignore
     from core import release_adapter as ra  # type: ignore
     from core import vast_client as vc  # type: ignore
 
@@ -342,6 +344,7 @@ class Rig:
         self.missing = list(missing)
 
         monkeypatch.setattr(orch, "parse_missing", lambda path, segs: list(self.missing))
+        monkeypatch.setattr(orch_split, "parse_missing", lambda path, segs: list(self.missing))
         monkeypatch.setattr(orch.go, "generate_and_store", self.gemini)
         monkeypatch.setattr(ra, "srt_hash", lambda segs: FULL_HASH)
 

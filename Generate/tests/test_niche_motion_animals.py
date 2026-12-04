@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pytest
 
-from Generate import cli
+from Generate import cli, cli_prompts
 from Generate.core import gemini_prompts as gp
 from Generate.core import prompt_check as pc
 from Generate.core.gemini_prompts import PromptConfig, RulesValues
@@ -101,11 +101,13 @@ def _legacy_profile(tmp_path, monkeypatch, rules_text, profile_max_line):
     if rules_text is not None:
         (base / "prompts" / "rules.yaml").write_text(rules_text, encoding="utf-8")
     (base / "profile.yaml").write_text("type: image\n" + profile_max_line, encoding="utf-8")
-    monkeypatch.setattr(cli, "profile_dir", lambda name: tmp_path / name)
-    monkeypatch.setattr(cli, "_style_dir", lambda name: str(tmp_path))
-    monkeypatch.setattr(cli, "load_profile_type", lambda name: "image")
+    for mod in (cli, cli_prompts):
+        monkeypatch.setattr(mod, "profile_dir", lambda name: tmp_path / name)
+        monkeypatch.setattr(mod, "_style_dir", lambda name: str(tmp_path))
+        monkeypatch.setattr(mod, "load_profile_type", lambda name: "image")
     log = _Log()
     monkeypatch.setattr(cli, "log", log)
+    monkeypatch.setattr(cli_prompts, "log", log)
     return profile, log
 
 

@@ -9,7 +9,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from Generate import cli
+from Generate import cli, cli_vast_ops
 from Generate.core.gemini_prompts import GeminiRuntimeError
 from Generate.core.vast_client import InstanceInfo, VastInputError, VastRuntimeError
 
@@ -223,6 +223,7 @@ def _reset_fake_vast():
 @pytest.fixture
 def cleanup_env(monkeypatch):
     monkeypatch.setattr(cli, "VastClient", FakeCleanupVast)
+    monkeypatch.setattr(cli_vast_ops, "VastClient", FakeCleanupVast)
     return FakeCleanupVast
 
 
@@ -330,6 +331,7 @@ def test_cleanup_output_has_card_ids_not_addresses(capsys):
 def test_cleanup_command_exit_0_when_all_ok(capsys, cleanup_env, monkeypatch):
     FakeCleanupVast.instances = [_inst(1, "gen-10", time.time() - 7 * 3600)]
     monkeypatch.setattr(cli, "gh_run_status", lambda repo, rid, runner=None: "in_progress")
+    monkeypatch.setattr(cli_vast_ops, "gh_run_status", lambda repo, rid, runner=None: "in_progress")
     code = cli.main(["cleanup-vast", "--repo", "owner/repo"])
     assert code == 0
     assert FakeCleanupVast.destroyed == [1]          # старая карта уничтожена, хоть запуск и идёт
@@ -340,6 +342,7 @@ def test_cleanup_command_exit_3_when_destroy_fails(capsys, cleanup_env, monkeypa
     FakeCleanupVast.instances = [_inst(1, "gen-10", time.time() - 3600)]
     FakeCleanupVast.fail_ids = {1}
     monkeypatch.setattr(cli, "gh_run_status", lambda repo, rid, runner=None: "completed")
+    monkeypatch.setattr(cli_vast_ops, "gh_run_status", lambda repo, rid, runner=None: "completed")
     code = cli.main(["cleanup-vast", "--repo", "owner/repo"])
     assert code == 3
     assert "Traceback" not in capsys.readouterr().err
@@ -354,6 +357,7 @@ def test_cleanup_command_passes_repo_to_gh(cleanup_env, monkeypatch):
         return "completed"
 
     monkeypatch.setattr(cli, "gh_run_status", fake_status)
+    monkeypatch.setattr(cli_vast_ops, "gh_run_status", fake_status)
     cli.main(["cleanup-vast", "--repo", "owner/repo"])
     assert seen == [("owner/repo", "10")]
 
@@ -398,6 +402,7 @@ def test_cleanup_output_does_not_contain_key_canary(capsys, cleanup_env, monkeyp
     monkeypatch.setenv(VAST_TOKEN_ENV, CANARY)
     FakeCleanupVast.instances = [_inst(1, "gen-10", time.time() - 3600, ssh_host="203.0.113.9")]
     monkeypatch.setattr(cli, "gh_run_status", lambda repo, rid, runner=None: "completed")
+    monkeypatch.setattr(cli_vast_ops, "gh_run_status", lambda repo, rid, runner=None: "completed")
     cli.main(["cleanup-vast", "--repo", "o/r"])
     cap = capsys.readouterr()
     assert CANARY not in cap.out + cap.err

@@ -6,8 +6,9 @@ import pathlib
 
 import pytest
 
-from Generate import cli
+from Generate import cli, cli_config
 from Generate.core import orchestrator as orch
+from Generate.core import orch_split
 from Generate.core.gemini_prompts import GeminiInputError
 from Generate.core.missing import parse_missing
 from Generate.core.srt_parser import Segment
@@ -25,6 +26,7 @@ def _profile(tmp_path, monkeypatch, yaml_text):
     folder.mkdir()
     (folder / "profile.yaml").write_text(yaml_text, encoding="utf-8")
     monkeypatch.setattr(cli, "profile_dir", lambda profile: folder)
+    monkeypatch.setattr(cli_config, "profile_dir", lambda profile: folder)
     return "niche"
 
 
@@ -41,6 +43,7 @@ def _fail_if_called(*args, **kwargs):
 def test_segments_all_gives_srt_numbers_in_ascending_order(tmp_path, monkeypatch):
     profile = _profile(tmp_path, monkeypatch, "name: cartoon\nsegments: all\n")
     monkeypatch.setattr(orch, "parse_missing", _fail_if_called)
+    monkeypatch.setattr(orch_split, "parse_missing", _fail_if_called)
     segs = _segs(9, 2, 5, 1)
     assert cli._segments_mode(profile) == "all"
     assert orch.wanted_segment_numbers(segs, tmp_path / "missing.txt", True) == [1, 2, 5, 9]
@@ -64,6 +67,7 @@ def test_unknown_segments_value_is_russian_error_naming_value(tmp_path, monkeypa
 
 def test_generation_list_with_all_ignores_two_number_missing_file(tmp_path, monkeypatch):
     monkeypatch.setattr(orch, "parse_missing", _fail_if_called)
+    monkeypatch.setattr(orch_split, "parse_missing", _fail_if_called)
     path = _missing(tmp_path, "2\n4\n")
     segs = _segs(1, 2, 3, 4, 5, 6)
     assert orch.wanted_segment_numbers(segs, path, True) == [1, 2, 3, 4, 5, 6]

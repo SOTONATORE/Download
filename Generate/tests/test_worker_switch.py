@@ -16,7 +16,7 @@ except ImportError:  # pragma: no cover
     from worker import server as srv  # type: ignore
 
 GEN = Path(__file__).resolve().parents[1]
-SERVER = GEN / "worker" / "server.py"
+WORKER_CONSTANTS = GEN / "worker" / "worker_constants.py"
 MODEL_CONSTANTS = GEN / "core" / "model_constants.py"
 SETUP = GEN / "worker" / "setup.sh"
 WEIGHTS_DOWNLOAD = GEN / "worker" / "weights_download.sh"
@@ -31,10 +31,10 @@ def _pattern_in(path: Path) -> str:
     return match.group(1)
 
 
-# --- шаблон имени профиля: копия в server.py равна core/model_constants.py ---
+# --- шаблон имени профиля: копия в worker_constants.py равна core/model_constants.py ---
 
 def test_profile_name_pattern_in_server_equals_model_constants():
-    assert _pattern_in(SERVER) == _pattern_in(MODEL_CONSTANTS)
+    assert _pattern_in(WORKER_CONSTANTS) == _pattern_in(MODEL_CONSTANTS)
     assert srv.PROFILE_NAME_PATTERN == _pattern_in(MODEL_CONSTANTS)
 
 

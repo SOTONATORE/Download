@@ -10,6 +10,7 @@ import pytest
 
 from Generate.cli import _ReworkCounter
 from Generate.core import gemini_prompts as gp
+from Generate.core import gemini_waves
 from Generate.core.gemini_prompts import GeminiRuntimeError, PromptConfig, generate_prompts
 from Generate.core.srt_parser import Segment
 
@@ -122,6 +123,7 @@ class _LengthTransport:
 
 def _one_key(monkeypatch):
     monkeypatch.setattr(gp, "_provider_key_count", lambda provider: 1)
+    monkeypatch.setattr(gemini_waves, "_provider_key_count", lambda provider: 1)
 
 
 # г. Деление по лимиту вывода: x.1 и x.2 по 12 и 13 клипов, по одному вызову
@@ -130,6 +132,7 @@ def test_length_error_splits_batch_into_halves(tmp_path, monkeypatch):
     _one_key(monkeypatch)
     logger = mock.MagicMock()
     monkeypatch.setattr(gp, "log", logger)
+    monkeypatch.setattr(gemini_waves, "log", logger)
     t = _LengthTransport(fail=lambda nums: nums == list(range(1, 26)))
     res = generate_prompts(_segs(30), list(range(1, 31)), _cfg(tmp_path, 25), t, "m")
 
@@ -149,6 +152,7 @@ def test_length_error_splits_batch_into_halves(tmp_path, monkeypatch):
 def test_half_failing_again_is_flagged_and_run_continues(tmp_path, monkeypatch):
     _one_key(monkeypatch)
     monkeypatch.setattr(gp, "log", mock.MagicMock())
+    monkeypatch.setattr(gemini_waves, "log", mock.MagicMock())
     t = _LengthTransport(fail=lambda nums: 1 in nums)         # номер 1 есть в батче и в первой половине
     res = generate_prompts(_segs(30), list(range(1, 31)), _cfg(tmp_path, 25), t, "m")
 
@@ -198,6 +202,7 @@ def test_fix_round_barrier(tmp_path, monkeypatch):
     # пакете первого; ни один клип не потерян; ни один клип не исправлен дважды в одном пакете; rework_round
     # увеличен ровно на одно исправление каждого клипа.
     monkeypatch.setattr(gp, "log", mock.MagicMock())
+    monkeypatch.setattr(gemini_waves, "log", mock.MagicMock())
     t = _FixOverlapTransport()
     pool = gp.SharedBatchPool({"photo": 2})
     res = gp.generate_prompts(_segs(50), list(range(1, 51)), _cfg(tmp_path, 25), t, "m",
@@ -214,6 +219,7 @@ def test_fix_round_barrier(tmp_path, monkeypatch):
 def test_non_length_runtime_error_still_stops(tmp_path, monkeypatch):
     _one_key(monkeypatch)
     monkeypatch.setattr(gp, "log", mock.MagicMock())
+    monkeypatch.setattr(gemini_waves, "log", mock.MagicMock())
 
     class _Failing:
         calls = 0

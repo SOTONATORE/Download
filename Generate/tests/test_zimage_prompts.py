@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-from Generate import cli
+from Generate import cli, cli_config, cli_prompts
 from Generate.core import config_loader
 
 GENERATE_DIR = Path(__file__).resolve().parents[1]
@@ -57,7 +57,8 @@ class _FakePromptConfig:
 
 @pytest.fixture
 def fake_cls(monkeypatch):
-    monkeypatch.setattr(cli, "_find_symbol", lambda name, modules: _FakePromptConfig)
+    for mod in (cli, cli_config, cli_prompts):
+        monkeypatch.setattr(mod, "_find_symbol", lambda name, modules: _FakePromptConfig)
     return _FakePromptConfig
 
 
@@ -92,7 +93,8 @@ def test_zimage_style_body_has_no_forbidden_ru_stems():
 
 
 def test_image_profile_uses_own_style_path(monkeypatch, tmp_path, fake_cls):
-    monkeypatch.setattr(cli, "STYLE_DIR", str(tmp_path))
+    for mod in (cli, cli_config, cli_prompts):
+        monkeypatch.setattr(mod, "STYLE_DIR", str(tmp_path))
     # profile_dir строит путь как MODEL_PROFILES_DIR / "models" / name, поэтому профили кладём в подпапку models
     profiles_root = tmp_path / "models"
     monkeypatch.setattr(config_loader, "MODEL_PROFILES_DIR", profiles_root)
@@ -108,7 +110,8 @@ def test_image_profile_uses_own_style_path(monkeypatch, tmp_path, fake_cls):
 
 
 def test_video_profile_builds_config(monkeypatch, tmp_path, fake_cls):
-    monkeypatch.setattr(cli, "STYLE_DIR", str(tmp_path))
+    for mod in (cli, cli_config, cli_prompts):
+        monkeypatch.setattr(mod, "STYLE_DIR", str(tmp_path))
     profiles_root = tmp_path / "models"
     monkeypatch.setattr(config_loader, "MODEL_PROFILES_DIR", profiles_root)
     write_profile(profiles_root / "models", "fake_video", "video")
@@ -119,7 +122,8 @@ def test_video_profile_builds_config(monkeypatch, tmp_path, fake_cls):
 
 
 def test_missing_type_raises(monkeypatch, tmp_path, fake_cls):
-    monkeypatch.setattr(cli, "STYLE_DIR", str(tmp_path))
+    for mod in (cli, cli_config, cli_prompts):
+        monkeypatch.setattr(mod, "STYLE_DIR", str(tmp_path))
     profiles_root = tmp_path / "models"
     monkeypatch.setattr(config_loader, "MODEL_PROFILES_DIR", profiles_root)
     write_profile(profiles_root / "models", "fake_missing_type", None)
@@ -133,7 +137,8 @@ def test_missing_type_raises(monkeypatch, tmp_path, fake_cls):
 
 
 def test_image_profile_missing_style_raises_with_path_and_profile(monkeypatch, tmp_path, fake_cls):
-    monkeypatch.setattr(cli, "STYLE_DIR", str(tmp_path))
+    for mod in (cli, cli_config, cli_prompts):
+        monkeypatch.setattr(mod, "STYLE_DIR", str(tmp_path))
     profiles_root = tmp_path / "models"
     monkeypatch.setattr(config_loader, "MODEL_PROFILES_DIR", profiles_root)
     write_profile(profiles_root / "models", "fake_image_missing", "image")

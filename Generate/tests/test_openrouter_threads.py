@@ -10,6 +10,7 @@ from unittest import mock
 import pytest
 
 from Generate.core import gemini_prompts as gp
+from Generate.core import gemini_waves
 from Generate.core.gemini_prompts import PromptConfig, generate_prompts, openrouter_thread_count
 from Generate.core.srt_parser import Segment
 
@@ -53,8 +54,10 @@ def test_thread_count_without_value_is_one_thread_per_key():
 def test_generate_prompts_openrouter_uses_sends_per_window_per_key(tmp_path, monkeypatch):
     # 2 ключа × 10 отправок = 20 потоков; 25 номеров по одному в батч дают 25 батчей, так что 20 достижимо
     monkeypatch.setattr(gp, "_provider_key_count", lambda provider: 2)
+    monkeypatch.setattr(gemini_waves, "_provider_key_count", lambda provider: 2)
     logger = mock.MagicMock()
     monkeypatch.setattr(gp, "log", logger)
+    monkeypatch.setattr(gemini_waves, "log", logger)
     segments = [Segment(n, 0, 1000, f"Scene {n} shows a quiet street.") for n in range(1, 26)]
     wanted = list(range(1, 26))
 

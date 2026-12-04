@@ -8,6 +8,7 @@ from pathlib import Path
 import pytest
 
 from Generate.core import gemini_prompts as gp
+from Generate.core import gemini_rules
 from Generate.core.gemini_prompts import GeminiInputError
 
 NICHE_DIR = Path(__file__).resolve().parents[1] / "Nishes" / "cartoon"
@@ -75,6 +76,7 @@ def test_named_preset_wins_over_niche_file(tmp_path, monkeypatch):
     presets.mkdir()
     (presets / "named.md").write_text("Named preset text.\n", encoding="utf-8")
     monkeypatch.setattr(gp, "PRESETS_DIR", presets)
+    monkeypatch.setattr(gemini_rules, "PRESETS_DIR", presets)
     assert gp.preset_text("named", str(NICHE_DIR / "prompts" / "preset.md")) == "Named preset text."
 
 

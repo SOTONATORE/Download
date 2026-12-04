@@ -10,7 +10,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from Generate import cli
+from Generate import cli, cli_prompts
 from Generate.core import gemini_prompts as gp
 from Generate.core import prompt_check as pc
 from Generate.core import prompt_pipeline as pp
@@ -304,6 +304,7 @@ def test_prepare_prompts_only_i2v_inspects_photo_and_video_prompts(monkeypatch, 
 
     monkeypatch.setattr(pp, "build_i2v_prompts", fake_build_i2v)
     monkeypatch.setattr(cli, "_make_transport", lambda cfg, family: SimpleNamespace())
+    monkeypatch.setattr(cli_prompts, "_make_transport", lambda cfg, family: SimpleNamespace())
 
     ns = argparse.Namespace(
         srt=str(srt_file),

@@ -597,7 +597,8 @@ def test_setup_sh_is_valid_bash_and_does_not_start_comfyui():
 def test_worker_reads_comfyui_log_from_template_env():
     """A2 (в): воркер читает лог ComfyUI шаблона по COMFY_TEMPLATE_LOG_PATH, префикс [comfyui]."""
     text = (WORKER_DIR / "server.py").read_text(encoding="utf-8")
-    assert 'TEMPLATE_COMFY_LOG_ENV = "COMFY_TEMPLATE_LOG_PATH"' in text
+    const_text = (WORKER_DIR / "worker_constants.py").read_text(encoding="utf-8")
+    assert 'TEMPLATE_COMFY_LOG_ENV = "COMFY_TEMPLATE_LOG_PATH"' in const_text
     assert "template_log_path=os.environ.get(TEMPLATE_COMFY_LOG_ENV" in text
-    assert 'TEMPLATE_COMFY_PREFIX = "[comfyui] "' in text
+    assert 'TEMPLATE_COMFY_PREFIX = "[comfyui] "' in const_text
     assert "ComfyOutputReader(" in text and "self.template_reader" in text

@@ -10,11 +10,13 @@ import json
 try:
     from Generate.core import gemini_prompts as gp
     from Generate.core import orchestrator as orch
+    from Generate.core import orch_split
     from Generate.core import prompt_pipeline as pp
     from Generate.core.srt_parser import Segment as SrtSegment
 except ImportError:  # запуск из каталога Generate
     from core import gemini_prompts as gp  # type: ignore
     from core import orchestrator as orch  # type: ignore
+    from core import orch_split  # type: ignore
     from core import prompt_pipeline as pp  # type: ignore
     from core.srt_parser import Segment as SrtSegment  # type: ignore
 
@@ -183,6 +185,7 @@ def _orc_for_run(tmp_path, split: dict, photo_profile):
 
 def test_photo_numbers_known_before_generate(tmp_path, monkeypatch):
     monkeypatch.setattr(orch, "parse_missing", lambda path, segments: [1, 2, 3, 4])
+    monkeypatch.setattr(orch_split, "parse_missing", lambda path, segments: [1, 2, 3, 4])
     orc, seen = _orc_for_run(tmp_path, {"video": [1, 3], "photo": [2, 4]}, photo_profile="zimage_turbo")
     orc._run_body()
     assert seen == [{2, 4}]          # фото-номера уже известны, когда вызывается _generate
@@ -191,6 +194,7 @@ def test_photo_numbers_known_before_generate(tmp_path, monkeypatch):
 
 def test_video_only_photo_set_empty(tmp_path, monkeypatch):
     monkeypatch.setattr(orch, "parse_missing", lambda path, segments: [1, 2, 3, 4])
+    monkeypatch.setattr(orch_split, "parse_missing", lambda path, segments: [1, 2, 3, 4])
     # photo_profile None: даже если split содержит фото-номера, множество пустое (как раньше)
     orc, seen = _orc_for_run(tmp_path, {"video": [1, 2, 3, 4], "photo": [2, 4]}, photo_profile=None)
     assert orc._photo_nums == set()  # до запуска
@@ -201,6 +205,7 @@ def test_video_only_photo_set_empty(tmp_path, monkeypatch):
 
 def test_partition_same_for_generate_and_verify_rule(tmp_path, monkeypatch):
     monkeypatch.setattr(orch, "parse_missing", lambda path, segments: [1, 2, 3, 4])
+    monkeypatch.setattr(orch_split, "parse_missing", lambda path, segments: [1, 2, 3, 4])
     split = {"video": [1, 3], "photo": [2, 4]}
     orc, seen = _orc_for_run(tmp_path, split, photo_profile="zimage_turbo")
     orc._run_body()

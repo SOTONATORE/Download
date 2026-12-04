@@ -6,6 +6,7 @@ import pathlib
 import pytest
 
 from Generate.core import gemini_prompts as gp
+from Generate.core import gemini_rules
 from Generate.core.gemini_prompts import GeminiInputError, PromptConfig, build_system_instruction
 from Generate.core.srt_parser import Segment
 
@@ -27,6 +28,7 @@ def presets(tmp_path, monkeypatch):
     d = tmp_path / "prompts"
     d.mkdir()
     monkeypatch.setattr(gp, "PRESETS_DIR", d)
+    monkeypatch.setattr(gemini_rules, "PRESETS_DIR", d)
     return d
 
 
