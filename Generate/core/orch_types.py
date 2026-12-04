@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+OUT_OF_MEMORY_TEXT = "out of memory"
+
 import errno
 import hashlib
 import inspect

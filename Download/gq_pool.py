@@ -15,6 +15,7 @@ from google.genai import types
 try:
     from .gq_checkpoint import save_checkpoint
     from .gq_config import (
+    CONTEXT_WINDOW,
         AllModelsQuotaExhaustedError,
         DEFAULT_HTTP_TIMEOUT_SECONDS,
         DEFAULT_MEDIA_MODE,
@@ -41,6 +42,7 @@ try:
 except ImportError:
     from gq_checkpoint import save_checkpoint
     from gq_config import (
+    CONTEXT_WINDOW,
         AllModelsQuotaExhaustedError,
         DEFAULT_HTTP_TIMEOUT_SECONDS,
         DEFAULT_MEDIA_MODE,

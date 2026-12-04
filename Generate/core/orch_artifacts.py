@@ -145,6 +145,7 @@ class RunArtifact:
         # единственный писатель instance.json: поля адреса, ssh и env удаляются до записи (этап 9а);
         # поле ports сохраняется только с внутренними портами 8000 и 18188, значения «***» (SPEC 0.1)
         data = remove_instance_fields(raw)
+        from .orch_pilot import _internal_ports_view
         view = _internal_ports_view(raw)
         if view is not None:
             data["ports"] = view

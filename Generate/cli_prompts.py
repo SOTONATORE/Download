@@ -2,6 +2,9 @@
 from __future__ import annotations
 
 import math
+import re
+
+VERIFY_REWORK_RE = re.compile(r"Prompt for segment_index (\d+):")
 from dataclasses import dataclass
 from pathlib import Path
 
