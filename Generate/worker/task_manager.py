@@ -354,7 +354,10 @@ class TaskManager:
                 log.error("Не удалось удалить файл клипа: %s.", type(exc).__name__)
         if input_image is not None:
             try:
-                from .niche_refs import comfy_input_dir
+                try:
+                    from .niche_refs import comfy_input_dir
+                except ImportError:
+                    from niche_refs import comfy_input_dir
                 inp_dir = self.get_input_dir() if hasattr(self, "get_input_dir") else comfy_input_dir()
                 (inp_dir / input_image).unlink(missing_ok=True)
             except OSError as exc:
