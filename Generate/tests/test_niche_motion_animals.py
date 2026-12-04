@@ -101,7 +101,7 @@ def _legacy_profile(tmp_path, monkeypatch, rules_text, profile_max_line):
     if rules_text is not None:
         (base / "prompts" / "rules.yaml").write_text(rules_text, encoding="utf-8")
     (base / "profile.yaml").write_text("type: image\n" + profile_max_line, encoding="utf-8")
-    import cli_config
+    from Generate import cli_config
     for mod in (cli, cli_prompts, cli_config):
         monkeypatch.setattr(mod, "profile_dir", lambda name: tmp_path / name, raising=False)
         monkeypatch.setattr(mod, "_style_dir", lambda name: str(tmp_path), raising=False)
@@ -109,6 +109,7 @@ def _legacy_profile(tmp_path, monkeypatch, rules_text, profile_max_line):
     log = _Log()
     monkeypatch.setattr(cli, "log", log)
     monkeypatch.setattr(cli_prompts, "log", log)
+    monkeypatch.setattr(cli_config, "log", log)
     return profile, log
 
 

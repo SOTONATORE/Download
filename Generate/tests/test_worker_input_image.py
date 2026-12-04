@@ -241,7 +241,7 @@ def test_post_input_image_auth_validation_and_atomic_write(make_i2v_app, monkeyp
 
         # Превышение лимита размера -> 413 (локальный патч: COMFY_INPUT_DIR фикстуры не откатывается)
         with monkeypatch.context() as m:
-            import http_handler
+            from Generate.worker import http_handler
             m.setattr(srv, "MAX_INPUT_IMAGE_BYTES", 10)
             m.setattr(http_handler, "MAX_INPUT_IMAGE_BYTES", 10)
             resp_413 = c.post("/input_image?name=clip_1.png", content=b"x" * 11)

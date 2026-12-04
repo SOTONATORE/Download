@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Callable, Optional
 
 LIST_RETRY_ATTEMPTS = 3
-LIST_UNRELIABLE_LINE = "Список карт Vast ненадёжен (пустой или с ошибкой): наличие карт не подтверждено."
+LIST_UNRELIABLE_LINE = "Список карт Vast ненадёжен (пустой или с ошибкой): наличие карт не подтверждено, уборка не завершена."
 LIST_RETRY_PAUSE_SEC = 5.0
 
 try:

@@ -1218,7 +1218,7 @@ def tmp_profiles(tmp_path, monkeypatch):
                     root / "models" / "ltx25")
     presets = tmp_path / "presets"
     presets.mkdir()
-    import gemini_rules as _gemini_rules
+    from Generate.core import gemini_rules as _gemini_rules
     monkeypatch.setattr(_config_loader, "MODEL_PROFILES_DIR", root)
     monkeypatch.setattr(_gemini_prompts, "PRESETS_DIR", presets)
     monkeypatch.setattr(_gemini_rules, "PRESETS_DIR", presets)
