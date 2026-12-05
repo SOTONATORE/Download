@@ -1,286 +1,56 @@
 {
   "schema_version": 1,
-  "language": "pt",
+  "language": "de",
   "mood_segments": [
-    {
-      "start": 0.0,
-      "end": 133.9,
-      "mood": "curiosity",
-      "fade_out_sec": 15.0
-    },
-    {
-      "start": 133.9,
-      "end": 326.6,
-      "mood": "calm",
-      "fade_out_sec": 15.0
-    },
-    {
-      "start": 326.6,
-      "end": 452.4,
-      "mood": "curiosity",
-      "fade_out_sec": 15.0
-    },
-    {
-      "start": 452.4,
-      "end": 742.6,
-      "mood": "tension",
-      "fade_out_sec": 18.0
-    },
-    {
-      "start": 742.6,
-      "end": 825.4,
-      "mood": "reveal",
-      "fade_out_sec": 15.0
-    },
-    {
-      "start": 825.4,
-      "end": 1053.3,
-      "mood": "tension",
-      "fade_out_sec": 18.0
-    },
-    {
-      "start": 1053.3,
-      "end": 1136.6,
-      "mood": "reveal",
-      "fade_out_sec": 15.0
-    },
-    {
-      "start": 1136.6,
-      "end": 1299.2,
-      "mood": "tension",
-      "fade_out_sec": 0.0
-    }
+    {"start": 0.0, "end": 49.9, "mood": "curiosity", "fade_out_sec": 0.0},
+    {"start": 49.9, "end": 145.7, "mood": "tension", "fade_out_sec": 0.0},
+    {"start": 145.7, "end": 239.9, "mood": "calm", "fade_out_sec": 0.0},
+    {"start": 239.9, "end": 334.0, "mood": "curiosity", "fade_out_sec": 0.0},
+    {"start": 334.0, "end": 600.3, "mood": "tension", "fade_out_sec": 15.0},
+    {"start": 600.3, "end": 666.4, "mood": "calm", "fade_out_sec": 0.0},
+    {"start": 666.4, "end": 832.4, "mood": "tension", "fade_out_sec": 15.0},
+    {"start": 832.4, "end": 889.0, "mood": "action", "fade_out_sec": 0.0},
+    {"start": 889.0, "end": 921.9, "mood": "tension", "fade_out_sec": 0.0},
+    {"start": 921.9, "end": 1007.2, "mood": "calm", "fade_out_sec": 0.0},
+    {"start": 1007.2, "end": 1079.2, "mood": "reveal", "fade_out_sec": 15.0},
+    {"start": 1079.2, "end": 1304.6, "mood": "tension", "fade_out_sec": 0.0},
+    {"start": 1304.6, "end": 1413.2, "mood": "reveal", "fade_out_sec": 0.0}
   ],
   "hard_music_cuts": [
-    {
-      "start": 133.9,
-      "duration": 2.5,
-      "reason": "origin_shift"
-    },
-    {
-      "start": 369.5,
-      "duration": 2.5,
-      "reason": "pasteurization_twist"
-    },
-    {
-      "start": 452.4,
-      "duration": 3.0,
-      "reason": "midpoint_reset"
-    },
-    {
-      "start": 624.4,
-      "duration": 2.5,
-      "reason": "highway_seizures"
-    },
-    {
-      "start": 825.4,
-      "duration": 3.0,
-      "reason": "fda_1949_wall"
-    },
-    {
-      "start": 1053.3,
-      "duration": 2.5,
-      "reason": "france_gold_reversal"
-    },
-    {
-      "start": 1136.6,
-      "duration": 3.0,
-      "reason": "remaining_trap"
-    }
+    {"start": 49.9, "duration": 2.5, "reason": "flashback_to_firing"},
+    {"start": 506.2, "duration": 3.0, "reason": "2am_crisis_job_board"},
+    {"start": 666.4, "duration": 2.5, "reason": "midpoint_markus_raststaette"},
+    {"start": 889.0, "duration": 2.5, "reason": "tuebingen_test_crisis"},
+    {"start": 1079.2, "duration": 3.0, "reason": "return_to_cafe_showdown"},
+    {"start": 1304.6, "duration": 3.0, "reason": "holger_silence_and_concession"}
   ],
-  "ambience_segments": [],
+  "ambience_segments": [
+    {"start": 0.0, "end": 49.9, "ambience": "cafe_quiet"},
+    {"start": 49.9, "end": 145.7, "ambience": "office_quiet"},
+    {"start": 666.4, "end": 832.4, "ambience": "highway_rest_stop"},
+    {"start": 1079.2, "end": 1383.2, "ambience": "cafe_rain"}
+  ],
   "accent_subtitles": [
-    {
-      "start": 7.44,
-      "end": 9.57,
-      "text": "BARRA O PRODUTO",
-      "style": "danger"
-    },
-    {
-      "start": 13.36,
-      "end": 15.36,
-      "text": "MEDALHAS DE OURO",
-      "style": "positive"
-    },
-    {
-      "start": 89.07,
-      "end": 91.67,
-      "text": "PAREDE RÍGIDA",
-      "style": "danger"
-    },
-    {
-      "start": 111.2,
-      "end": 113.44,
-      "text": "CORRIDA DO OURO",
-      "style": "neutral"
-    },
-    {
-      "start": 130.8,
-      "end": 133.08,
-      "text": "DENTRO DE CASA",
-      "style": "danger"
-    },
-    {
-      "start": 172.72,
-      "end": 175.44,
-      "text": "LEITE CRU",
-      "style": "neutral"
-    },
-    {
-      "start": 212.65,
-      "end": 215.21,
-      "text": "O PINGO",
-      "style": "positive"
-    },
-    {
-      "start": 261.74,
-      "end": 263.94,
-      "text": "ASSINATURA ÚNICA",
-      "style": "positive"
-    },
-    {
-      "start": 315.38,
-      "end": 316.89,
-      "text": "CICLO VIVO",
-      "style": "positive"
-    },
-    {
-      "start": 329.11,
-      "end": 331.35,
-      "text": "TÁBUAS DE MADEIRA",
-      "style": "neutral"
-    },
-    {
-      "start": 348.43,
-      "end": 351.31,
-      "text": "DESASTRE TÉCNICO",
-      "style": "danger"
-    },
-    {
-      "start": 397.78,
-      "end": 400.5,
-      "text": "VARRE DO MAPA",
-      "style": "danger"
-    },
-    {
-      "start": 421.88,
-      "end": 424.44,
-      "text": "PERDE A ALMA",
-      "style": "danger"
-    },
-    {
-      "start": 469.83,
-      "end": 472.31,
-      "text": "ARMADILHA GIGANTE",
-      "style": "danger"
-    },
-    {
-      "start": 502.62,
-      "end": 505.22,
-      "text": "NÃO FECHA",
-      "style": "danger"
-    },
-    {
-      "start": 526.42,
-      "end": 528.94,
-      "text": "ARMADILHA LEGAL",
-      "style": "danger"
-    },
-    {
-      "start": 622.07,
-      "end": 623.59,
-      "text": "CLANDESTINIDADE",
-      "style": "danger"
-    },
-    {
-      "start": 673.52,
-      "end": 676.92,
-      "text": "ATRAVESSADORES",
-      "style": "danger"
-    },
-    {
-      "start": 712.12,
-      "end": 713.56,
-      "text": "MERCADO PARALELO",
-      "style": "danger"
-    },
-    {
-      "start": 771.86,
-      "end": 774.18,
-      "text": "DEFESA NATURAL",
-      "style": "positive"
-    },
-    {
-      "start": 853.2,
-      "end": 856.48,
-      "text": "SEM EXCEÇÕES",
-      "style": "danger"
-    },
-    {
-      "start": 931.24,
-      "end": 933.48,
-      "text": "TOLERÂNCIA ZERO",
-      "style": "danger"
-    },
-    {
-      "start": 954.36,
-      "end": 956.68,
-      "text": "NA MALA",
-      "style": "neutral"
-    },
-    {
-      "start": 971.68,
-      "end": 973.85,
-      "text": "NA BAGAGEM",
-      "style": "danger"
-    },
-    {
-      "start": 1017.19,
-      "end": 1018.95,
-      "text": "ROQUEFORT",
-      "style": "positive"
-    },
-    {
-      "start": 1049.51,
-      "end": 1052.51,
-      "text": "PATRIMÔNIO SUFOCADO",
-      "style": "danger"
-    },
-    {
-      "start": 1102.59,
-      "end": 1104.88,
-      "text": "SELO ARTE",
-      "style": "positive"
-    },
-    {
-      "start": 1152.89,
-      "end": 1155.41,
-      "text": "BUROCRACIA",
-      "style": "danger"
-    },
-    {
-      "start": 1180.14,
-      "end": 1182.86,
-      "text": "ARMADILHA ECONÔMICA",
-      "style": "danger"
-    },
-    {
-      "start": 1222.54,
-      "end": 1223.86,
-      "text": "PREÇO DE BANANA",
-      "style": "danger"
-    },
-    {
-      "start": 1256.47,
-      "end": 1258.71,
-      "text": "MERCADO FECHADO",
-      "style": "danger"
-    },
-    {
-      "start": 1297.08,
-      "end": 1299.24,
-      "text": "NA ORIGEM",
-      "style": "positive"
-    }
+    {"start": 11.0, "end": 13.0, "text": "ELF MINUTEN", "style": "danger"},
+    {"start": 32.0, "end": 34.0, "text": "DREIEINHALB TAGE", "style": "positive"},
+    {"start": 64.0, "end": 66.0, "text": "JUNGE KÖPFE", "style": "danger"},
+    {"start": 94.0, "end": 96.0, "text": "WERKSAUSWEIS", "style": "neutral"},
+    {"start": 156.0, "end": 158.0, "text": "ZWEI SPALTEN", "style": "neutral"},
+    {"start": 212.0, "end": 214.0, "text": "FREMDES GESCHÄFT", "style": "danger"},
+    {"start": 365.0, "end": 367.0, "text": "NULL EURO", "style": "danger"},
+    {"start": 425.0, "end": 427.0, "text": "ZEHN MINUTEN", "style": "danger"},
+    {"start": 492.0, "end": 494.0, "text": "KEINE ANTWORT", "style": "danger"},
+    {"start": 518.0, "end": 520.0, "text": "ZWEI UHR", "style": "danger"},
+    {"start": 588.0, "end": 590.0, "text": "NEIN", "style": "positive"},
+    {"start": 745.0, "end": 747.0, "text": "FÜNFUNDFÜNFZIG STUNDEN", "style": "danger"},
+    {"start": 785.0, "end": 787.0, "text": "KANN NICHT GEHEN", "style": "danger"},
+    {"start": 894.0, "end": 896.0, "text": "TEST STOPPEN", "style": "danger"},
+    {"start": 925.0, "end": 927.0, "text": "JAHRESVERTRAG", "style": "positive"},
+    {"start": 1022.0, "end": 1024.0, "text": "AUF DER KIPPE", "style": "danger"},
+    {"start": 1168.0, "end": 1170.0, "text": "KEINE ANSTELLUNG", "style": "positive"},
+    {"start": 1208.0, "end": 1210.0, "text": "ELF MINUTEN", "style": "danger"},
+    {"start": 1232.0, "end": 1234.0, "text": "EIN TAG", "style": "positive"},
+    {"start": 1344.0, "end": 1346.0, "text": "UNTERSCHRIEBEN", "style": "positive"},
+    {"start": 1368.0, "end": 1370.0, "text": "VISITENKARTE", "style": "neutral"}
   ]
 }
