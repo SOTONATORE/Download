@@ -313,7 +313,7 @@ def _is_ref_problem(problem: str) -> bool:
 _LENGTH_REASON_RX = re.compile(r"^длина \d+ больше лимита (\d+)")
 
 
-def _parse_hint_en(item: str) -> str:
+def _parse_hint_en(item: str, hero_canon: str = "stick") -> str:
     """Английская подсказка для причины разбора: текст правила стиля, подсказка содержания (этнос), английские
     подсказки длины и служебного мусора; иначе общая (причина по-русски в запрос не идёт)."""
     reason = item[len(_PARSE_PREFIX):]
@@ -321,6 +321,10 @@ def _parse_hint_en(item: str) -> str:
         if label == reason:
             return hint
     if reason == _HERO_CANON_REASON:
+        if hero_canon == "white_skin":
+            return ("Describe the main character in full: a proportional 2D adult man with pure flat white skin, "
+                    "neat short dark hair, small solid black dot eyes, thin curved eyebrows, a simple curved-line "
+                    "nose, one mouth expression on the face, and his consistent full outfit.")
         return ("Describe the main character in full: a smooth pure-white round head with a crisp black outline, "
                 "small solid black dot eyes, curved eyebrows, and a plain solid-black stick body with stick arms, "
                 "hands and legs.")
@@ -386,13 +390,13 @@ DUPLICATE_REWORK_TEXT = (
     "Keep the segment's meaning and the subject type. Output only the rewritten prompt.")
 
 
-def _rework_text(problems: list) -> str:
+def _rework_text(problems: list, hero_canon: str = "stick") -> str:
     """Английский текст повтора для строк очереди: причины разбора — подсказкой, остальное как раньше."""
     # Русский: дубликат промпта — свой текст повтора; прочие причины в той же строке идут обычным путём
     dup = [p for p in problems if problem_code(p) == PROBLEM_DUPLICATE_PROMPT]
     if dup:
         others = [p for p in problems if problem_code(p) != PROBLEM_DUPLICATE_PROMPT]
-        head = _rework_text(others) if others else ""
+        head = _rework_text(others, hero_canon=hero_canon) if others else ""
         # Русский: повтор вида кадра из batch_passage — своя подсказка; точный дубликат — прежний текст
         tail = DUPLICATE_REWORK_TEXT
         for p in dup:
@@ -405,7 +409,7 @@ def _rework_text(problems: list) -> str:
     rest = [p for p in problems if not p.startswith(_PARSE_PREFIX)]
     base = ("Rewrite this prompt. Keep the subject, count, action and setting from the segment. "
             "Output only the rewritten prompt.") if parse and not rest else _rework_text_core(rest)
-    hints = " ".join(dict.fromkeys(_parse_hint_en(p) for p in parse))
+    hints = " ".join(dict.fromkeys(_parse_hint_en(p, hero_canon=hero_canon) for p in parse))
     return base + (" " + hints if hints else "")
 
 

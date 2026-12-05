@@ -65,6 +65,20 @@ def test_stick_hero_canon_preserves_cartoon_behavior():
     assert gemini_prompts._TYPE_AB_CLOTHING_LINE in content_stick
 
 
+def test_white_skin_hero_canon_hint_and_rework_text():
+    problem = gemini_prompts._PARSE_PREFIX + gemini_prompts._HERO_CANON_REASON
+    white_hint = gemini_prompts._parse_hint_en(problem, hero_canon="white_skin")
+    assert "white skin" in white_hint.lower()
+    assert "stick body" not in white_hint.lower()
+
+    stick_hint = gemini_prompts._parse_hint_en(problem, hero_canon="stick")
+    assert "stick body" in stick_hint.lower()
+
+    rework_white = gemini_prompts._rework_text([problem], hero_canon="white_skin")
+    assert "white skin" in rework_white.lower()
+    assert "stick body" not in rework_white.lower()
+
+
 def test_pov_cartoon_workflow_yaml_valid():
     wf_path = REPO_ROOT / ".github" / "workflows" / "pov-cartoon-generate.yml"
     data = yaml.safe_load(wf_path.read_text(encoding="utf-8"))

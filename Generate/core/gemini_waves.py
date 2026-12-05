@@ -492,7 +492,8 @@ class _WaveJob:
         durs = builder.cfg.segment_durations or {}
         lines = []
         for c in clips:
-            line = (f"Prompt for segment_index {c.num}: {c.prompt_raw} {_rework_text(c.rework_pending)}"
+            line = (f"Prompt for segment_index {c.num}: {c.prompt_raw} "
+                    f"{_rework_text(c.rework_pending, hero_canon=builder.cfg.rules.hero_canon)}"
                     + _rework_subtitle_note(c, builder.texts, getattr(builder, "by_segment", None))
                     # Русский: на 4-м и далее круге клипа только с надписями — кадр без текста; иначе строка прежняя
                     + (" " + TEXTLESS_REWORK_TEXT
