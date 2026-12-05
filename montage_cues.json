@@ -1,56 +1,302 @@
 {
   "schema_version": 1,
-  "language": "de",
+  "language": "fr",
   "mood_segments": [
-    {"start": 0.0, "end": 49.9, "mood": "curiosity", "fade_out_sec": 0.0},
-    {"start": 49.9, "end": 145.7, "mood": "tension", "fade_out_sec": 0.0},
-    {"start": 145.7, "end": 239.9, "mood": "calm", "fade_out_sec": 0.0},
-    {"start": 239.9, "end": 334.0, "mood": "curiosity", "fade_out_sec": 0.0},
-    {"start": 334.0, "end": 600.3, "mood": "tension", "fade_out_sec": 15.0},
-    {"start": 600.3, "end": 666.4, "mood": "calm", "fade_out_sec": 0.0},
-    {"start": 666.4, "end": 832.4, "mood": "tension", "fade_out_sec": 15.0},
-    {"start": 832.4, "end": 889.0, "mood": "action", "fade_out_sec": 0.0},
-    {"start": 889.0, "end": 921.9, "mood": "tension", "fade_out_sec": 0.0},
-    {"start": 921.9, "end": 1007.2, "mood": "calm", "fade_out_sec": 0.0},
-    {"start": 1007.2, "end": 1079.2, "mood": "reveal", "fade_out_sec": 15.0},
-    {"start": 1079.2, "end": 1304.6, "mood": "tension", "fade_out_sec": 0.0},
-    {"start": 1304.6, "end": 1413.2, "mood": "reveal", "fade_out_sec": 0.0}
+    {
+      "start": 0.0,
+      "end": 50.328,
+      "mood": "curiosity",
+      "fade_out_sec": 0.0
+    },
+    {
+      "start": 50.328,
+      "end": 146.736,
+      "mood": "calm",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 146.736,
+      "end": 277.488,
+      "mood": "tension",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 277.488,
+      "end": 373.824,
+      "mood": "reveal",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 373.824,
+      "end": 505.736,
+      "mood": "curiosity",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 505.736,
+      "end": 664.696,
+      "mood": "calm",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 664.696,
+      "end": 789.096,
+      "mood": "action",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 789.096,
+      "end": 925.984,
+      "mood": "tension",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 925.984,
+      "end": 1023.24,
+      "mood": "reveal",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 1023.24,
+      "end": 1210.584,
+      "mood": "tension",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 1210.584,
+      "end": 1283.336,
+      "mood": "calm",
+      "fade_out_sec": 18.0
+    }
   ],
   "hard_music_cuts": [
-    {"start": 49.9, "duration": 2.5, "reason": "flashback_to_firing"},
-    {"start": 506.2, "duration": 3.0, "reason": "2am_crisis_job_board"},
-    {"start": 666.4, "duration": 2.5, "reason": "midpoint_markus_raststaette"},
-    {"start": 889.0, "duration": 2.5, "reason": "tuebingen_test_crisis"},
-    {"start": 1079.2, "duration": 3.0, "reason": "return_to_cafe_showdown"},
-    {"start": 1304.6, "duration": 3.0, "reason": "holger_silence_and_concession"}
+    {
+      "start": 19.52,
+      "duration": 2.5,
+      "reason": "concession_withdrawal"
+    },
+    {
+      "start": 146.736,
+      "duration": 2.5,
+      "reason": "larval_bottleneck"
+    },
+    {
+      "start": 277.488,
+      "duration": 3.0,
+      "reason": "semelparity_death"
+    },
+    {
+      "start": 664.696,
+      "duration": 2.5,
+      "reason": "inky_escape"
+    },
+    {
+      "start": 985.696,
+      "duration": 3.0,
+      "reason": "28000_tonnes_paradox"
+    },
+    {
+      "start": 1210.584,
+      "duration": 2.5,
+      "reason": "final_withdrawal_verdict"
+    }
   ],
   "ambience_segments": [
-    {"start": 0.0, "end": 49.9, "ambience": "cafe_quiet"},
-    {"start": 49.9, "end": 145.7, "ambience": "office_quiet"},
-    {"start": 666.4, "end": 832.4, "ambience": "highway_rest_stop"},
-    {"start": 1079.2, "end": 1383.2, "ambience": "cafe_rain"}
+    {
+      "start": 0.0,
+      "end": 146.736,
+      "ambience": "ocean_port"
+    },
+    {
+      "start": 146.736,
+      "end": 664.696,
+      "ambience": "underwater_lab"
+    },
+    {
+      "start": 664.696,
+      "end": 925.984,
+      "ambience": "aquarium_water"
+    },
+    {
+      "start": 925.984,
+      "end": 1283.336,
+      "ambience": "ocean_port"
+    }
   ],
   "accent_subtitles": [
-    {"start": 11.0, "end": 13.0, "text": "ELF MINUTEN", "style": "danger"},
-    {"start": 32.0, "end": 34.0, "text": "DREIEINHALB TAGE", "style": "positive"},
-    {"start": 64.0, "end": 66.0, "text": "JUNGE KÖPFE", "style": "danger"},
-    {"start": 94.0, "end": 96.0, "text": "WERKSAUSWEIS", "style": "neutral"},
-    {"start": 156.0, "end": 158.0, "text": "ZWEI SPALTEN", "style": "neutral"},
-    {"start": 212.0, "end": 214.0, "text": "FREMDES GESCHÄFT", "style": "danger"},
-    {"start": 365.0, "end": 367.0, "text": "NULL EURO", "style": "danger"},
-    {"start": 425.0, "end": 427.0, "text": "ZEHN MINUTEN", "style": "danger"},
-    {"start": 492.0, "end": 494.0, "text": "KEINE ANTWORT", "style": "danger"},
-    {"start": 518.0, "end": 520.0, "text": "ZWEI UHR", "style": "danger"},
-    {"start": 588.0, "end": 590.0, "text": "NEIN", "style": "positive"},
-    {"start": 745.0, "end": 747.0, "text": "FÜNFUNDFÜNFZIG STUNDEN", "style": "danger"},
-    {"start": 785.0, "end": 787.0, "text": "KANN NICHT GEHEN", "style": "danger"},
-    {"start": 894.0, "end": 896.0, "text": "TEST STOPPEN", "style": "danger"},
-    {"start": 925.0, "end": 927.0, "text": "JAHRESVERTRAG", "style": "positive"},
-    {"start": 1022.0, "end": 1024.0, "text": "AUF DER KIPPE", "style": "danger"},
-    {"start": 1168.0, "end": 1170.0, "text": "KEINE ANSTELLUNG", "style": "positive"},
-    {"start": 1208.0, "end": 1210.0, "text": "ELF MINUTEN", "style": "danger"},
-    {"start": 1232.0, "end": 1234.0, "text": "EIN TAG", "style": "positive"},
-    {"start": 1344.0, "end": 1346.0, "text": "UNTERSCHRIEBEN", "style": "positive"},
-    {"start": 1368.0, "end": 1370.0, "text": "VISITENKARTE", "style": "neutral"}
+    {
+      "start": 0.0,
+      "end": 1.68,
+      "text": "50 MILLIONS €",
+      "style": "stat"
+    },
+    {
+      "start": 13.64,
+      "end": 15.28,
+      "text": "FERME DE POULPES",
+      "style": "danger"
+    },
+    {
+      "start": 52.408,
+      "end": 53.528,
+      "text": "MINE D'OR",
+      "style": "positive"
+    },
+    {
+      "start": 137.6,
+      "end": 139.467,
+      "text": "PÊCHE SAUVAGE",
+      "style": "neutral"
+    },
+    {
+      "start": 169.056,
+      "end": 171.536,
+      "text": "CHASSEUR VISUEL",
+      "style": "neutral"
+    },
+    {
+      "start": 201.36,
+      "end": 202.96,
+      "text": "PROIES VIVANTES",
+      "style": "danger"
+    },
+    {
+      "start": 226.4,
+      "end": 227.92,
+      "text": "PROIES VIVANTES",
+      "style": "danger"
+    },
+    {
+      "start": 247.752,
+      "end": 249.672,
+      "text": "MÉTAMORPHOSE",
+      "style": "danger"
+    },
+    {
+      "start": 293.728,
+      "end": 296.208,
+      "text": "SÉMELPARE",
+      "style": "danger"
+    },
+    {
+      "start": 317.995,
+      "end": 319.648,
+      "text": "LA BIOLOGIE",
+      "style": "danger"
+    },
+    {
+      "start": 366.155,
+      "end": 367.648,
+      "text": "LA BIOLOGIE",
+      "style": "danger"
+    },
+    {
+      "start": 406.504,
+      "end": 408.544,
+      "text": "NISSUI JAPON",
+      "style": "neutral"
+    },
+    {
+      "start": 482.888,
+      "end": 484.768,
+      "text": "PÊCHE SAUVAGE",
+      "style": "neutral"
+    },
+    {
+      "start": 551.688,
+      "end": 553.608,
+      "text": "OCTOPUS MAYA",
+      "style": "positive"
+    },
+    {
+      "start": 596.072,
+      "end": 598.352,
+      "text": "KANALOA HAWAÏ",
+      "style": "danger"
+    },
+    {
+      "start": 664.696,
+      "end": 666.936,
+      "text": "INKY",
+      "style": "positive"
+    },
+    {
+      "start": 705.416,
+      "end": 707.656,
+      "text": "TROIS CŒURS",
+      "style": "neutral"
+    },
+    {
+      "start": 734.296,
+      "end": 735.976,
+      "text": "SON BEC",
+      "style": "neutral"
+    },
+    {
+      "start": 781.824,
+      "end": 784.424,
+      "text": "DÉFI ÉVASION",
+      "style": "danger"
+    },
+    {
+      "start": 808.883,
+      "end": 811.283,
+      "text": "CANNIBALISME",
+      "style": "danger"
+    },
+    {
+      "start": 847.795,
+      "end": 849.608,
+      "text": "JET D'ENCRE",
+      "style": "danger"
+    },
+    {
+      "start": 875.499,
+      "end": 877.312,
+      "text": "HÉMOCYANINE",
+      "style": "neutral"
+    },
+    {
+      "start": 1021.2,
+      "end": 1023.213,
+      "text": "LA BIOLOGIE",
+      "style": "danger"
+    },
+    {
+      "start": 1044.893,
+      "end": 1046.627,
+      "text": "BOUILLIE DE GLACE",
+      "style": "danger"
+    },
+    {
+      "start": 1075.896,
+      "end": 1077.776,
+      "text": "ÊTRES SENSIBLES",
+      "style": "positive"
+    },
+    {
+      "start": 1116.656,
+      "end": 1119.376,
+      "text": "OCTOPUS ACT",
+      "style": "danger"
+    },
+    {
+      "start": 1200.208,
+      "end": 1202.448,
+      "text": "DÉCHÉANCE",
+      "style": "danger"
+    },
+    {
+      "start": 1228.744,
+      "end": 1230.584,
+      "text": "LE RETRAIT",
+      "style": "danger"
+    },
+    {
+      "start": 1270.896,
+      "end": 1273.016,
+      "text": "SOUS MICROSCOPE",
+      "style": "neutral"
+    }
   ]
 }
