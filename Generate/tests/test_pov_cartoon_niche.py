@@ -89,7 +89,8 @@ def test_pov_cartoon_workflow_yaml_valid():
 
 
 def test_pov_cartoon_joint_scene_no_mouth_conflict() -> None:
-    from Generate.core.gemini_style_check import _MOUTH_REASON, check_style_issues
+    from Generate.core.gemini_parse_validate import _batch_style_reasons
+    from Generate.core.gemini_style_check import _MOUTH_REASON
 
     prompt = (
         "Medium 2D editorial comic scene in a warm cream bank office as the main character, "
@@ -98,5 +99,5 @@ def test_pov_cartoon_joint_scene_no_mouth_conflict() -> None:
         "over a white collared shirt, sits across a walnut desk from Holger, a bank advisor with warm natural "
         "skin tones, neat brown hair, a charcoal suit and tie, and a closed-line smile."
     )
-    issues = check_style_issues(prompt, is_image=True)
-    assert all(_MOUTH_REASON not in reason for reason, _ in issues)
+    reasons = _batch_style_reasons(prompt, hero_canon="white_skin")
+    assert _MOUTH_REASON not in reasons
