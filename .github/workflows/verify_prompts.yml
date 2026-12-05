@@ -198,7 +198,7 @@ jobs:
           # строка '0', а не число: при числе 0 выражение && || вернёт значение выбора
           VIDEO_PERCENT: ${{ inputs.niche != 'none' && '0' || inputs.video_percent }}
           NICHE: ${{ inputs.niche }}
-          CARTOON_I2V: ${{ inputs.niche == 'cartoon' && inputs.cartoon_i2v || false }}
+          CARTOON_I2V: ${{ inputs.niche != 'none' && inputs.cartoon_i2v || false }}
           TOTAL_VIDEO_PERCENT: ${{ inputs.total_video_percent }}
           INTRO_MINUTES: ${{ inputs.intro_minutes }}
           INTRO_VIDEO_PERCENT: ${{ inputs.intro_video_percent }}
@@ -368,7 +368,7 @@ jobs:
 
           # Для ниши cartoon (или cartoon_i2v) оптимизируем весь SRT до подготовки промптов.
           srt_for_prep = os.environ["SRT_PATH"]
-          if os.environ.get("NICHE", "").strip() == "cartoon" or cartoon_i2v:
+          if os.environ.get("NICHE", "").strip() not in ("", "none") or cartoon_i2v:
               from Generate.core.srt_optimizer import DEFAULT_TARGET_SEC, format_stats, optimize_srt_file
               opt_srt_path = os.path.join(art_dir, "final_optimized.srt")
               try:
