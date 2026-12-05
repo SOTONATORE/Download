@@ -86,3 +86,17 @@ def test_pov_cartoon_workflow_yaml_valid():
     env = data.get("jobs", {}).get("generate", {}).get("env", {})
     assert env.get("PHOTO_PROFILE") == "pov_cartoon"
     assert "pov_cartoon_i2v" in str(env.get("VIDEO_PROFILE", ""))
+
+
+def test_pov_cartoon_joint_scene_no_mouth_conflict() -> None:
+    from Generate.core.gemini_style_check import _MOUTH_REASON, check_style_issues
+
+    prompt = (
+        "Medium 2D editorial comic scene in a warm cream bank office as the main character, "
+        "a proportional adult man with pure flat white skin, neat short dark hair, small solid black dot eyes, "
+        "thin curved eyebrows, a simple curved-line nose, a worried wavy mouth, and a burgundy sweater "
+        "over a white collared shirt, sits across a walnut desk from Holger, a bank advisor with warm natural "
+        "skin tones, neat brown hair, a charcoal suit and tie, and a closed-line smile."
+    )
+    issues = check_style_issues(prompt, is_image=True)
+    assert all(_MOUTH_REASON not in reason for reason, _ in issues)

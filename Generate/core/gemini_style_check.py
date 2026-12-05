@@ -133,14 +133,22 @@ _GROUP_WORDS_RX = re.compile(r"\b(?:two|three|four|five|several|many|group|crowd
 _SINGLE_CHARACTER_RX = re.compile(r"\bcharacter\b", re.I)
 # Второй персонаж в кадре (названный по роли): «adult figure», «the farmer», «a historical figure» и т.п.
 _SECOND_CHARACTER_RX = re.compile(r"\b(?:adults?|child|children|figures?|farmers?|scientists?|chefs?|miners?|men|man|"
-                                  r"women|woman|persons?|microbes?|villagers?|boys?|girls?)\b", re.I)
+                                  r"women|woman|persons?|microbes?|villagers?|boys?|girls?|"
+                                  r"colleagues?|boss(?:es)?|managers?|directors?|bankers?|advisors?|notar(?:y|ies)|"
+                                  r"lawyers?|clients?|partners?|employees?|supervisors?|clerks?|waiters?|friends?|"
+                                  r"neighbou?rs?|relatives?)\b", re.I)
 # Ссылка на персонажа внутри предложения: по ней режем клаузы («..., and the adult has ...»)
 _CHARACTER_REF_RX = re.compile(r"\b(?:main character|character|adults?|child|figures?|farmers?|scientists?|chefs?|"
-                               r"miners?|men|man|women|woman|persons?|microbes?|villagers?|boys?|girls?)\b", re.I)
+                               r"miners?|men|man|women|woman|persons?|microbes?|villagers?|boys?|girls?|"
+                               r"colleagues?|boss(?:es)?|managers?|directors?|bankers?|advisors?|notar(?:y|ies)|"
+                               r"lawyers?|clients?|partners?|employees?|supervisors?|clerks?|waiters?|friends?|"
+                               r"neighbou?rs?|relatives?)\b", re.I)
 # Граница клаузы: «; », «, while» или «and» перед новой ссылкой на персонажа («and one», «and the other» — тоже)
 _CLAUSE_SPLIT_RX = re.compile(r";|,\s*while\b|\s+and\s+(?=(?:the\s+|an?\s+)?(?:main character|character|adults?|child|"
                               r"figures?|farmers?|scientists?|chefs?|miners?|men|man|women|woman|persons?|microbes?|"
-                              r"villagers?|boys?|girls?|one|another|other)\b)", re.I)
+                              r"villagers?|boys?|girls?|colleagues?|boss(?:es)?|managers?|directors?|bankers?|"
+                              r"advisors?|notar(?:y|ies)|lawyers?|clients?|partners?|employees?|supervisors?|clerks?|"
+                              r"waiters?|friends?|neighbou?rs?|relatives?|one|another|other)\b)", re.I)
 # «reads/reading <LABEL>»: метка до «in … lettering», запятой, точки, строчного продолжения или конца
 # Французские апострофы внутри метки (L'EAU, D'OR, C'EST) не обрезают надпись; строчные латинские с диакритикой включены
 _READ_LABEL_RX = re.compile(

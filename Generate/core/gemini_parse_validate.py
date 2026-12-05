@@ -275,6 +275,9 @@ def _has_multiple_characters(text: str) -> bool:
     """
     if _GROUP_WORDS_RX.search(text):
         return True
+    low = text.lower()
+    if "white skin" in low and "natural skin" in low:
+        return True
     if _HERO_NAME_RX.search(text) and _SECOND_CHARACTER_RX.search(text):
         return True
     introductions = 0
