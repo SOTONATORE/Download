@@ -1,3398 +1,2853 @@
 1
-00:00:00,000 --> 00:00:01,680
-Cinquante millions
-d'euros.
+00:00:00,000 --> 00:00:02,480
+Se você colocar na
+mesma balança um boi
 
 2
-00:00:01,760 --> 00:00:03,600
-Trois mille tonnes
-de poulpe par an.
+00:00:02,520 --> 00:00:05,440
+Nelore brasileiro e
+uma girafa adulta, os
 
 3
-00:00:03,640 --> 00:00:05,200
-Près d'un million
-d'animaux.
+00:00:05,480 --> 00:00:07,920
+números parecem erro
+de digitação.
 
 4
-00:00:05,520 --> 00:00:07,440
-C'était le projet
-gigantesque de Nueva
+00:00:08,160 --> 00:00:10,240
+Um macho grande passa
+fácil de uma
 
 5
-00:00:07,520 --> 00:00:09,840
-Pescanova aux îles
-Canaries : bâtir sur
+00:00:10,320 --> 00:00:12,960
+tonelada, entrega
+mais de setecentos
 
 6
-00:00:09,920 --> 00:00:12,000
-le quai de La
-Esfinge, à Las Palmas, ce
+00:00:13,040 --> 00:00:15,360
+quilos de carcaça
+inteira com osso e
 
 7
-00:00:12,040 --> 00:00:13,520
-que l'entreprise
-présentait comme la
+00:00:15,520 --> 00:00:17,600
+empata ou supera,
+em rendimento de
 
 8
-00:00:13,640 --> 00:00:15,280
-première grande ferme
-industrielle de
+00:00:17,680 --> 00:00:20,239
+carcaça por quilo
+vivo, o próprio gado
 
 9
-00:00:15,360 --> 00:00:16,640
-poulpes au monde.
+00:00:20,319 --> 00:00:22,199
+que abastece o
+churrasco do Brasil.
 
 10
-00:00:16,693 --> 00:00:18,120
-Pourtant, le
-vingt-trois juillet deux
+00:00:22,479 --> 00:00:24,879
+A carne não tem
+veneno nem cheiro ruim.
 
 11
-00:00:18,160 --> 00:00:19,440
-mille vingt-six,
-le groupe a
+00:00:25,279 --> 00:00:27,439
+No sul da África, ela
+é curada em tiras
 
 12
-00:00:19,520 --> 00:00:21,120
-officiellement retiré
-sa demande de
+00:00:27,519 --> 00:00:29,759
+secas de biltong e
+consumida de forma
 
 13
-00:00:21,200 --> 00:00:22,960
-concession, refermant
-le dossier dans sa
+00:00:29,839 --> 00:00:31,279
+legal no circuito
+local.
 
 14
-00:00:23,040 --> 00:00:24,480
-configuration
-initiale.
+00:00:31,759 --> 00:00:34,199
+Mesmo assim, você
+pode rodar de São Paulo
 
 15
-00:00:24,560 --> 00:00:26,320
-Mais le véritable
-problème était bien
+00:00:34,239 --> 00:00:36,799
+até Paris sem achar
+um único bife de
 
 16
-00:00:26,400 --> 00:00:28,080
-plus profond qu'un
-simple manque d'argent
+00:00:36,879 --> 00:00:37,999
+girafa na prateleira.
 
 17
-00:00:28,160 --> 00:00:29,280
-ou de moyens
-techniques.
+00:00:39,359 --> 00:00:41,599
+Quase todo mundo mata
+esse assunto em
 
 18
-00:00:29,360 --> 00:00:30,960
-Les obstacles
-apparaissaient à chaque
+00:00:41,679 --> 00:00:44,719
+três segundos com
+duas certezas prontas:
 
 19
-00:00:31,040 --> 00:00:32,800
-étape de l'élevage,
-depuis les premières
+00:00:44,799 --> 00:00:47,119
+ou a carne deve ser
+dura igual sola de
 
 20
-00:00:32,840 --> 00:00:34,800
-heures de vie jusqu'à
-la reproduction.
+00:00:47,159 --> 00:00:49,839
+bota, ou comer girafa
+foi proibido no
 
 21
-00:00:34,840 --> 00:00:36,320
-Et certains
-remettaient même en question
+00:00:49,959 --> 00:00:51,479
+planeta inteiro.
 
 22
-00:00:36,400 --> 00:00:37,680
-l'intérêt écologique
-de toute
+00:00:51,519 --> 00:00:53,879
+As duas ideias estão
+erradas.
 
 23
-00:00:37,760 --> 00:00:38,640
-l'entreprise.
+00:00:53,919 --> 00:00:56,479
+Na África do Sul e na
+Namíbia, o manejo e
 
 24
-00:00:38,720 --> 00:00:40,640
-Alors pourquoi cet
-animal que la science
+00:00:56,559 --> 00:00:58,558
+a caça controlada em
+fazendas privadas
 
 25
-00:00:40,680 --> 00:00:42,080
-sait reproduire
-en laboratoire
+00:00:58,638 --> 00:00:59,678
+são permitidos por
 
 26
-00:00:42,240 --> 00:00:44,240
-résiste-t-il encore
-à l'industrie, et
+00:01:00,118 --> 00:01:00,585
+lei.
 
 27
-00:00:44,320 --> 00:00:45,760
-pourquoi un chantier
-de cinquante
+00:01:00,611 --> 00:01:02,638
+Quando levaram cortes
+de girafa jovem
 
 28
-00:00:45,840 --> 00:00:47,760
-millions d'euros
-n'a-t-il jamais dépassé
+00:01:02,718 --> 00:01:04,798
+para um teste
+mecânico que mede a força
 
 29
-00:00:47,800 --> 00:00:49,320
-le stade des
-autorisations ?
+00:01:04,878 --> 00:01:07,278
+da mordida, os bifes
+se mostraram bem
 
 30
-00:00:50,328 --> 00:00:52,328
-Sur le papier, le
-pari avait pourtant
+00:01:07,358 --> 00:01:08,958
+mais macios do que
+os fazendeiros
 
 31
-00:00:52,408 --> 00:00:53,528
-tout d'une mine d'or.
+00:01:09,078 --> 00:01:09,998
+juravam.
 
 32
-00:00:53,608 --> 00:00:55,768
-En Galice, le pulpo á
-feira n'est pas un
+00:01:10,038 --> 00:01:11,598
+O que barrou esse
+bicho de virar
 
 33
-00:00:55,928 --> 00:00:57,608
-simple plat de fête,
-c'est un pilier
+00:01:11,718 --> 00:01:14,518
+indústria mundial não
+é o sabor no prato:
 
 34
-00:00:57,848 --> 00:00:59,648
-culturel et
-économique dont la demande
+00:01:14,558 --> 00:01:17,118
+é um relógio
+biológico implacável e um
 
 35
-00:00:59,688 --> 00:01:01,368
-reste soutenue toute
-l'année, des foires
+00:01:17,198 --> 00:01:20,278
+viaduto comum de
+quatro metros de altura.
 
 36
-00:01:01,448 --> 00:01:03,288
-de village jusqu'aux
-grandes surfaces de
+00:01:21,118 --> 00:01:23,518
+Para enxergar o
+paradoxo sem cair em
 
 37
-00:01:03,368 --> 00:01:05,168
-Madrid, Paris
-ou Milan.
+00:01:23,638 --> 00:01:26,158
+pegadinha de balança,
+é preciso comparar
 
 38
-00:01:05,208 --> 00:01:06,808
-Or les côtes
-espagnoles ne couvrent
+00:01:26,238 --> 00:01:29,078
+peso de carcaça
+inteira, ainda com osso,
 
 39
-00:01:06,888 --> 00:01:08,941
-qu'une fraction
-limitée de cet appétit.
+00:01:29,118 --> 00:01:31,638
+contra peso de
+carcaça inteira.
 
 40
-00:01:08,995 --> 00:01:10,488
-Selon l'étude EUMOFA
-de deux mille
+00:01:31,678 --> 00:01:33,798
+No Brasil, um boi
+Nelore no pasto
 
 41
-00:01:10,568 --> 00:01:12,648
-vingt-six, l'Union
-européenne a importé
+00:01:33,838 --> 00:01:36,317
+extensivo entrega
+entre cinquenta e
 
 42
-00:01:12,701 --> 00:01:14,408
-hors de ses
-frontières environ cent
+00:01:36,437 --> 00:01:38,557
+cinquenta e três por
+cento do peso vivo
 
 43
-00:01:14,488 --> 00:01:16,088
-quinze mille cinq
-cents tonnes de poulpe
+00:01:38,597 --> 00:01:39,810
+em carcaça.
 
 44
-00:01:16,168 --> 00:01:17,528
-en deux mille
-vingt-cinq, pour un
+00:01:39,864 --> 00:01:41,997
+No pasto
+suplementado, sobe para
 
 45
-00:01:17,648 --> 00:01:18,968
-milliard deux cent
-vingt millions
+00:01:42,077 --> 00:01:44,317
+cinquenta e três a
+cinquenta e cinco por
 
 46
-00:01:19,008 --> 00:01:20,888
-d'euros, presque
-entièrement sous forme
+00:01:44,477 --> 00:01:47,077
+cento, e no
+confinamento pesado chega à
 
 47
-00:01:20,968 --> 00:01:21,728
-congelée.
+00:01:47,117 --> 00:01:49,517
+faixa de cinquenta e
+quatro a cinquenta e
 
 48
-00:01:21,768 --> 00:01:23,528
-Ce flux est distinct
-de la consommation
+00:01:49,597 --> 00:01:51,064
+oito por cento.
 
 49
-00:01:23,608 --> 00:01:25,848
-européenne totale,
-estimée à environ cent
+00:01:51,090 --> 00:01:53,837
+Na Namíbia, pesagens
+de dezesseis girafas
 
 50
-00:01:25,928 --> 00:01:27,208
-vingt-huit mille neuf
-cents tonnes en
+00:01:53,917 --> 00:01:56,157
+jovens em dois mil e
+vinte e um cravaram
 
 51
-00:01:27,288 --> 00:01:28,648
-équivalent poids vif
-pour deux mille
+00:01:56,237 --> 00:01:58,837
+cerca de cinquenta
+e sete por cento:
 
 52
-00:01:28,728 --> 00:01:30,168
-vingt-quatre, tandis
-que les captures
+00:01:58,877 --> 00:02:00,957
+cerca de trezentos
+e noventa e três
 
 53
-00:01:30,288 --> 00:01:31,928
-mondiales
-atteignaient environ trois cent
+00:02:01,077 --> 00:02:03,677
+quilos de carcaça num
+macho jovem e perto
 
 54
-00:01:32,008 --> 00:01:33,328
-quatre-vingt-dix
-mille tonnes.
+00:02:03,757 --> 00:02:06,237
+de trezentos e
+sessenta numa fêmea, um
 
 55
-00:01:34,320 --> 00:01:35,960
-Derrière les étals
-européens,
+00:02:06,357 --> 00:02:08,517
+empate técnico
+surpreendente para um
 
 56
-00:01:36,000 --> 00:01:37,440
-l'approvisionnement
-repose en grande
+00:02:08,557 --> 00:02:10,197
+animal selvagem.
 
 57
-00:01:37,520 --> 00:01:39,360
-partie sur des blocs
-congelés venus
+00:02:10,893 --> 00:02:13,533
+Nos machos adultos, a
+balança chama ainda
 
 58
-00:01:39,413 --> 00:01:41,560
-d'Afrique de l'Ouest,
-notamment du Maroc,
+00:02:13,613 --> 00:02:14,892
+mais atenção.
 
 59
-00:01:41,600 --> 00:01:43,600
-de Dakhla au Sahara
-occidental sous
+00:02:14,972 --> 00:02:17,372
+Nos anos setenta,
+medições de campo no
 
 60
-00:01:43,920 --> 00:01:45,200
-administration
-marocaine, et de
+00:02:17,412 --> 00:02:19,852
+sul da África pesaram
+machos adultos com
 
 61
-00:01:45,240 --> 00:01:46,613
-Mauritanie.
+00:02:20,012 --> 00:02:22,172
+média de mil cento e
+setenta e quatro
 
 62
-00:01:46,667 --> 00:01:48,080
-Pour éviter
-l'effondrement des stocks
+00:02:22,332 --> 00:02:24,572
+quilos de peso vivo
+e rendimento de
 
 63
-00:01:48,133 --> 00:01:50,160
-sauvages, les
-autorités locales imposent
+00:02:24,732 --> 00:02:27,319
+sessenta e um vírgula
+nove por cento.
 
 64
-00:01:50,200 --> 00:01:51,840
-régulièrement des
-périodes de repos
+00:02:27,345 --> 00:02:29,532
+São cerca de
+setecentos e vinte e sete
 
 65
-00:01:51,920 --> 00:01:52,920
-biologique.
+00:02:29,612 --> 00:02:32,132
+quilos de carcaça
+numa única cabeça,
 
 66
-00:01:52,960 --> 00:01:54,400
-Dès que les bateaux
-restent à quai ou
+00:02:32,172 --> 00:02:34,572
+enquanto fêmeas
+adultas ficaram perto de
 
 67
-00:01:54,480 --> 00:01:56,453
-qu'une fermeture
-saisonnière se prolonge,
+00:02:34,612 --> 00:02:36,852
+quatrocentos e
+quarenta e oito quilos,
 
 68
-00:01:56,507 --> 00:01:58,080
-les stocks
-disponibles dans les entrepôts
+00:02:36,892 --> 00:02:38,772
+variando conforme
+a seca.
 
 69
-00:01:58,160 --> 00:02:00,080
-frigorifiques
-diminuent et les acheteurs
+00:02:38,812 --> 00:02:41,572
+Só tem um detalhe
+importante nessa conta:
 
 70
-00:02:00,160 --> 00:02:02,533
-européens se
-disputent les mêmes lots.
+00:02:41,612 --> 00:02:44,252
+a girafa carrega um
+esqueleto pesado, de
 
 71
-00:02:02,587 --> 00:02:04,320
-Les prix varient
-alors fortement selon
+00:02:44,412 --> 00:02:47,052
+paredes ósseas
+reforçadas e alta demanda
 
 72
-00:02:04,360 --> 00:02:05,920
-les calibres et les
-saisons, pesant
+00:02:47,132 --> 00:02:49,292
+de cálcio para
+sustentar mais de uma
 
 73
-00:02:06,120 --> 00:02:07,680
-directement sur les
-marges des usines de
+00:02:49,372 --> 00:02:51,852
+tonelada sobre pernas
+compridas, com uma
 
 74
-00:02:07,760 --> 00:02:09,240
-transformation.
+00:02:51,971 --> 00:02:54,091
+proporção de ossos
+mais alta do que a do
 
 75
-00:02:09,280 --> 00:02:11,600
-Après avoir dompté le
-saumon, la dorade
+00:02:54,211 --> 00:02:55,811
+gado de corte comum.
 
 76
-00:02:11,640 --> 00:02:13,520
-et la crevette,
-l'aquaculture voyait dans
+00:02:55,851 --> 00:02:57,531
+Mesmo descontando
+esse esqueleto
 
 77
-00:02:13,600 --> 00:02:15,680
-le poulpe le dernier
-grand produit marin
+00:02:57,651 --> 00:03:00,251
+reforçado, ainda
+sobra uma montanha de
 
 78
-00:02:15,760 --> 00:02:17,520
-de forte valeur
-encore largement
+00:03:00,331 --> 00:03:02,931
+carne limpa num
+animal ruminante.
 
 79
-00:02:17,600 --> 00:02:19,467
-dépendant de la
-pêche sauvage.
+00:03:03,715 --> 00:03:06,355
+Durante décadas,
+porém, até criadores
 
 80
-00:02:19,493 --> 00:02:21,600
-Nueva Pescanova avait
-les capitaux, les
+00:03:06,475 --> 00:03:09,075
+experientes da África
+Austral repetiam
 
 81
-00:02:21,680 --> 00:02:23,067
-usines et les
-clients.
+00:03:09,195 --> 00:03:11,715
+que carne de girafa
+só servia para ir
 
 82
-00:02:23,093 --> 00:02:24,720
-Il lui manquait
-seulement l'accord de la
+00:03:11,795 --> 00:03:14,355
+moída na linguiça
+tradicional da região,
 
 83
-00:02:24,760 --> 00:02:26,040
-biologie.
+00:03:14,395 --> 00:03:15,595
+a boerewors.
 
 84
-00:02:26,736 --> 00:02:28,576
-Mais le premier
-obstacle surgit dès la
+00:03:15,875 --> 00:03:18,675
+A aposta parecia
+lógica: um gigante que
 
 85
-00:02:28,656 --> 00:02:29,616
-naissance.
+00:03:18,715 --> 00:03:21,315
+caminha quilômetros
+na savana deveria ter
 
 86
-00:02:29,696 --> 00:02:31,456
-Dans un élevage de
-saumons, les alevins
+00:03:21,395 --> 00:03:22,995
+músculo duro
+como pneu.
 
 87
-00:02:31,616 --> 00:02:33,456
-acceptent très vite
-des granulés secs
+00:03:23,555 --> 00:03:25,715
+Em dois mil e vinte e
+dois, pesquisadores
 
 88
-00:02:33,536 --> 00:02:35,456
-calibrés en usine et
-distribués par des
+00:03:25,795 --> 00:03:28,115
+sul-africanos
+decidiram testar oito
 
 89
-00:02:35,496 --> 00:02:37,216
-trémies automatiques,
-ce qui permet de
+00:03:28,195 --> 00:03:30,514
+músculos diferentes
+de quinze girafas
 
 90
-00:02:37,269 --> 00:02:38,976
-nourrir des milliers
-de poissons sans
+00:03:30,674 --> 00:03:33,287
+jovens da Namíbia sob
+uma lâmina que mede
 
 91
-00:02:39,056 --> 00:02:40,976
-intervention humaine
-constante.
+00:03:33,341 --> 00:03:35,394
+a força de corte
+em newtons.
 
 92
-00:02:41,056 --> 00:02:43,216
-Le poulpe commun,
-lui, commence sa vie
+00:03:35,634 --> 00:03:37,954
+A média ficou abaixo
+de quarenta e três
 
 93
-00:02:43,256 --> 00:02:44,816
-comme une minuscule
-paralarve
+00:03:38,114 --> 00:03:40,594
+newtons, faixa usada
+como referência de
 
 94
-00:02:44,896 --> 00:02:46,816
-planctonique qui
-flotte en pleine eau.
+00:03:40,754 --> 00:03:42,514
+maciez para carne
+bovina.
 
 95
-00:02:46,856 --> 00:02:48,816
-Ce n'est pas un
-organisme filtreur passif
+00:03:42,754 --> 00:03:45,154
+E em dois mil e vinte
+e seis, outro teste
 
 96
-00:02:49,056 --> 00:02:51,536
-: c'est déjà un
-chasseur visuel actif,
+00:03:45,234 --> 00:03:47,554
+mostrou que,
+maturando a carne no frio
 
 97
-00:02:51,616 --> 00:02:53,536
-qui repère sa cible
-et exige une proie
+00:03:47,634 --> 00:03:50,194
+por vinte e dois
+dias, a força de corte
 
 98
-00:02:53,576 --> 00:02:55,216
-vivante en mouvement,
-d'une taille
+00:03:50,314 --> 00:03:52,834
+cai ainda mais, para
+perto de dezenove
 
 99
-00:02:55,296 --> 00:02:57,296
-adaptée à son
-minuscule corps.
+00:03:52,994 --> 00:03:53,874
+newtons.
 
 100
-00:02:57,336 --> 00:02:59,056
-Les paralarves
-peuvent certes avaler de
+00:03:54,954 --> 00:03:57,674
+A fama antiga de
+carne dura vinha em boa
 
 101
-00:02:59,136 --> 00:03:00,976
-simples artémias, ces
-petites crevettes
+00:03:57,834 --> 00:04:00,234
+parte do abate de
+machos mais velhos, que
 
 102
-00:03:01,003 --> 00:03:02,336
-d'élevage utilisées
-partout en
+00:04:00,314 --> 00:04:02,314
+acumulam fibras bem
+mais firmes no
 
 103
-00:03:02,416 --> 00:03:04,336
-aquaculture, mais
-cette seule nourriture
+00:04:02,474 --> 00:04:05,074
+pescoço e nas pernas
+ao longo dos anos, e
 
 104
-00:03:04,416 --> 00:03:06,016
-ne suffit
-généralement pas à soutenir
+00:04:05,114 --> 00:04:07,941
+do preparo sem
+maturação no frio.
 
 105
-00:03:06,096 --> 00:03:07,936
-leur croissance ni
-leur passage vers les
+00:04:07,967 --> 00:04:10,153
+Quando mediram essa
+mesma carne jovem da
 
 106
-00:03:07,976 --> 00:03:09,136
-stades ultérieurs.
+00:04:10,313 --> 00:04:12,473
+Namíbia em dois mil e
+vinte e quatro, o
 
 107
-00:03:10,080 --> 00:03:12,280
-Ce besoin alimentaire
-transforme aussitôt
+00:04:12,513 --> 00:04:14,873
+corte entregou quase
+vinte e um por cento
 
 108
-00:03:12,320 --> 00:03:14,760
-l'écloserie en défi
-logistique.
+00:04:14,913 --> 00:04:17,753
+de proteína pura e só
+cerca de um vírgula
 
 109
-00:03:14,800 --> 00:03:16,240
-Dans une étude
-publiée en deux mille
+00:04:17,833 --> 00:04:19,673
+quatro por cento de
+gordura entre as
 
 110
-00:03:16,280 --> 00:03:18,000
-vingt-deux par une
-équipe espagnole, les
+00:04:19,713 --> 00:04:20,660
+fibras.
 
 111
-00:03:18,160 --> 00:03:19,280
-chercheurs ont ainsi
-nourri des
+00:04:20,686 --> 00:04:22,793
+É uma carne muito
+mais magra do que uma
 
 112
-00:03:19,360 --> 00:03:21,280
-paralarves avec un
-mélange précis de
+00:04:22,833 --> 00:04:25,433
+picanha marmorizada,
+pedindo cuidado no
 
 113
-00:03:21,360 --> 00:03:22,960
-proies vivantes : des
-larves du crabe
+00:04:25,473 --> 00:04:27,593
+fogo para não
+ressecar.
 
 114
-00:03:23,040 --> 00:03:25,360
-araignée Maja
-brachydactyla et du crabe
+00:04:27,673 --> 00:04:29,593
+Se um açougue
+brasileiro colocasse hoje
 
 115
-00:03:25,413 --> 00:03:27,520
-Necora puber, des
-amphipodes du genre
+00:04:29,673 --> 00:04:32,313
+um corte macio e
+legalizado de girafa na
 
 116
-00:03:27,560 --> 00:03:29,413
-Jassa et des
-artémias.
+00:04:32,420 --> 00:04:34,713
+vitrine, você
+encararia jogar na grelha
 
 117
-00:03:29,467 --> 00:03:31,040
-Ce protocole ne
-résume pas toutes les
+00:04:34,793 --> 00:04:37,233
+do domingo ou
+passaria reto?
 
 118
-00:03:31,120 --> 00:03:32,640
-recherches menées en
-Espagne, mais il
+00:04:37,913 --> 00:04:39,993
+Só que essa pergunta
+leva direto ao
 
 119
-00:03:32,720 --> 00:03:34,693
-révèle l'ampleur
-du problème.
+00:04:40,193 --> 00:04:42,393
+primeiro muro real
+da história.
 
 120
-00:03:34,747 --> 00:03:36,440
-Pour faire survivre
-des bébés poulpes,
+00:04:42,433 --> 00:04:44,553
+O rendimento de
+carcaça compete com o
 
 121
-00:03:36,480 --> 00:03:38,160
-une ferme
-industrielle ne peut pas se
+00:04:44,593 --> 00:04:48,072
+Nelore, a carne jovem
+é magra e macia, e
 
 122
-00:03:38,320 --> 00:03:40,120
-contenter d'ouvrir
-des sacs de granulés :
+00:04:48,152 --> 00:04:50,552
+fazendas da África do
+Sul e da Namíbia já
 
 123
-00:03:40,140 --> 00:03:42,000
-elle doit exploiter
-en parallèle un
+00:04:50,592 --> 00:04:53,152
+vendem legalmente
+antílopes como cudu,
 
 124
-00:03:42,160 --> 00:03:44,120
-second élevage marin,
-tout aussi fragile,
+00:04:53,192 --> 00:04:55,832
+elande e órix
+há décadas.
 
 125
-00:03:44,160 --> 00:03:46,320
-consacré uniquement
-à produire et
+00:04:55,912 --> 00:04:57,592
+Então por que ninguém
+transformou a
 
 126
-00:03:46,400 --> 00:03:47,920
-renouveler des proies
-vivantes chaque
+00:04:57,632 --> 00:05:00,032
+girafa no novo boi
+da savana?
 
 127
-00:03:48,000 --> 00:03:48,920
-jour.
+00:05:00,072 --> 00:05:02,312
+A resposta trava já
+no calendário da
 
 128
-00:03:49,632 --> 00:03:51,872
-Et même avec ce menu
-sur mesure, le plus
+00:05:02,392 --> 00:05:04,712
+fazenda, do jeito que
+qualquer pecuarista
 
 129
-00:03:51,952 --> 00:03:52,672
-dur reste à
+00:05:04,792 --> 00:05:07,032
+de Goiás ou de Mato
+Grosso faz a conta no
 
 130
-00:03:53,152 --> 00:03:53,685
-venir.
+00:05:07,112 --> 00:05:08,272
+fim do mês.
 
 131
-00:03:53,739 --> 00:03:55,312
-Les taux de survie
-varient fortement
+00:05:08,312 --> 00:05:10,552
+Enquanto uma vaca
+Nelore fica prenhe por
 
 132
-00:03:55,365 --> 00:03:57,272
-d'une étude à l'autre
-selon les proies,
+00:05:10,592 --> 00:05:12,872
+pouco mais de nove
+meses, perto de
 
 133
-00:03:57,312 --> 00:03:59,152
-la température et les
-protocoles, au
+00:05:12,992 --> 00:05:15,272
+duzentos e noventa
+dias, e entrega um
 
 134
-00:03:59,232 --> 00:04:00,992
-point qu'il est
-impossible de les fondre
+00:05:15,392 --> 00:05:18,152
+bezerro por ano num
+bom manejo, a girafa
 
 135
-00:04:01,032 --> 00:04:02,699
-en une courbe unique.
+00:05:18,232 --> 00:05:20,472
+carrega um único
+filhote por cerca de
 
 136
-00:04:02,805 --> 00:04:04,272
-Certaines équipes
-obtiennent une survie
+00:05:20,592 --> 00:05:22,632
+quinze meses, com
+média perto de
 
 137
-00:04:04,352 --> 00:04:05,712
-encourageante durant
-les premières
+00:05:22,672 --> 00:05:25,351
+quatrocentos e
+cinquenta e sete dias.
 
 138
-00:04:05,792 --> 00:04:07,632
-semaines, mais le
-véritable couperet
+00:05:25,431 --> 00:05:27,591
+Enquanto o boi já
+gira a segunda safra de
 
 139
-00:04:07,752 --> 00:04:09,672
-tombe au moment de
-la métamorphose,
+00:05:27,671 --> 00:05:30,284
+bezerros no pasto, a
+girafa ainda espera
 
 140
-00:04:09,712 --> 00:04:11,312
-lorsque la larve
-quitte la pleine eau
+00:05:30,338 --> 00:05:31,871
+o primeiro nascer.
 
 141
-00:04:11,392 --> 00:04:13,445
-pour s'installer sur
-le fond marin.
+00:05:32,751 --> 00:05:35,391
+E o relógio lento
+pesa ainda mais quando
 
 142
-00:04:13,499 --> 00:04:15,392
-Dans plusieurs
-études, la survie jusqu'à
+00:05:35,431 --> 00:05:38,031
+você separa duas
+etapas que muita gente
 
 143
-00:04:15,472 --> 00:04:17,712
-ce basculement chute
-à quelques pour cent
+00:05:38,111 --> 00:05:40,911
+mistura: quando a
+fêmea fica fértil e
 
 144
-00:04:17,752 --> 00:04:18,725
-seulement.
+00:05:40,951 --> 00:05:43,151
+quando ela realmente
+pare pela primeira
 
 145
-00:04:18,779 --> 00:04:20,512
-La moindre bactérie,
-un écart de
+00:05:43,631 --> 00:05:44,138
+vez.
 
 146
-00:04:20,592 --> 00:04:22,432
-température ou une
-panne dans la chaîne
+00:05:44,164 --> 00:05:46,751
+A girafa atinge a
+maturidade sexual entre
 
 147
-00:04:22,512 --> 00:04:24,272
-des proies vivantes
-peut compromettre
+00:05:46,831 --> 00:05:49,471
+três e quatro anos,
+mas somando os quinze
 
 148
-00:04:24,312 --> 00:04:26,152
-toute une génération.
+00:05:49,551 --> 00:05:52,191
+meses de gestação, o
+primeiro parto na
 
 149
-00:04:26,192 --> 00:04:28,192
-À ce stade, on
-comprend déjà pourquoi les
+00:05:52,431 --> 00:05:54,591
+natureza costuma
+acontecer só por volta
 
 150
-00:04:28,272 --> 00:04:29,712
-ingénieurs ont peiné
-pendant des
+00:05:54,711 --> 00:05:57,231
+dos seis ou sete anos
+de idade, podendo
 
 151
-00:04:29,752 --> 00:04:30,859
-décennies.
+00:05:57,311 --> 00:05:59,764
+ocorrer antes em
+cativeiro ideal.
 
 152
-00:04:30,885 --> 00:04:32,672
-Pourtant, une autre
-particularité
+00:05:59,818 --> 00:06:02,031
+O macho amadurece
+entre quatro e cinco
 
 153
-00:04:32,752 --> 00:04:34,512
-biologique allait
-compliquer encore
+00:06:02,111 --> 00:06:04,910
+anos, mas na natureza
+raramente cruza
 
 154
-00:04:34,552 --> 00:04:36,632
-davantage l'équation
-économique.
+00:06:04,990 --> 00:06:07,390
+antes dos sete por
+causa da disputa com
 
 155
-00:04:37,488 --> 00:04:39,728
-Une fois adulte, le
-poulpe commun révèle
+00:06:07,470 --> 00:06:08,870
+machos maiores.
 
 156
-00:04:39,808 --> 00:04:41,808
-un cycle de vie qui
-n'a rien à voir avec
+00:06:08,910 --> 00:06:10,910
+Somando a isso o
+desmame, que pode
 
 157
-00:04:41,888 --> 00:04:43,728
-celui d'une poule
-ou d'un saumon.
+00:06:11,030 --> 00:06:13,550
+começar por volta dos
+nove meses mas só
 
 158
-00:04:43,768 --> 00:04:45,128
-Dès qu'une femelle
-pond ses grappes
+00:06:13,630 --> 00:06:16,070
+se completa entre
+doze e dezesseis,
 
 159
-00:04:45,168 --> 00:04:46,848
-d'œufs dans une
-cachette, elle cesse
+00:06:16,110 --> 00:06:18,910
+esperar tanto tempo
+por geração quebra
 
 160
-00:04:46,888 --> 00:04:48,508
-totalement de
-s'alimenter.
+00:06:19,070 --> 00:06:20,550
+qualquer fazenda.
 
 161
-00:04:48,568 --> 00:04:50,288
-Pendant des semaines,
-elle ventile et
+00:06:21,422 --> 00:06:23,902
+Mesmo se um
+investidor aceitasse esperar
 
 162
-00:04:50,368 --> 00:04:52,208
-nettoie sa couvée
-sans relâche, jusqu'à
+00:06:24,022 --> 00:06:26,542
+cinco anos para
+formar um lote, o plano
 
 163
-00:04:52,261 --> 00:04:53,688
-l'épuisement complet.
+00:06:26,582 --> 00:06:28,382
+travaria na hora de
+alimentar esse
 
 164
-00:04:53,728 --> 00:04:56,208
-Le poulpe commun est
-un animal sémelpare
+00:06:28,462 --> 00:06:29,582
+rebanho.
 
 165
-00:04:56,248 --> 00:04:58,128
-: il se reproduit une
-seule fois, puis
+00:06:29,622 --> 00:06:32,142
+O Nelore virou
+potência no Brasil porque
 
 166
-00:04:58,208 --> 00:04:59,888
-meurt, au terme d'une
-vie qui dépasse
+00:06:32,302 --> 00:06:34,942
+abaixa a cabeça e
+transforma capim barato
 
 167
-00:04:59,928 --> 00:05:01,621
-rarement un à
-deux ans.
+00:06:35,022 --> 00:06:37,662
+de braquiária ou
+ração de milho e farelo
 
 168
-00:05:01,675 --> 00:05:03,328
-Ce déclin est piloté
-par une petite
+00:06:37,742 --> 00:06:40,302
+em carne com custo
+previsível.
 
 169
-00:05:03,368 --> 00:05:05,568
-glande située entre
-ses yeux, la glande
+00:06:40,382 --> 00:06:42,461
+Você forma um pasto
+aberto no cerrado ou
 
 170
-00:05:05,648 --> 00:05:06,648
-optique.
+00:06:42,541 --> 00:06:45,021
+no pantanal, garante
+água e sal mineral
 
 171
-00:05:06,688 --> 00:05:08,528
-Dans une expérience
-célèbre menée sur une
+00:06:45,101 --> 00:06:48,141
+no cocho, e o gado
+engorda todo santo dia
 
 172
-00:05:08,608 --> 00:05:11,088
-autre espèce, Octopus
-hummelincki, le
+00:06:48,181 --> 00:06:50,341
+em escala industrial.
 
 173
-00:05:11,248 --> 00:05:13,248
-chercheur Jerome
-Wodinsky a montré qu'en
+00:06:50,381 --> 00:06:52,861
+A girafa segue uma
+lógica completamente
 
 174
-00:05:13,328 --> 00:05:15,008
-retirant cette
-glande, la femelle
+00:06:52,981 --> 00:06:53,941
+oposta.
 
 175
-00:05:15,088 --> 00:05:17,008
-recommençait à manger
-et vivait bien plus
+00:06:53,981 --> 00:06:56,301
+Nem a altura nem o
+estômago dela foram
 
 176
-00:05:17,088 --> 00:05:17,941
-longtemps.
+00:06:56,341 --> 00:06:58,261
+feitos para pasto
+rasteiro.
 
 177
-00:05:17,995 --> 00:05:19,648
-Cette découverte
-éclaire la biologie des
+00:06:59,125 --> 00:07:01,525
+Ela se alimenta de
+forma seletiva,
 
 178
-00:05:19,728 --> 00:05:21,408
-céphalopodes, mais
-elle ne constitue pas
+00:07:01,605 --> 00:07:03,885
+escolhendo brotos e
+folhas no alto de
 
 179
-00:05:21,488 --> 00:05:22,928
-une solution prête
-à l'emploi pour
+00:07:03,925 --> 00:07:06,365
+acácias e de várias
+outras árvores e
 
 180
-00:05:22,955 --> 00:05:25,048
-l'élevage industriel
-du poulpe commun.
+00:07:06,405 --> 00:07:08,885
+arbustos espinhosos
+da savana com uma
 
 181
-00:05:25,968 --> 00:05:27,488
-Imaginez maintenant
-les conséquences
+00:07:08,965 --> 00:07:11,125
+língua de quarenta e
+cinco a cinquenta
 
 182
-00:05:27,568 --> 00:05:29,568
-économiques de cette
-règle implacable
+00:07:11,205 --> 00:07:12,485
+centímetros.
 
 183
-00:05:29,648 --> 00:05:31,461
-pour une ferme
-industrielle.
+00:07:12,525 --> 00:07:14,565
+Um adulto come por
+volta de trinta e
 
 184
-00:05:31,515 --> 00:05:33,328
-Dans la volaille ou
-le saumon, conserver
+00:07:14,645 --> 00:07:17,205
+quatro a sessenta e
+seis quilos de folhas
 
 185
-00:05:33,368 --> 00:05:35,088
-des reproducteurs
-sélectionnés pendant
+00:07:17,245 --> 00:07:20,084
+frescas por dia, o
+que equivale a cerca
 
 186
-00:05:35,168 --> 00:05:36,888
-des années a permis
-d'accumuler,
+00:07:20,204 --> 00:07:23,124
+de quinze a dezenove
+quilos de peso seco
 
 187
-00:05:36,928 --> 00:05:39,008
-génération après
-génération, des gains
+00:07:23,204 --> 00:07:25,004
+sem a água das
+folhas.
 
 188
-00:05:39,048 --> 00:05:40,848
-majeurs de croissance
-et d'efficacité
+00:07:25,044 --> 00:07:27,604
+Para sustentar cem
+girafas sem destruir o
 
 189
-00:05:40,928 --> 00:05:42,248
-alimentaire.
+00:07:27,684 --> 00:07:29,764
+terreno, o produtor
+precisaria de uma
 
 190
-00:05:42,288 --> 00:05:44,208
-Avec le poulpe
-commun, impossible de
+00:07:29,804 --> 00:07:32,484
+mata inteira de
+árvores rebrotando o ano
 
 191
-00:05:44,288 --> 00:05:45,968
-bâtir un cheptel
-durable de mères
+00:07:32,564 --> 00:07:35,284
+todo, algo impossível
+de baratear num
 
 192
-00:05:46,168 --> 00:05:48,208
-performantes : chaque
-femelle disparaît
+00:07:35,364 --> 00:07:36,524
+cocho comum.
 
 193
-00:05:48,328 --> 00:05:50,128
-après sa première
-ponte, emportant avec
+00:07:36,564 --> 00:07:38,404
+E se você gosta de
+descobrir o que
 
 194
-00:05:50,208 --> 00:05:52,048
-elle tout le temps et
-le coût nécessaires
+00:07:38,484 --> 00:07:40,804
+realmente decide o
+que vai parar no seu
 
 195
-00:05:52,128 --> 00:05:53,808
-pour l'amener à
-maturité, tandis que les
+00:07:40,884 --> 00:07:43,204
+prato, já se inscreve
+aqui porque o que
 
 196
-00:05:53,848 --> 00:05:55,488
-mâles déclinent eux
-aussi après la
+00:07:43,284 --> 00:07:45,444
+acontece quando
+tentam tirar esse bicho
 
 197
-00:05:55,568 --> 00:05:56,928
-reproduction.
+00:07:45,524 --> 00:07:48,404
+do mato e colocar na
+estrada é ainda mais
 
 198
-00:05:56,955 --> 00:05:58,848
-L'éleveur doit en
-permanence sacrifier
+00:07:48,444 --> 00:07:49,404
+bizarro.
 
 199
-00:05:58,928 --> 00:06:00,768
-une part de sa
-production pour renouveler
+00:07:50,316 --> 00:07:53,276
+Mas calma, porque
+exatamente aqui nasce
 
 200
-00:06:00,848 --> 00:06:02,768
-ses reproducteurs et
-repasser à chaque
+00:07:53,356 --> 00:07:55,516
+um plano que parece
+genial à primeira
 
 201
-00:06:02,968 --> 00:06:04,848
-cycle par l'étape la
-plus fragile, celle
+00:07:55,556 --> 00:07:56,636
+vista.
 
 202
-00:06:04,928 --> 00:06:06,101
-des larves.
+00:07:56,716 --> 00:07:58,955
+Se criar girafa em
+confinamento como boi
 
 203
-00:06:06,155 --> 00:06:07,648
-Cette biologie
-n'interdit pas toute
+00:07:59,035 --> 00:08:00,875
+quebra o bolso por
+causa da reprodução
 
 204
-00:06:07,688 --> 00:06:09,408
-sélection génétique,
-mais elle la rend
+00:08:00,955 --> 00:08:03,115
+lenta e da dieta de
+árvores, por que
 
 205
-00:06:09,488 --> 00:06:11,488
-nettement plus lente,
-plus risquée et
+00:08:03,235 --> 00:08:05,515
+tentar domesticar o
+bicho num curral?
 
 206
-00:06:11,528 --> 00:06:13,128
-beaucoup plus
-coûteuse.
+00:08:05,555 --> 00:08:07,595
+Na África do Sul e na
+Namíbia, existem
 
 207
-00:06:13,824 --> 00:06:15,904
-Face à ces verrous,
-la science a pourtant
+00:08:07,675 --> 00:08:09,755
+propriedades privadas
+imensas, com
 
 208
-00:06:15,944 --> 00:06:17,264
-cru trouver
-la sortie.
+00:08:09,875 --> 00:08:11,915
+milhares de hectares
+de savana nativa
 
 209
-00:06:17,344 --> 00:06:19,344
-En juin deux mille
-dix-sept, au Japon, le
+00:08:12,035 --> 00:08:14,075
+preservada, onde
+antílopes crescem
 
 210
-00:06:19,424 --> 00:06:21,624
-géant Nissui
-annonçait en fanfare depuis
+00:08:14,195 --> 00:08:16,155
+livres, comem a
+vegetação natural de
 
 211
-00:06:21,664 --> 00:06:23,744
-son centre de
-recherche d'Oita avoir fait
+00:08:16,315 --> 00:08:18,555
+graça e são manejados
+sob licença do
 
 212
-00:06:23,824 --> 00:06:25,664
-éclore environ cent
-quarante mille œufs
+00:08:18,595 --> 00:08:19,462
+governo.
 
 213
-00:06:25,784 --> 00:06:27,424
-issus d'un cycle
-complet d'élevage
+00:08:19,488 --> 00:08:21,755
+Bastaria copiar essa
+fórmula: deixar a
 
 214
-00:06:27,504 --> 00:06:29,664
-d'Octopus sinensis,
-le poulpe commun
+00:08:21,835 --> 00:08:24,395
+savana criar a girafa
+sem custo de ração
 
 215
-00:06:29,744 --> 00:06:31,184
-d'Asie de l'Est,
-avec l'ambition
+00:08:24,475 --> 00:08:26,955
+e só capturar ou
+abater os lotes prontos
 
 216
-00:06:31,264 --> 00:06:32,704
-d'atteindre le marché
-dès deux mille
+00:08:27,035 --> 00:08:28,595
+quando o mercado
+pedir.
 
 217
-00:06:32,784 --> 00:06:33,317
-vingt.
+00:08:29,411 --> 00:08:31,851
+É exatamente nesse
+ponto que a ideia
 
 218
-00:06:33,371 --> 00:06:35,424
-La presse spécialisée
-saluait une percée
+00:08:31,891 --> 00:08:34,424
+encontra uma
+armadilha brutal.
 
 219
-00:06:35,504 --> 00:06:37,584
-majeure, venant d'un
-pays rompu depuis
+00:08:34,478 --> 00:08:36,650
+A mesma engenharia
+corporal que permite à
 
 220
-00:06:37,704 --> 00:06:39,424
-longtemps aux
-filières marines complexes
+00:08:36,690 --> 00:08:39,090
+girafa alcançar
+folhas a seis metros do
 
 221
-00:06:39,504 --> 00:06:41,424
-comme le thon rouge
-ou la sériole.
+00:08:39,170 --> 00:08:41,570
+chão transforma
+qualquer captura ou
 
 222
-00:06:41,477 --> 00:06:42,864
-Pourtant, l'année
-deux mille vingt est
+00:08:41,690 --> 00:08:43,730
+sedação veterinária
+numa operação
 
 223
-00:06:42,984 --> 00:06:44,784
-passée sans aucun
-lancement confirmé
+00:08:43,810 --> 00:08:46,797
+caríssima e de
+altíssimo risco.
 
 224
-00:06:44,824 --> 00:06:46,464
-d'une production
-industrielle à grande
+00:08:46,823 --> 00:08:49,170
+Olha para aquele
+pescoço: são cerca de
 
 225
-00:06:46,504 --> 00:06:48,544
-échelle, et Nissui
-n'a jamais détaillé
+00:08:49,250 --> 00:08:51,890
+dois metros de altura
+e quase duzentos e
 
 226
-00:06:48,664 --> 00:06:50,504
-publiquement les
-raisons de ce décalage,
+00:08:52,010 --> 00:08:54,370
+setenta quilos
+sustentados por apenas
 
 227
-00:06:50,544 --> 00:06:51,744
-laissant planer le
-doute sur la
+00:08:54,450 --> 00:08:57,330
+sete vértebras
+cervicais, o mesmo número
 
 228
-00:06:51,864 --> 00:06:53,944
-rentabilité réelle
-du procédé.
+00:08:57,370 --> 00:08:59,370
+de ossos do seu
+pescoço.
 
 229
-00:06:54,864 --> 00:06:56,624
-En Espagne,
-l'Institut espagnol
+00:08:59,410 --> 00:09:01,170
+Para manter essa
+torre erguida o dia
 
 230
-00:06:56,704 --> 00:06:59,024
-d'océanographie a
-poursuivi la même quête
+00:09:01,370 --> 00:09:03,890
+inteiro sem esgotar o
+bicho, a natureza
 
 231
-00:06:59,077 --> 00:07:01,704
-dans ses centres de
-Vigo et de Tenerife.
+00:09:04,010 --> 00:09:06,370
+instalou um ligamento
+gigante e elástico
 
 232
-00:07:01,744 --> 00:07:03,144
-Fin novembre deux
-mille dix-sept,
+00:09:06,450 --> 00:09:08,810
+que funciona como um
+cabo de aço vivo,
 
 233
-00:07:03,184 --> 00:07:04,944
-l'institut déposait
-un brevet sur un
+00:09:08,850 --> 00:09:11,490
+cercado por músculos
+densos usados até em
 
 234
-00:07:05,064 --> 00:07:06,704
-procédé d'élevage des
-paralarves du
+00:09:11,610 --> 00:09:13,450
+disputas entre
+machos.
 
 235
-00:07:06,757 --> 00:07:08,864
-poulpe commun, avant
-de signer en octobre
+00:09:14,289 --> 00:09:16,449
+E o coração acompanha
+essa engenharia
 
 236
-00:07:08,891 --> 00:07:10,144
-deux mille dix-huit
-une option
+00:09:16,649 --> 00:09:19,036
+extrema no limite
+da física.
 
 237
-00:07:10,224 --> 00:07:12,064
-préférentielle de
-licence avec Nueva
+00:09:19,062 --> 00:09:21,409
+Para empurrar sangue
+dois a três metros
 
 238
-00:07:12,104 --> 00:07:13,224
-Pescanova.
+00:09:21,489 --> 00:09:24,049
+para cima contra a
+gravidade sem deixar o
 
 239
-00:07:13,264 --> 00:07:15,051
-Puis, en juillet deux
-mille dix-neuf,
+00:09:24,209 --> 00:09:26,769
+animal desmaiar, o
+coração da girafa pesa
 
 240
-00:07:15,077 --> 00:07:17,024
-l'entreprise
-annonçait à son tour avoir
+00:09:26,849 --> 00:09:29,329
+por volta de onze
+quilos e chega a
 
 241
-00:07:17,077 --> 00:07:19,024
-bouclé le cycle
-complet de reproduction
+00:09:29,529 --> 00:09:31,929
+sessenta centímetros
+de comprimento.
 
 242
-00:07:19,064 --> 00:07:20,344
-en captivité.
+00:09:31,969 --> 00:09:33,729
+A parede do
+ventrículo esquerdo é
 
 243
-00:07:20,384 --> 00:07:22,144
-Sur le papier, la
-barrière biologique
+00:09:33,929 --> 00:09:35,969
+extremamente grossa
+e conta com
 
 244
-00:07:22,224 --> 00:07:24,011
-semblait enfin
-brisée.
+00:09:36,049 --> 00:09:38,369
+adaptações genéticas
+próprias para não
 
 245
-00:07:24,037 --> 00:07:25,824
-Mais une question
-décisive s'imposait
+00:09:38,449 --> 00:09:40,636
+endurecer sob
+tanta força.
 
 246
-00:07:25,944 --> 00:07:26,224
-aussitôt
+00:09:40,662 --> 00:09:42,929
+O resultado é uma
+pressão sistólica de
 
 247
-00:07:26,784 --> 00:07:28,224
-: si les chercheurs
-savent désormais
+00:09:43,049 --> 00:09:45,329
+duzentos e vinte a
+duzentos e oitenta
 
 248
-00:07:28,304 --> 00:07:29,904
-obtenir une nouvelle
-génération de
+00:09:45,409 --> 00:09:48,049
+milímetros de
+mercúrio no peito, cerca do
 
 249
-00:07:29,957 --> 00:07:31,504
-poulpes en bassin,
-pourquoi ne pas
+00:09:48,169 --> 00:09:50,209
+dobro da registrada
+num humano ou num
 
 250
-00:07:31,584 --> 00:07:33,424
-simplement multiplier
-le nombre de cuves
+00:09:50,289 --> 00:09:51,036
+boi.
 
 251
-00:07:33,504 --> 00:07:34,517
-par mille ?
+00:09:51,062 --> 00:09:53,568
+É uma bomba
+hidráulica espetacular na
 
 252
-00:07:35,328 --> 00:07:37,328
-La réponse tient dans
-le fossé qui sépare
+00:09:53,648 --> 00:09:56,048
+savana, mas perigosa
+demais na hora do
 
 253
-00:07:37,408 --> 00:07:39,408
-une preuve de concept
-scientifique d'une
+00:09:56,168 --> 00:09:56,968
+manejo.
 
 254
-00:07:39,488 --> 00:07:41,061
-usine rentable.
+00:09:57,896 --> 00:10:00,456
+Enquanto a girafa
+está em pé e calma na
 
 255
-00:07:41,115 --> 00:07:42,688
-Dans un centre de
-recherche, une équipe
+00:10:00,536 --> 00:10:03,416
+savana, válvulas nas
+veias do pescoço e
 
 256
-00:07:42,768 --> 00:07:44,208
-de biologistes peut
-surveiller
+00:10:03,496 --> 00:10:06,136
+uma rede fina de
+vasos na base do crânio
 
 257
-00:07:44,288 --> 00:07:46,288
-personnellement
-quelques bassins, ajuster
+00:10:06,216 --> 00:10:08,376
+equilibram essa
+pressão com precisão
 
 258
-00:07:46,328 --> 00:07:47,968
-chaque paramètre à la
-main et absorber
+00:10:08,536 --> 00:10:11,256
+cirúrgica, evitando
+que o sangue inunde o
 
 259
-00:07:48,048 --> 00:07:49,968
-des pertes sans
-pression de rentabilité
+00:10:11,336 --> 00:10:13,176
+cérebro quando ela
+abaixa a cabeça para
 
 260
-00:07:50,048 --> 00:07:51,208
-immédiate.
+00:10:13,256 --> 00:10:14,496
+beber água.
 
 261
-00:07:51,248 --> 00:07:52,768
-Dans une usine visant
-un million
+00:10:14,536 --> 00:10:17,176
+O risco dispara na
+hora de conter ou
 
 262
-00:07:52,821 --> 00:07:54,448
-d'animaux par an,
-il faut piloter
+00:10:17,256 --> 00:10:17,736
+sedar o
 
 263
-00:07:54,528 --> 00:07:56,581
-simultanément des
-centaines de cuves, où
+00:10:18,296 --> 00:10:18,883
+animal.
 
 264
-00:07:56,608 --> 00:07:58,448
-la moindre erreur
-technique ou sanitaire
+00:10:18,909 --> 00:10:20,816
+Na medicina de
+animais silvestres,
 
 265
-00:07:58,475 --> 00:08:00,795
-peut frapper toute
-une génération.
+00:10:20,856 --> 00:10:23,256
+anestesiar uma girafa
+exige controle
 
 266
-00:08:00,821 --> 00:08:02,848
-De plus, la ferme
-doit rivaliser avec une
+00:10:23,376 --> 00:10:26,296
+rigoroso da pressão,
+da respiração, da
 
 267
-00:08:02,888 --> 00:08:04,768
-pêche sauvage qui,
-même avec ses coûts
+00:10:26,376 --> 00:10:28,536
+posição do pescoço
+e do risco de
 
 268
-00:08:04,848 --> 00:08:06,728
-réels de carburant,
-de navires,
+00:10:28,656 --> 00:10:30,016
+regurgitação.
 
 269
-00:08:06,768 --> 00:08:09,128
-d'équipages, de
-licences et de transport,
+00:10:30,056 --> 00:10:32,215
+Além disso, o
+estresse intenso da
 
 270
-00:08:09,168 --> 00:08:10,928
-dispose déjà d'une
-filière mondiale
+00:10:32,295 --> 00:10:34,935
+perseguição pode
+disparar a miopatia de
 
 271
-00:08:11,008 --> 00:08:12,048
-rodée.
+00:10:35,135 --> 00:10:37,815
+captura, um colapso
+muscular grave que
 
 272
-00:08:12,128 --> 00:08:13,808
-Produire un animal
-sous microscope est un
+00:10:37,855 --> 00:10:39,455
+pode ser fatal.
 
 273
-00:08:13,888 --> 00:08:15,888
-exploit scientifique
-; en livrer trois
+00:10:40,231 --> 00:10:42,311
+Para não perder o
+animal no chão, a
 
 274
-00:08:15,968 --> 00:08:18,048
-mille tonnes par an à
-un prix compétitif
+00:10:42,391 --> 00:10:44,631
+captura moderna
+lembra uma parada de
 
 275
-00:08:18,128 --> 00:08:20,168
-est un tout autre
-métier.
+00:10:44,671 --> 00:10:46,791
+Fórmula Um contra
+o relógio.
 
 276
-00:08:20,856 --> 00:08:22,616
-Des chercheurs ont
-donc exploré une voie
+00:10:46,911 --> 00:10:49,191
+Equipes veterinárias
+de elite aplicam
 
 277
-00:08:22,696 --> 00:08:24,416
-de contournement de
-l'autre côté de
+00:10:49,271 --> 00:10:51,991
+sedativos potentes,
+correm para vendar os
 
 278
-00:08:24,456 --> 00:08:25,696
-l'Atlantique.
+00:10:52,071 --> 00:10:54,631
+olhos, proteger os
+ouvidos do barulho,
 
 279
-00:08:25,736 --> 00:08:28,016
-Sur la péninsule du
-Yucatán, au Mexique,
+00:10:54,751 --> 00:10:57,111
+apoiar o pescoço no
+ângulo exato,
 
 280
-00:08:28,056 --> 00:08:30,216
-une espèce endémique
-baptisée Octopus
+00:10:57,191 --> 00:10:59,951
+fornecer oxigênio e
+aplicar o antídoto de
 
 281
-00:08:30,296 --> 00:08:32,296
-maya semble
-contourner le cauchemar
+00:10:59,991 --> 00:11:02,471
+reversão assim que
+o manejo acaba.
 
 282
-00:08:32,416 --> 00:08:34,376
-larvaire : elle
-connaît un développement
+00:11:02,551 --> 00:11:04,871
+Com esse cuidado
+extremo, uma revisão de
 
 283
-00:08:34,696 --> 00:08:37,216
-direct, sans stade
-planctonique prolongé.
+00:11:04,911 --> 00:11:06,391
+dois mil e vinte
+e quatro sobre
 
 284
-00:08:37,256 --> 00:08:39,416
-À l'éclosion, des
-juvéniles déjà formés
+00:11:06,671 --> 00:11:08,591
+protocolos publicados
+mostrou que a
 
 285
-00:08:39,469 --> 00:08:41,256
-d'environ cent
-milligrammes sortent
+00:11:08,630 --> 00:11:11,030
+mortalidade em campo
+caiu de cerca de
 
 286
-00:08:41,456 --> 00:08:43,176
-directement de l'œuf
-et traversent une
+00:11:11,070 --> 00:11:13,510
+trinta e cinco por
+cento no passado para
 
 287
-00:08:43,256 --> 00:08:44,936
-courte phase
-post-embryonnaire d'une
+00:11:13,630 --> 00:11:15,590
+menos de um por cento
+nos registros
 
 288
-00:08:44,976 --> 00:08:46,696
-dizaine de jours
-durant laquelle leur
+00:11:15,670 --> 00:11:16,670
+modernos.
 
 289
-00:08:46,776 --> 00:08:48,056
-comportement de
-chasse se met
+00:11:16,710 --> 00:11:18,550
+Isso não garante
+risco zero em toda
 
 290
-00:08:48,136 --> 00:08:49,936
-progressivement
-en place.
+00:11:18,630 --> 00:11:21,350
+operação, claro, mas
+prova que capturar
 
 291
-00:08:49,976 --> 00:08:51,896
-Autour de
-l'université nationale autonome
+00:11:21,430 --> 00:11:23,430
+uma girafa viva exige
+uma equipe
 
 292
-00:08:51,976 --> 00:08:54,536
-du Mexique, à Sisal,
-le chercheur Carlos
+00:11:23,470 --> 00:11:26,070
+veterinária de elite
+que destrói qualquer
 
 293
-00:08:54,616 --> 00:08:57,096
-Rosas Vázquez et la
-coopérative Moluscos
+00:11:26,150 --> 00:11:27,950
+margem de carne
+comercial.
 
 294
-00:08:57,176 --> 00:08:59,016
-del Mayab exploitent
-cet avantage
+00:11:28,974 --> 00:11:31,934
+E mesmo quando a
+captura dá certo, cercar
 
 295
-00:08:59,056 --> 00:09:00,616
-biologique dans des
-projets pilotes
+00:11:31,974 --> 00:11:34,174
+e transportar esse
+gigante vira obra de
 
 296
-00:09:00,696 --> 00:09:01,456
-locaux.
+00:11:34,254 --> 00:11:36,054
+engenharia pesada.
 
 297
-00:09:02,328 --> 00:09:04,088
-On pourrait croire
-que le Mexique détient
+00:11:36,094 --> 00:11:38,334
+Uma cerca comum de
+arame farpado de um
 
 298
-00:09:04,168 --> 00:09:05,908
-la clé de l'élevage
-mondial.
+00:11:38,454 --> 00:11:40,494
+metro e meio não
+segura um bicho que
 
 299
-00:09:05,968 --> 00:09:08,008
-Pourtant, le
-raccourci se referme vite
+00:11:40,574 --> 00:11:43,054
+alcança entre cinco
+metros e meio e seis
 
 300
-00:09:08,088 --> 00:09:09,875
-dès que l'on songe
-à l'Europe.
+00:11:43,134 --> 00:11:44,547
+metros de altura.
 
 301
-00:09:09,901 --> 00:09:11,608
-Des expériences
-montrent que les embryons
+00:11:44,601 --> 00:11:46,374
+Nos manuais de
+captura da Fundação de
 
 302
-00:09:11,688 --> 00:09:13,608
-d'Octopus maya sont
-particulièrement
+00:11:46,414 --> 00:11:48,653
+Conservação de
+Girafas, os currais
 
 303
-00:09:13,688 --> 00:09:15,448
-sensibles à la
-chaleur : au-delà de
+00:11:48,733 --> 00:11:51,053
+precisam usar
+barreiras visuais sólidas
 
 304
-00:09:15,528 --> 00:09:17,048
-vingt-sept degrés,
-leur développement
+00:11:51,133 --> 00:11:54,093
+de lona plástica e
+cabos-guia acima de
 
 305
-00:09:17,088 --> 00:09:18,675
-peut être perturbé.
+00:11:54,173 --> 00:11:56,333
+seis metros do chão
+para o animal não se
 
 306
-00:09:18,701 --> 00:09:20,728
-Ce résultat
-expérimental ne fixe pas une
+00:11:56,413 --> 00:11:58,120
+machucar no pescoço.
 
 307
-00:09:20,808 --> 00:09:22,915
-limite universelle
-pour toute l'espèce,
+00:11:58,146 --> 00:12:01,240
+Na rodovia, o desafio
+aperta ainda mais:
 
 308
-00:09:22,941 --> 00:09:24,488
-mais il impose un
-contrôle thermique
+00:12:01,266 --> 00:12:03,693
+girafas adultas quase
+sempre viajam em
 
 309
-00:09:24,608 --> 00:09:25,715
-rigoureux.
+00:12:03,773 --> 00:12:06,493
+pé, evitando sedação
+pesada no trajeto
 
 310
-00:09:25,741 --> 00:09:27,848
-Surtout, importer une
-espèce exotique en
+00:12:06,573 --> 00:12:08,093
+para não perderem
+o equilíbrio na
 
 311
-00:09:28,048 --> 00:09:29,448
-Europe ne serait pas
-automatiquement
+00:12:08,173 --> 00:12:09,093
+estrada.
 
 312
-00:09:29,528 --> 00:09:31,608
-interdit, mais
-obligerait à examiner le
+00:12:10,013 --> 00:12:12,013
+Só que um caminhão
+levando um animal de
 
 313
-00:09:31,688 --> 00:09:33,608
-règlement européen
-sur les espèces non
+00:12:12,053 --> 00:12:14,973
+quase seis metros de
+altura não passa por
 
 314
-00:09:33,688 --> 00:09:35,768
-indigènes en
-aquaculture, la conception
+00:12:15,013 --> 00:12:17,373
+baixo de pontes,
+passarelas e cabos
 
 315
-00:09:35,848 --> 00:09:38,008
-de systèmes fermés
-sans risque d'évasion
+00:12:17,453 --> 00:12:19,093
+elétricos comuns.
 
 316
-00:09:38,048 --> 00:09:40,088
-et le coût
-énergétique potentiel lié au
+00:12:19,133 --> 00:12:21,213
+Para transportar
+girafas vivas entre
 
 317
-00:09:40,168 --> 00:09:42,355
-refroidissement de
-grands volumes d'eau.
+00:12:21,373 --> 00:12:24,013
+reservas, operadores
+especializados usam
 
 318
-00:09:42,381 --> 00:09:44,648
-Un projet pilote
-adapté au Yucatán ne se
+00:12:24,093 --> 00:12:26,652
+carretas estreitas e
+altas, projetadas
 
 319
-00:09:44,888 --> 00:09:46,568
-transpose pas
-automatiquement en usine
+00:12:26,732 --> 00:12:29,052
+com teto ajustável
+para baixar a altura
 
 320
-00:09:46,648 --> 00:09:47,968
-européenne.
+00:12:29,132 --> 00:12:31,412
+nos trechos de
+viadutos e fiação,
 
 321
-00:09:48,672 --> 00:09:51,072
-Un autre exemple, à
-Hawaï, montre encore
+00:12:31,452 --> 00:12:33,972
+obrigando o bicho a
+abaixar a cabeça até
 
 322
-00:09:51,192 --> 00:09:52,752
-plus clairement la
-distance entre un site
+00:12:34,012 --> 00:12:35,852
+a pista abrir
+de novo.
 
 323
-00:09:52,832 --> 00:09:54,912
-expérimental et une
-véritable filière
+00:12:35,932 --> 00:12:37,852
+Compara isso com um
+caminhão boiadeiro
 
 324
-00:09:54,992 --> 00:09:56,032
-industrielle.
+00:12:38,012 --> 00:12:40,092
+padrão descendo uma
+rodovia brasileira
 
 325
-00:09:56,072 --> 00:09:58,352
-Pendant des années,
-la Kanaloa Octopus
+00:12:40,172 --> 00:12:42,892
+com dezenas de bois
+Nelore de uma só vez
 
 326
-00:09:58,432 --> 00:10:00,832
-Farm, installée à
-Kailua-Kona sur le site
+00:12:42,972 --> 00:12:45,372
+rumo ao frigorífico,
+passando livre por
 
 327
-00:10:00,912 --> 00:10:02,672
-du HOST Park, s'est
-présentée comme un
+00:12:45,532 --> 00:12:48,625
+qualquer viaduto sem
+mexer num parafuso.
 
 328
-00:10:02,872 --> 00:10:04,192
-centre pionnier de
-recherche et de
+00:12:48,679 --> 00:12:51,852
+O gado viaja em lote
+barato e previsível.
 
 329
-00:10:04,272 --> 00:10:06,272
-conservation autour
-du poulpe diurne du
+00:12:52,012 --> 00:12:54,172
+Transportar meia
+dúzia de girafas exige
 
 330
-00:10:06,352 --> 00:10:08,472
-Pacifique, Octopus
-cyanea, tout en
+00:12:54,252 --> 00:12:56,972
+carreta sob medida,
+rota calculada metro
 
 331
-00:10:08,512 --> 00:10:09,952
-accueillant le public
-pour des visites
+00:12:57,012 --> 00:13:00,452
+a metro e equipe
+dedicada em cada trecho.
 
 332
-00:10:10,072 --> 00:10:11,112
-payantes.
+00:13:01,180 --> 00:13:03,979
+E o último gargalo
+físico espera bem na
 
 333
-00:10:11,152 --> 00:10:12,992
-Mais afficher des
-objectifs de recherche
+00:13:04,099 --> 00:13:05,792
+porta do abatedouro.
 
 334
-00:10:13,072 --> 00:10:15,232
-ou de conservation ne
-démontre pas, en
+00:13:05,846 --> 00:13:08,139
+Um frigorífico
+industrial moderno, desses
 
 335
-00:10:15,312 --> 00:10:16,965
-soi, qu'une
-technologie soit prête à
+00:13:08,179 --> 00:13:10,379
+que processam
+centenas ou milhares de
 
 336
-00:10:17,019 --> 00:10:18,752
-alimenter un marché
-mondial à grande
+00:13:10,419 --> 00:13:12,939
+cabeças por dia no
+Brasil, na Europa ou
 
 337
-00:10:18,832 --> 00:10:19,672
-échelle.
+00:13:13,019 --> 00:13:15,179
+na própria África do
+Sul, é uma linha de
 
 338
-00:10:20,544 --> 00:10:22,224
-L'envers du décor a
-d'ailleurs vite
+00:13:15,259 --> 00:13:17,419
+montagem calibrada
+para o porte de um
 
 339
-00:10:22,304 --> 00:10:23,744
-rattrapé cette
-vitrine.
+00:13:17,499 --> 00:13:20,099
+boi, de um porco ou
+de um carneiro.
 
 340
-00:10:23,824 --> 00:10:25,504
-Selon une coalition
-d'organisations de
+00:13:20,139 --> 00:13:22,219
+A altura do boxe de
+contenção, as
 
 341
-00:10:25,584 --> 00:10:27,744
-défense animale, des
-dizaines de milliers
+00:13:22,259 --> 00:13:24,659
+plataformas, os
+trilhos aéreos onde a
 
 342
-00:10:27,784 --> 00:10:29,664
-de jeunes poulpes y
-auraient péri sans
+00:13:24,699 --> 00:13:27,339
+carcaça corre
+pendurada e o pé-direito
 
 343
-00:10:29,744 --> 00:10:31,024
-jamais approcher
-une production
+00:13:27,419 --> 00:13:30,579
+das câmaras frias
+seguem o padrão bovino.
 
 344
-00:10:31,064 --> 00:10:32,544
-alimentaire rentable.
+00:13:30,619 --> 00:13:33,219
+Uma girafa
+simplesmente não encaixa nessa
 
 345
-00:10:32,584 --> 00:10:34,144
-En deux mille
-vingt-trois, les autorités
+00:13:33,259 --> 00:13:35,739
+linha automatizada,
+exigindo corte e
 
 346
-00:10:34,184 --> 00:10:36,224
-d'Hawaï ont adressé à
-l'établissement une
+00:13:35,819 --> 00:13:37,939
+desossa fora
+do padrão.
 
 347
-00:10:36,304 --> 00:10:38,144
-mise en demeure
-visant la détention de
+00:13:37,979 --> 00:13:40,059
+O abate legal até
+existe em pequena
 
 348
-00:10:38,224 --> 00:10:39,904
-poulpes sans les
-permis requis, une
+00:13:40,139 --> 00:13:42,538
+escala, mas nunca
+sustentou uma grande
 
 349
-00:10:40,024 --> 00:10:41,984
-mesure ciblant cette
-activité précise
+00:13:42,618 --> 00:13:44,498
+indústria de
+frigoríficos.
 
 350
-00:10:42,024 --> 00:10:43,744
-plutôt qu'une
-fermeture ordonnée de toute
+00:13:45,482 --> 00:13:47,162
+Basta olhar o que
+aconteceu com os
 
 351
-00:10:44,024 --> 00:10:44,891
-l'entreprise.
+00:13:47,282 --> 00:13:49,722
+vizinhos dela na
+mesma savana para ver a
 
 352
-00:10:44,917 --> 00:10:47,024
-Peu après, le bail
-sur le site du HOST
+00:13:49,802 --> 00:13:51,482
+diferença na prática.
 
 353
-00:10:47,184 --> 00:10:49,200
-Park n'a pas été
-renouvelé, mettant fin à
+00:13:51,562 --> 00:13:53,722
+Antílopes africanos
+como o cudu, o
 
 354
-00:10:49,296 --> 00:10:49,744
-l'activité sur
+00:13:53,802 --> 00:13:56,682
+springbok, o elande
+e o órix viraram
 
 355
-00:10:50,224 --> 00:10:50,744
-place.
+00:13:56,802 --> 00:13:58,522
+produtos regulares
+de açougues
 
 356
-00:10:50,784 --> 00:10:52,504
-Aucune voie de
-contournement ne réglait
+00:13:58,602 --> 00:14:00,762
+especializados e
+restaurantes na África
 
 357
-00:10:52,544 --> 00:10:53,624
-le problème de fond.
+00:14:01,002 --> 00:14:03,162
+Austral justamente
+porque cabem em
 
 358
-00:10:53,664 --> 00:10:55,557
-Et même si un
-industriel réussissait à
+00:14:03,202 --> 00:14:05,242
+caminhões fechados
+mais simples, se
 
 359
-00:10:55,611 --> 00:10:57,184
-amener un million de
-poulpes jusqu'à
+00:14:05,322 --> 00:14:07,882
+reproduzem bem mais
+rápido e passam pelos
 
 360
-00:10:57,224 --> 00:10:59,184
-l'âge adulte, un
-autre défi l'attendait
+00:14:07,962 --> 00:14:10,042
+trilhos de
+abatedouros adaptados sem
 
 361
-00:10:59,264 --> 00:11:00,104
-déjà.
+00:14:10,122 --> 00:14:11,829
+travar a planta
+inteira.
 
 362
-00:11:00,936 --> 00:11:02,456
-En deux mille seize,
-à l'aquarium
+00:14:11,855 --> 00:14:14,682
+O mercado legal de
+carne silvestre existe
 
 363
-00:11:02,696 --> 00:11:04,616
-national de
-Nouvelle-Zélande, à Napier,
+00:14:14,722 --> 00:14:17,122
+e movimenta dinheiro
+no sul da África.
 
 364
-00:11:04,696 --> 00:11:06,936
-un poulpe nommé Inky,
-récupéré dans un
+00:14:17,162 --> 00:14:19,402
+Ele só cresceu em
+cima dos bichos que
 
 365
-00:11:07,016 --> 00:11:08,776
-casier de pêcheur,
-a offert au monde
+00:14:19,482 --> 00:14:21,801
+cabem na logística,
+deixando a girafa de
 
 366
-00:11:08,896 --> 00:11:11,096
-entier une
-démonstration spectaculaire de
+00:14:21,881 --> 00:14:22,641
+fora.
 
 367
-00:11:11,176 --> 00:11:13,416
-ce qui attend les
-ingénieurs aquacoles.
+00:14:23,569 --> 00:14:25,889
+É por isso que a
+carne de girafa segue um
 
 368
-00:11:13,456 --> 00:11:14,976
-Un soir, après une
-opération de
+00:14:26,009 --> 00:14:28,449
+destino tão diferente
+na África do Sul e
 
 369
-00:11:15,016 --> 00:11:17,016
-maintenance, le
-couvercle de son bassin
+00:14:28,529 --> 00:14:29,596
+na Namíbia.
 
 370
-00:11:17,096 --> 00:11:18,616
-est resté entrouvert
-de quelques
+00:14:29,622 --> 00:14:32,169
+Nesses dois países, a
+caça regulada e o
 
 371
-00:11:18,736 --> 00:11:20,056
-centimètres
-seulement.
+00:14:32,209 --> 00:14:34,049
+abate de controle
+populacional em
 
 372
-00:11:20,136 --> 00:11:22,216
-Durant la nuit, Inky
-s'est hissé hors de
+00:14:34,129 --> 00:14:36,609
+fazendas privadas são
+permitidos sob
 
 373
-00:11:22,269 --> 00:11:24,056
-l'eau, a traversé
-plusieurs mètres de
+00:14:36,769 --> 00:14:38,182
+licença do governo.
 
 374
-00:11:24,096 --> 00:11:25,896
-carrelage humide et
-s'est glissé dans un
+00:14:38,236 --> 00:14:41,009
+Essa carne não vai
+para o lixo: abastece
 
 375
-00:11:25,936 --> 00:11:27,736
-tuyau d'évacuation
-d'environ quinze
+00:14:41,049 --> 00:14:43,449
+as equipes das
+fazendas, entra no consumo
 
 376
-00:11:27,816 --> 00:11:29,576
-centimètres de
-diamètre, long d'une
+00:14:43,489 --> 00:14:46,609
+local ou vira
+biltong, aquela carne crua
 
 377
-00:11:29,656 --> 00:11:31,096
-cinquantaine de
-mètres, menant
+00:14:46,729 --> 00:14:49,382
+curada no sal e seca
+ao ar até perder a
 
 378
-00:11:31,296 --> 00:11:32,856
-directement
-à l'océan.
+00:14:49,409 --> 00:14:52,049
+umidade, sem
+cozimento, muitas vezes
 
 379
-00:11:32,896 --> 00:11:34,696
-Au matin, les
-soigneurs n'ont retrouvé
+00:14:52,129 --> 00:14:54,689
+temperada com vinagre
+e especiarias, num
 
 380
-00:11:34,776 --> 00:11:36,376
-que des traces
-mouillées sur le sol,
+00:14:54,929 --> 00:14:56,609
+processo bem
+diferente do charque
 
 381
-00:11:36,456 --> 00:11:38,296
-preuve silencieuse
-d'une évasion menée
+00:14:56,689 --> 00:14:58,648
+brasileiro que entra
+na panela.
 
 382
-00:11:38,376 --> 00:11:40,136
-sans bruit ni
-panique.
+00:14:58,688 --> 00:15:00,968
+O produto gira perto
+de onde o bicho foi
 
 383
-00:11:41,016 --> 00:11:42,856
-Cette évasion n'a
-rien d'un miracle pour
+00:15:01,008 --> 00:15:03,168
+abatido, sem depender
+de cadeias
 
 384
-00:11:42,896 --> 00:11:45,336
-un animal à
-l'anatomie aussi singulière.
+00:15:03,248 --> 00:15:05,888
+industriais gigantes
+nem de longas rotas
 
 385
-00:11:45,416 --> 00:11:47,656
-Le poulpe possède
-trois cœurs, un sang
+00:15:05,968 --> 00:15:07,128
+refrigeradas.
 
 386
-00:11:47,736 --> 00:11:49,496
-bleu à base de cuivre
-et un système
+00:15:08,136 --> 00:15:10,496
+E essa lógica local
+ajudou a criar um
 
 387
-00:11:49,576 --> 00:11:51,336
-nerveux décentralisé
-: selon les
+00:15:10,536 --> 00:15:13,176
+resultado que
+surpreende muita gente fora
 
 388
-00:11:51,416 --> 00:11:53,136
-estimations
-scientifiques classiques,
+00:15:13,216 --> 00:15:14,536
+do continente.
 
 389
-00:11:53,176 --> 00:11:54,936
-environ deux tiers de
-ses neurones se
+00:15:14,616 --> 00:15:16,936
+Somando reservas
+protegidas e fazendas
 
 390
-00:11:54,976 --> 00:11:57,096
-trouvent directement
-dans ses huit bras.
+00:15:17,016 --> 00:15:19,016
+privadas onde o dono
+da terra ganha
 
 391
-00:11:57,176 --> 00:11:58,856
-Sans céder aux images
-populaires de bras
+00:15:19,096 --> 00:15:21,496
+dinheiro com turismo
+fotográfico, venda
 
 392
-00:11:58,976 --> 00:12:00,696
-testant
-volontairement des serrures, la
+00:15:21,576 --> 00:15:24,216
+de animais vivos e
+manejo autorizado, as
 
 393
-00:12:00,776 --> 00:12:02,376
-science établit une
-forte autonomie
+00:15:24,296 --> 00:15:26,776
+populações do sul da
+África cresceram nas
 
 394
-00:12:02,456 --> 00:12:04,136
-locale des bras et
-une exploration
+00:15:26,816 --> 00:15:29,016
+últimas décadas,
+embora os próprios
 
 395
-00:12:04,216 --> 00:12:06,136
-constante par essais
-et erreurs des
+00:15:29,176 --> 00:15:31,336
+levantamentos apontem
+que parte desse
 
 396
-00:12:06,216 --> 00:12:08,256
-joints, des grilles
-et des couvercles.
+00:15:31,496 --> 00:15:33,976
+avanço registrado nos
+números também vem
 
 397
-00:12:08,296 --> 00:12:10,176
-Dépourvu de squelette
-rigide, un poulpe
+00:15:34,056 --> 00:15:36,695
+de contagens mais
+precisas e da inclusão
 
 398
-00:12:10,216 --> 00:12:12,136
-adulte peut faire
-passer l'intégralité de
+00:15:36,775 --> 00:15:38,815
+de áreas privadas
+no censo.
 
 399
-00:12:12,216 --> 00:12:14,216
-son corps mou par une
-ouverture à peine
+00:15:38,855 --> 00:15:41,575
+Mesmo assim, a girafa
+nunca invadiu os
 
 400
-00:12:14,296 --> 00:12:15,976
-plus large que son
-bec chitineux, seul
+00:15:41,695 --> 00:15:44,335
+grandes supermercados
+urbanos da região.
 
 401
-00:12:16,056 --> 00:12:17,696
-élément dur de
-son anatomie.
+00:15:44,375 --> 00:15:46,295
+Para o fazendeiro,
+um animal vivo
 
 402
-00:12:17,736 --> 00:12:19,496
-Dans un aquarium qui
-surveille un seul
+00:15:46,455 --> 00:15:49,015
+atraindo turistas por
+anos vale muito
 
 403
-00:12:19,536 --> 00:12:21,603
-pensionnaire,
-l'histoire fait sourire.
+00:15:49,095 --> 00:15:51,655
+mais de pé na savana
+do que desmontado em
 
 404
-00:12:21,709 --> 00:12:23,496
-Mais comment contenir
-non pas un seul
+00:15:51,735 --> 00:15:53,122
+cortes de açougue.
 
 405
-00:12:23,576 --> 00:12:25,496
-fugueur, mais des
-centaines de milliers
+00:15:53,148 --> 00:15:55,415
+Um equilíbrio que
+parecia funcionar bem
 
 406
-00:12:25,576 --> 00:12:27,229
-d'individus dans
-une usine ?
+00:15:55,495 --> 00:15:58,055
+até a crise explodir
+em outra parte do
 
 407
-00:12:28,224 --> 00:12:29,744
-Selon l'analyse des
-plans de Nueva
+00:15:58,175 --> 00:15:59,535
+mesmo continente.
 
 408
-00:12:29,784 --> 00:12:31,904
-Pescanova réalisée
-par l'organisation
+00:16:00,479 --> 00:16:03,359
+No leste e no centro
+da África, em países
 
 409
-00:12:32,064 --> 00:12:34,144
-Compassion in World
-Farming, le site de
+00:16:03,439 --> 00:16:05,759
+como Tanzânia, Quênia
+e República
 
 410
-00:12:34,264 --> 00:12:35,984
-Las Palmas devait
-compter entre sept
+00:16:05,839 --> 00:16:08,319
+Democrática do Congo,
+a história tomou um
 
 411
-00:12:36,064 --> 00:12:37,984
-cents et huit cent
-cinquante bassins, une
+00:16:08,399 --> 00:16:11,519
+rumo bem mais
+sombrio: menos espaço de
 
 412
-00:12:38,064 --> 00:12:39,504
-estimation tirée des
-documents d'un
+00:16:11,559 --> 00:16:15,038
+savana, conflitos
+locais e caça ilegal de
 
 413
-00:12:39,624 --> 00:12:41,624
-projet qui n'a jamais
-été bâti.
+00:16:15,118 --> 00:16:18,078
+carne de mato, o
+chamado bushmeat.
 
 414
-00:12:41,664 --> 00:12:43,504
-À cette échelle, une
-ferme industrielle
+00:16:18,158 --> 00:16:20,798
+Em dois mil e vinte,
+testes de DNA em
 
 415
-00:12:43,544 --> 00:12:45,424
-doit résoudre trois
-défis techniques en
+00:16:20,878 --> 00:16:23,118
+noventa amostras de
+açougues perto de
 
 416
-00:12:45,544 --> 00:12:46,277
-même temps.
+00:16:23,238 --> 00:16:25,278
+Naivasha, no Quênia,
+publicados na
 
 417
-00:12:46,331 --> 00:12:48,384
-Le premier concerne
-la sécurité physique
+00:16:25,398 --> 00:16:26,398
+revista Scientific
 
 418
-00:12:48,464 --> 00:12:49,531
-des installations.
+00:16:26,838 --> 00:16:29,198
+Reports, flagraram
+uma peça de girafa
 
 419
-00:12:49,557 --> 00:12:51,104
-Il ne suffit pas de
-fermer le dessus des
+00:16:29,238 --> 00:16:30,318
+vendida como carne
 
 420
-00:12:51,184 --> 00:12:53,504
-cuves : il faut
-grillager et verrouiller
+00:16:30,918 --> 00:16:31,598
+legal.
 
 421
-00:12:53,584 --> 00:12:55,397
-chaque arrivée d'eau,
-chaque filtre,
+00:16:31,678 --> 00:16:33,998
+Um caso em noventa
+amostras não prova
 
 422
-00:12:55,451 --> 00:12:57,104
-chaque trop-plein et
-chaque conduite de
+00:16:34,078 --> 00:16:36,758
+fraude em massa em
+todo açougue queniano,
 
 423
-00:12:57,184 --> 00:12:59,104
-vidange, tout en
-laissant aux ouvriers un
+00:16:36,798 --> 00:16:38,958
+e levantamentos
+maiores feitos na mesma
 
 424
-00:12:59,264 --> 00:13:01,744
-accès rapide pour
-nourrir, inspecter et
+00:16:39,038 --> 00:16:41,198
+época com mais de
+duzentas amostras em
 
 425
-00:13:01,824 --> 00:13:03,144
-nettoyer
-quotidiennement.
+00:16:41,358 --> 00:16:43,358
+mercados da região
+confirmaram que o
 
 426
-00:13:03,184 --> 00:13:05,344
-Chaque dispositif
-anti-évasion complique
+00:16:43,438 --> 00:16:46,238
+varejo comum ainda
+vende sobretudo gado
 
 427
-00:13:05,424 --> 00:13:07,184
-la conception et
-alourdit le temps de
+00:16:46,718 --> 00:16:47,251
+legal.
 
 428
-00:13:07,264 --> 00:13:08,264
-travail humain.
+00:16:47,305 --> 00:16:49,598
+Mas aquele flagrante
+confirmou preto no
 
 429
-00:13:09,096 --> 00:13:11,256
-Le deuxième défi
-tient au caractère même
+00:16:49,638 --> 00:16:52,398
+branco que a troca
+clandestina acontece
 
 430
-00:13:11,296 --> 00:13:12,429
-de l'animal.
+00:16:52,438 --> 00:16:53,717
+de verdade.
 
 431
-00:13:12,483 --> 00:13:14,509
-Contrairement au
-saumon, à la dorade ou à
+00:16:54,429 --> 00:16:57,069
+Outras investigações
+em Nairóbi mostraram
 
 432
-00:13:14,563 --> 00:13:16,216
-la crevette, qui
-tolèrent des densités
+00:16:57,149 --> 00:16:59,309
+que animais grandes,
+como girafas e
 
 433
-00:13:16,296 --> 00:13:18,376
-élevées en bancs
-serrés, le poulpe commun
+00:16:59,389 --> 00:17:02,189
+zebras, viram alvo de
+caçadores ilegais
 
 434
-00:13:18,456 --> 00:13:19,976
-est un prédateur
-solitaire et
+00:17:02,269 --> 00:17:04,829
+pelo alto volume de
+carne e têm a carne
 
 435
-00:13:20,056 --> 00:13:21,296
-territorial.
+00:17:05,029 --> 00:17:07,789
+escoada em rotas
+paralelas, disfarçada de
 
 436
-00:13:21,336 --> 00:13:22,936
-Les lignes
-directrices scientifiques sur
+00:17:07,869 --> 00:17:10,509
+carne bovina para
+furar bloqueios, além
 
 437
-00:13:23,016 --> 00:13:24,856
-le bien-être des
-céphalopodes rappellent
+00:17:10,589 --> 00:17:12,909
+de casos movidos por
+crenças sem base
 
 438
-00:13:24,896 --> 00:13:27,016
-que la promiscuité,
-le manque d'abris et
+00:17:12,989 --> 00:17:15,149
+científica sobre
+falsos efeitos
 
 439
-00:13:27,096 --> 00:13:28,856
-un mauvais tri par
-taille favorisent
+00:17:15,229 --> 00:17:16,709
+medicinais.
 
 440
-00:13:28,883 --> 00:13:31,283
-l'agressivité et le
-cannibalisme.
+00:17:16,749 --> 00:17:18,989
+Sem controle e com
+quinze meses de
 
 441
-00:13:31,309 --> 00:13:33,416
-Il n'existe pas de
-densité universelle
+00:17:19,069 --> 00:17:21,789
+gestação, as
+populações do leste e do
 
 442
-00:13:33,456 --> 00:13:34,696
-au-delà de laquelle
-les attaques
+00:17:21,909 --> 00:17:25,029
+centro africano
+encolheram em silêncio.
 
 443
-00:13:34,776 --> 00:13:36,376
-commencent
-automatiquement, et chaque
+00:17:25,069 --> 00:17:27,109
+Em dezembro de dois
+mil e dezesseis,
 
 444
-00:13:36,456 --> 00:13:39,136
-espèce aquacole a ses
-propres exigences.
+00:17:27,149 --> 00:17:29,549
+ainda na
+classificação antiga que tratava
 
 445
-00:13:39,176 --> 00:13:40,616
-Mais pour limiter
-les pertes, les
+00:17:29,669 --> 00:17:32,228
+todas as girafas como
+uma única espécie,
 
 446
-00:13:40,696 --> 00:13:41,976
-éleveurs doivent
-prévoir un nombre
+00:17:32,268 --> 00:17:34,428
+a Lista Vermelha da
+União Internacional
 
 447
-00:13:42,056 --> 00:13:44,416
-suffisant d'abris,
-modérer les densités,
+00:17:34,508 --> 00:17:36,948
+para a Conservação da
+Natureza rebaixou o
 
 448
-00:13:44,456 --> 00:13:46,376
-surveiller
-constamment les comportements
+00:17:36,988 --> 00:17:39,868
+animal para
+Vulnerável após uma queda de
 
 449
-00:13:46,416 --> 00:13:48,136
-et trier
-régulièrement les animaux par
+00:17:39,948 --> 00:17:42,428
+trinta e seis a
+quarenta por cento entre
 
 450
-00:13:48,216 --> 00:13:50,296
-calibre afin
-d'éloigner les plus gros des
+00:17:42,508 --> 00:17:44,468
+mil novecentos e
+oitenta e cinco e dois
 
 451
-00:13:50,376 --> 00:13:51,776
-plus vulnérables.
+00:17:44,508 --> 00:17:45,735
+mil e quinze.
 
 452
-00:13:52,488 --> 00:13:54,408
-Or cette gestion
-quotidienne crée un
+00:17:45,761 --> 00:17:47,748
+E em agosto de dois
+mil e vinte e cinco,
 
 453
-00:13:54,488 --> 00:13:55,741
-cercle vicieux.
+00:17:47,788 --> 00:17:49,628
+a própria entidade
+reconheceu
 
 454
-00:13:55,795 --> 00:13:57,528
-Dans une ferme de
-saumons, une trémie
+00:17:49,708 --> 00:17:52,428
+oficialmente quatro
+espécies distintas de
 
 455
-00:13:57,688 --> 00:13:59,288
-automatisée nourrit
-des milliers de
+00:17:52,468 --> 00:17:54,828
+girafas, reforçando
+o alerta sobre as
 
 456
-00:13:59,368 --> 00:14:01,128
-poissons en quelques
-secondes sans les
+00:17:54,908 --> 00:17:57,188
+populações mais
+ameaçadas.
 
 457
-00:14:01,208 --> 00:14:02,221
-toucher.
+00:17:58,148 --> 00:18:00,788
+Diante desse tombo,
+em agosto de dois mil
 
 458
-00:14:02,275 --> 00:14:03,848
-Dans une usine de
-plusieurs centaines de
+00:18:00,868 --> 00:18:03,428
+e dezenove os
+países-membros da convenção
 
 459
-00:14:03,928 --> 00:14:05,528
-bassins de poulpes,
-les manipulations
+00:18:03,508 --> 00:18:06,428
+Cites colocaram a
+girafa no Anexo Dois,
 
 460
-00:14:05,608 --> 00:14:07,741
-répétées peuvent
-provoquer du stress et,
+00:18:06,468 --> 00:18:08,468
+medida que entrou em
+vigor em vinte e
 
 461
-00:14:07,795 --> 00:14:09,608
-chez certains
-individus, un jet d'encre
+00:18:08,548 --> 00:18:10,574
+seis de novembro
+do mesmo ano.
 
 462
-00:14:09,688 --> 00:14:11,448
-qui trouble l'eau,
-tandis que le contact
+00:18:10,600 --> 00:18:12,707
+E essa trava
+internacional continua
 
 463
-00:14:11,528 --> 00:14:13,448
-avec des surfaces
-abrasives ou le manque
+00:18:12,827 --> 00:18:15,027
+firme: em dezembro de
+dois mil e vinte e
 
 464
-00:14:13,475 --> 00:14:15,448
-d'abris fragilise la
-peau délicate du
+00:18:15,107 --> 00:18:17,427
+cinco, os países do
+tratado rejeitaram
 
 465
-00:14:15,528 --> 00:14:16,728
-céphalopode.
+00:18:17,547 --> 00:18:19,587
+uma proposta de oito
+nações da África
 
 466
-00:14:16,768 --> 00:14:18,728
-Chaque mesure
-indispensable pour réduire
+00:18:19,667 --> 00:18:21,907
+Austral para retirar
+suas populações
 
 467
-00:14:18,808 --> 00:14:21,048
-le cannibalisme,
-abris supplémentaires,
+00:18:21,987 --> 00:18:22,227
+dessa
 
 468
-00:14:21,128 --> 00:14:23,448
-tri régulier et
-densités modérées, réduit
+00:18:22,667 --> 00:18:23,134
+lista.
 
 469
-00:14:23,528 --> 00:14:25,448
-mécaniquement le
-nombre de kilos produits
+00:18:23,160 --> 00:18:26,307
+Vale separar fato de
+boato: o Anexo Dois
 
 470
-00:14:25,528 --> 00:14:27,208
-par mètre carré et
-fait grimper les
+00:18:26,387 --> 00:18:29,107
+não proíbe comer
+girafa no mundo todo e
 
 471
-00:14:27,288 --> 00:14:29,048
-besoins en eau, en
-énergie et en
+00:18:29,187 --> 00:18:31,587
+não barra o manejo
+legal dentro da África
 
 472
-00:14:29,128 --> 00:14:30,208
-main-d'œuvre.
+00:18:31,667 --> 00:18:33,227
+do Sul ou da Namíbia.
 
 473
-00:14:30,912 --> 00:14:32,672
-Le troisième défi se
-joue dans l'eau
+00:18:33,267 --> 00:18:35,267
+O tratado obriga o
+país de origem a
 
 474
-00:14:32,752 --> 00:14:33,592
-elle-même.
+00:18:35,427 --> 00:18:38,414
+emitir uma licença
+oficial de exportação,
 
 475
-00:14:33,632 --> 00:14:35,472
-Le sang bleu du
-poulpe repose sur
+00:18:38,520 --> 00:18:40,600
+provando origem legal
+sem ameaçar a
 
 476
-00:14:35,499 --> 00:14:37,312
-l'hémocyanine, un
-pigment à base de
+00:18:40,627 --> 00:18:43,027
+espécie na natureza,
+e vários países
 
 477
-00:14:37,392 --> 00:14:38,832
-cuivre qui assure
-le transport de
+00:18:43,107 --> 00:18:45,787
+ainda criam filtros
+próprios na entrada.
 
 478
-00:14:38,859 --> 00:14:39,899
-l'oxygène.
+00:18:46,699 --> 00:18:48,938
+Na prática, essa
+virada de dois mil e
 
 479
-00:14:39,925 --> 00:14:41,712
-Les études de
-laboratoire montrent que le
+00:18:49,018 --> 00:18:51,578
+dezenove acertou o
+ponto mais frágil de
 
 480
-00:14:41,765 --> 00:14:43,552
-poulpe commun régule
-sa consommation
+00:18:51,738 --> 00:18:53,978
+qualquer comércio de
+carne fresca: o
 
 481
-00:14:43,579 --> 00:14:45,712
-d'oxygène jusqu'à un
-seuil bas, variable
+00:18:54,058 --> 00:18:56,005
+relógio da validade.
 
 482
-00:14:45,792 --> 00:14:47,632
-selon la température,
-en dessous duquel
+00:18:56,031 --> 00:18:57,978
+Quando um lote
+refrigerado depende de
 
 483
-00:14:47,712 --> 00:14:49,472
-sa consommation chute
-et son rythme
+00:18:58,098 --> 00:19:00,698
+autorizações extras e
+vistorias sem prazo
 
 484
-00:14:49,592 --> 00:14:50,952
-cardiaque ralentit.
+00:19:00,778 --> 00:19:02,938
+garantido na
+alfândega, o risco de a
 
 485
-00:14:50,992 --> 00:14:52,752
-Dans une installation
-terrestre fermée
+00:19:02,978 --> 00:19:05,418
+carga perder validade
+ou estragar presa
 
 486
-00:14:52,832 --> 00:14:54,472
-regroupant des
-centaines de cuves,
+00:19:05,498 --> 00:19:08,138
+num terminal aéreo ou
+portuário afasta
 
 487
-00:14:54,512 --> 00:14:57,192
-l'oxygène, la
-température, la salinité et
+00:19:08,218 --> 00:19:10,618
+compradores na
+Europa, nos Estados Unidos
 
 488
-00:14:57,232 --> 00:14:58,912
-la concentration
-d'ammoniaque dans l'eau
+00:19:10,698 --> 00:19:11,778
+e na Ásia.
 
 489
-00:14:58,952 --> 00:15:00,952
-doivent être
-contrôlés sans relâche.
+00:19:11,818 --> 00:19:13,738
+Mesmo que um
+restaurante de luxo aceite
 
 490
-00:15:00,992 --> 00:15:02,672
-Les conséquences
-d'une panne dépendent de
+00:19:13,858 --> 00:19:16,378
+pagar uma fortuna por
+um corte exótico,
 
 491
-00:15:02,752 --> 00:15:04,592
-sa gravité et de sa
-durée, mais tout
+00:19:16,458 --> 00:19:18,698
+manter um
+fornecimento regular com custo
 
 492
-00:15:04,672 --> 00:15:06,592
-écart prolongé menace
-directement la
+00:19:18,818 --> 00:19:21,445
+previsível deixa de
+fechar a conta.
 
 493
-00:15:06,672 --> 00:15:08,352
-santé du cheptel, ce
-qui impose des
+00:19:21,471 --> 00:19:23,738
+E se um importador
+brasileiro ainda assim
 
 494
-00:15:08,432 --> 00:15:10,112
-systèmes de secours
-redondants et une
+00:19:23,978 --> 00:19:26,457
+resolver bancar esse
+risco amanhã, ele
 
 495
-00:15:10,192 --> 00:15:11,672
-surveillance
-constante.
+00:19:26,617 --> 00:19:28,857
+descobre na chegada
+um obstáculo ainda
 
 496
-00:15:11,712 --> 00:15:13,712
-Pris isolément,
-chacun de ces trois défis
+00:19:28,897 --> 00:19:29,857
+mais duro.
 
 497
-00:15:13,832 --> 00:15:15,352
-techniques semble
-surmontable.
+00:19:30,809 --> 00:19:33,369
+Imagina um importador
+de carnes especiais
 
 498
-00:15:15,392 --> 00:15:17,072
-Mais mis bout à bout,
-ils alourdissent
+00:19:33,449 --> 00:19:36,169
+de São Paulo tentando
+trazer legalmente
 
 499
-00:15:17,152 --> 00:15:18,752
-déjà la facture
-avant même que
+00:19:36,209 --> 00:19:38,329
+um contêiner de
+girafa de uma fazenda
 
 500
-00:15:18,792 --> 00:15:20,592
-n'apparaisse le
-paradoxe le plus frappant
+00:19:38,409 --> 00:19:40,689
+licenciada da
+Namíbia.
 
 501
-00:15:20,672 --> 00:15:21,512
-du projet.
+00:19:40,729 --> 00:19:42,649
+Primeiro, o Brasil
+aplica regras
 
 502
-00:15:22,464 --> 00:15:24,144
-Car même si la
-science et l'ingénierie
+00:19:42,889 --> 00:19:45,049
+ambientais mais
+rígidas do que o mínimo
 
 503
-00:15:24,224 --> 00:15:25,904
-résolvaient tous ces
-obstacles, une
+00:19:45,089 --> 00:19:47,929
+do tratado: além da
+licença de exportação
 
 504
-00:15:25,984 --> 00:15:28,304
-question reste
-entière : comment nourrir
+00:19:48,049 --> 00:19:50,489
+da Cites vinda da
+África, o importador
 
 505
-00:15:28,384 --> 00:15:29,424
-un million de poulpes
+00:19:50,609 --> 00:19:53,129
+precisa de registro
+ativo no Ibama e de
 
 506
-00:15:30,784 --> 00:15:30,824
-?
+00:19:53,209 --> 00:19:55,449
+uma autorização
+prévia de importação nos
 
 507
-00:15:30,864 --> 00:15:32,624
-Un poulet ou une
-carpe convertit des
+00:19:55,529 --> 00:19:57,169
+sistemas brasileiros
+de comércio
 
 508
-00:15:32,664 --> 00:15:34,304
-végétaux peu coûteux
-en protéines
+00:19:57,209 --> 00:19:58,529
+exterior.
 
 509
-00:15:34,384 --> 00:15:35,397
-animales.
+00:19:58,569 --> 00:20:00,729
+Mesmo que toda essa
+papelada ambiental
 
 510
-00:15:35,451 --> 00:15:37,504
-Le poulpe commun,
-lui, est un carnivore
+00:20:00,809 --> 00:20:03,369
+saia carimbada sem
+um único erro, o
 
 511
-00:15:37,584 --> 00:15:39,664
-strict qui réclame
-des protéines marines
+00:20:03,489 --> 00:20:05,928
+bloqueio decisivo
+hoje não é uma lei
 
 512
-00:15:39,744 --> 00:15:41,584
-issues de poissons,
-de crabes ou de
+00:20:06,008 --> 00:20:08,128
+proibindo girafa
+para sempre.
 
 513
-00:15:41,664 --> 00:15:42,917
-calmars.
+00:20:08,168 --> 00:20:11,568
+É a falta de uma
+porta sanitária aberta.
 
 514
-00:15:42,971 --> 00:15:44,144
-Dans plusieurs essais
-d'engraissement
+00:20:12,256 --> 00:20:14,576
+No Brasil, quem
+libera carne fresca ou
 
 515
-00:15:44,171 --> 00:15:45,984
-d'Octopus vulgaris
-menés avec des
+00:20:14,656 --> 00:20:17,296
+congelada não é a
+Anvisa, e sim o
 
 516
-00:15:46,024 --> 00:15:47,744
-poissons et des
-calmars de faible valeur
+00:20:17,376 --> 00:20:19,776
+Ministério da
+Agricultura, pelo Serviço
 
 517
-00:15:47,824 --> 00:15:49,744
-commerciale, il
-fallait de l'ordre de
+00:20:19,856 --> 00:20:22,336
+de Inspeção Federal
+e pelos fiscais de
 
 518
-00:15:49,784 --> 00:15:52,224
-deux à trois kilos
-d'aliment frais, pesé
+00:20:22,496 --> 00:20:24,309
+portos e aeroportos.
 
 519
-00:15:52,344 --> 00:15:54,624
-humide, pour produire
-un seul kilo de
+00:20:24,363 --> 00:20:26,416
+Para qualquer carne
+estrangeira chegar às
 
 520
-00:15:54,664 --> 00:15:55,704
-poulpe.
+00:20:26,496 --> 00:20:28,896
+lojas brasileiras,
+os dois governos
 
 521
-00:15:55,744 --> 00:15:57,344
-Ce taux de conversion
-varie selon le
+00:20:29,016 --> 00:20:30,976
+precisam assinar um
+acordo sanitário
 
 522
-00:15:57,384 --> 00:15:59,424
-régime, l'espèce de
-proies et le stade
+00:20:31,056 --> 00:20:33,376
+bilateral, com
+certificado sanitário
 
 523
-00:15:59,451 --> 00:16:01,224
-d'élevage, et ne
-constitue pas une norme
+00:20:33,536 --> 00:20:35,776
+aprovado e
+frigoríficos lá fora
 
 524
-00:16:01,264 --> 00:16:02,584
-universelle.
+00:20:35,816 --> 00:20:37,776
+vistoriados e
+liberados para aquela
 
 525
-00:16:02,624 --> 00:16:04,304
-Mais utiliser des
-poissons de faible
+00:20:37,896 --> 00:20:40,336
+espécie, exatamente
+como acontece com
 
 526
-00:16:04,344 --> 00:16:05,984
-valeur commerciale ne
-signifie pas qu'ils
+00:20:40,376 --> 00:20:42,895
+cortes bovinos
+ou suínos.
 
 527
-00:16:06,064 --> 00:16:08,224
-soient gratuits : il
-faut les pêcher, les
+00:20:42,975 --> 00:20:45,055
+Para carne de girafa,
+não há hoje
 
 528
-00:16:08,464 --> 00:16:10,144
-transporter et les
-conserver, tout en
+00:20:45,175 --> 00:20:47,935
+confirmação de acordo
+sanitário ativo nem
 
 529
-00:16:10,224 --> 00:16:11,744
-accentuant la
-pression sur des stocks
+00:20:47,975 --> 00:20:50,095
+de abatedouros
+estrangeiros habilitados
 
 530
-00:16:11,824 --> 00:16:13,784
-marins déjà
-sollicités.
+00:20:50,175 --> 00:20:52,415
+pelo Ministério da
+Agricultura brasileiro
 
 531
-00:16:14,496 --> 00:16:16,216
-C'est ici que
-l'argument écologique de
+00:20:52,495 --> 00:20:54,335
+para exportar esse
+produto ao varejo
 
 532
-00:16:16,256 --> 00:16:17,856
-l'aquaculture
-bascule.
+00:20:54,415 --> 00:20:55,695
+nacional.
 
 533
-00:16:17,936 --> 00:16:19,696
-En deux mille
-vingt-cinq, une estimation
+00:20:55,775 --> 00:20:57,375
+Mesmo que toda a
+parte ambiental
 
 534
-00:16:19,776 --> 00:16:21,776
-modélisée publiée par
-Compassion in World
+00:20:57,455 --> 00:20:59,695
+estivesse perfeita,
+um carregamento
 
 535
-00:16:21,856 --> 00:16:23,536
-Farming pour le
-projet tel qu'il était
+00:20:59,775 --> 00:21:02,255
+comercial
+simplesmente não encontra hoje
 
 536
-00:16:23,576 --> 00:16:25,616
-décrit à Las Palmas a
-chiffré le besoin
+00:21:02,295 --> 00:21:04,655
+um canal sanitário
+aberto para entrar nos
 
 537
-00:16:25,696 --> 00:16:27,536
-potentiel à jusqu'à
-vingt-huit mille
+00:21:04,735 --> 00:21:06,455
+açougues do país.
 
 538
-00:16:27,616 --> 00:16:29,456
-tonnes de poissons
-sauvages capturés pour
+00:21:07,263 --> 00:21:09,663
+No fundo, a pergunta
+que parecia sobre
 
 539
-00:16:29,576 --> 00:16:31,136
-produire trois mille
-tonnes de poulpes
+00:21:09,743 --> 00:21:12,543
+culinária revela uma
+regra invisível que
 
 540
-00:16:31,216 --> 00:16:32,056
-par an.
+00:21:12,583 --> 00:21:14,703
+moldou quase tudo
+o que existe nos
 
 541
-00:16:32,096 --> 00:16:33,296
-Il faut bien
-distinguer ces deux
+00:21:14,783 --> 00:21:16,543
+açougues do planeta.
 
 542
-00:16:33,376 --> 00:16:35,616
-indicateurs : les
-deux à trois kilos
+00:21:16,583 --> 00:21:19,023
+A indústria moderna
+de proteína nunca
 
 543
-00:16:35,656 --> 00:16:37,056
-cités plus haut
-proviennent d'essais
+00:21:19,103 --> 00:21:21,022
+escolheu os animais
+maiores, mais
 
 544
-00:16:37,083 --> 00:16:38,736
-d'engraissement
-précis, tandis que les
+00:21:21,102 --> 00:21:23,182
+impressionantes ou
+mais pesados da
 
 545
-00:16:38,816 --> 00:16:40,256
-vingt-huit mille
-tonnes représentent une
+00:21:23,422 --> 00:21:24,382
+natureza.
 
 546
-00:16:40,336 --> 00:16:42,376
-estimation modélisée
-haute pour la ferme
+00:21:24,435 --> 00:21:26,422
+Ela selecionou apenas
+os poucos que
 
 547
-00:16:42,416 --> 00:16:44,256
-envisagée, et non
-une consommation
+00:21:26,462 --> 00:21:28,502
+aceitam viver sob a
+régua humana de
 
 548
-00:16:44,336 --> 00:16:45,456
-observée dans
-une usine en
+00:21:28,542 --> 00:21:32,102
+espaço, calendário e
+transporte em massa.
 
 549
-00:16:46,016 --> 00:16:46,603
-activité.
+00:21:32,142 --> 00:21:34,142
+Sempre que a biologia
+de um bicho exige
 
 550
-00:16:46,629 --> 00:16:48,816
-L'image n'en reste
-pas moins saisissante
+00:21:34,182 --> 00:21:36,302
+que a infraestrutura
+inteira se curve a
 
 551
-00:16:48,856 --> 00:16:50,416
-: pour soulager la
-pêche au poulpe, le
+00:21:36,382 --> 00:21:38,702
+ele, o mercado
+simplesmente muda de
 
 552
-00:16:50,496 --> 00:16:52,416
-projet risquait de
-mobiliser d'immenses
+00:21:38,782 --> 00:21:41,102
+espécie e segue em
+frente sem olhar para
 
 553
-00:16:52,456 --> 00:16:54,176
-volumes d'autres
-poissons sauvages, tout
+00:21:41,182 --> 00:21:42,262
+trás.
 
 554
-00:16:54,216 --> 00:16:56,136
-en imposant une
-lourde chaîne du froid et
+00:21:42,974 --> 00:21:45,054
+No caso da girafa,
+a evolução que
 
 555
-00:16:56,176 --> 00:16:58,456
-une filtration
-massive des bassins.
+00:21:45,214 --> 00:21:47,294
+permitiu alcançar o
+alto das árvores com
 
 556
-00:16:59,160 --> 00:17:01,160
-À ce stade, le projet
-ne se heurtait plus
+00:21:47,374 --> 00:21:49,254
+pressão arterial de
+até duzentos e
 
 557
-00:17:01,200 --> 00:17:03,213
-seulement à la
-biologie et à l'économie :
+00:21:49,294 --> 00:21:51,534
+oitenta acabou
+servindo de escudo
 
 558
-00:17:03,240 --> 00:17:05,000
-il entrait dans la
-tempête publique et
+00:21:51,614 --> 00:21:53,054
+involuntário contra
+as linhas
 
 559
-00:17:05,160 --> 00:17:06,240
-politique.
+00:21:53,134 --> 00:21:54,281
+industriais.
 
 560
-00:17:06,280 --> 00:17:07,600
-En mars deux mille
-vingt-trois,
+00:21:54,307 --> 00:21:56,494
+O gigante ficou fora
+das prateleiras do
 
 561
-00:17:07,640 --> 00:17:09,640
-Compassion in World
-Farming et Eurogroup
+00:21:56,574 --> 00:21:59,133
+planeta inteiro sem
+precisar de veneno
 
 562
-00:17:09,720 --> 00:17:11,800
-for Animals ont
-publié un rapport fondé
+00:21:59,213 --> 00:22:01,693
+nem de carne
+intragável, protegido pelo
 
 563
-00:17:11,880 --> 00:17:13,480
-sur des documents du
-projet qui avaient
+00:22:01,773 --> 00:22:03,640
+próprio desenho
+do corpo.
 
 564
-00:17:13,520 --> 00:17:14,733
-fuité dans la presse.
+00:22:03,666 --> 00:22:05,693
+Diante desse
+equilíbrio delicado entre
 
 565
-00:17:14,787 --> 00:17:16,200
-Pour cette usine qui
-n'a jamais été
+00:22:05,813 --> 00:22:08,173
+conservação e
+mercado, se você pudesse
 
 566
-00:17:16,280 --> 00:17:18,280
-construite, la
-documentation évoquait une
+00:22:08,253 --> 00:22:10,413
+escolher, acha que
+faz sentido manter
 
 567
-00:17:18,320 --> 00:17:20,600
-mortalité de dix à
-quinze pour cent, des
+00:22:10,533 --> 00:22:12,773
+essa barreira
+comercial fechada ou que o
 
 568
-00:17:20,720 --> 00:17:22,600
-densités de dix à
-quinze poulpes par
+00:22:12,813 --> 00:22:15,053
+manejo legal africano
+deveria ganhar mais
 
 569
-00:17:22,680 --> 00:17:24,840
-mètre cube et un
-abattage par immersion
+00:22:15,133 --> 00:22:16,533
+espaço?
 
 570
-00:17:24,893 --> 00:17:26,627
-dans une bouillie
-de glace.
+00:22:17,221 --> 00:22:19,261
+A mesma trava
+sanitária que mantém a
 
 571
-00:17:26,653 --> 00:17:28,653
-Des spécialistes de
-la sentience animale,
+00:22:19,301 --> 00:22:21,941
+girafa longe dos
+portos brasileiros tem
 
 572
-00:17:28,707 --> 00:17:30,653
-dont Jonathan Birch
-et Heather Browning,
+00:22:21,981 --> 00:22:24,101
+uma história quase
+espelhada rodando
 
 573
-00:17:30,707 --> 00:17:32,280
-ont aussitôt critiqué
-cette méthode de
+00:22:24,181 --> 00:22:26,821
+exatamente no sentido
+contrário, em que a
 
 574
-00:17:32,360 --> 00:17:34,120
-mise à mort,
-soulignant qu'une immersion
+00:22:26,901 --> 00:22:28,981
+guerra de regras
+fechou a fronteira dos
 
 575
-00:17:34,200 --> 00:17:36,040
-dans l'eau glacée ne
-constitue pas une
+00:22:29,061 --> 00:22:31,141
+Estados Unidos para
+o queijo mais
 
 576
-00:17:36,120 --> 00:17:37,800
-méthode
-d'étourdissement reconnue comme
+00:22:31,221 --> 00:22:33,941
+premiado do próprio
+Brasil, mesmo depois
 
 577
-00:17:38,000 --> 00:17:39,760
-respectueuse du
-bien-être d'animaux dotés
+00:22:34,021 --> 00:22:35,741
+de ele conquistar
+medalhas de ouro na
 
 578
-00:17:39,800 --> 00:17:41,840
-d'un système nerveux
-complexe.
+00:22:35,781 --> 00:22:36,780
+Europa.
 
 579
-00:17:42,576 --> 00:17:44,336
-Pendant ce temps, le
-cadre juridique
+00:22:36,820 --> 00:22:38,580
+Se você quiser ver
+como esse bloqueio
 
 580
-00:17:44,416 --> 00:17:46,576
-international
-évoluait nettement autour
+00:22:38,740 --> 00:22:40,380
+funciona quando o
+produto barrado é o
 
 581
-00:17:46,616 --> 00:17:47,776
-des céphalopodes.
+00:22:40,420 --> 00:22:43,380
+nosso, vale assistir
+agora ao vídeo sobre
 
 582
-00:17:47,856 --> 00:17:49,536
-Dès deux mille
-vingt-deux, le Royaume-Uni
+00:22:43,500 --> 00:22:45,700
+por que o queijo
+minas só existe no
 
 583
-00:17:49,616 --> 00:17:51,456
-avait officiellement
-reconnu dans sa loi
+00:22:45,780 --> 00:22:48,020
+Brasil, em que a
+alfândega americana
 
 584
-00:17:51,536 --> 00:17:53,736
-sur la sensibilité
-animale les poulpes,
+00:22:48,180 --> 00:22:50,900
+apreende a peça
+direto na mala e manda
 
 585
-00:17:53,776 --> 00:17:55,856
-les calmars et les
-crustacés décapodes
-
-586
-00:17:55,896 --> 00:17:57,776
-comme des êtres
-sensibles, en créant un
-
-587
-00:17:57,856 --> 00:18:00,016
-comité dédié chargé
-d'examiner l'effet
-
-588
-00:18:00,096 --> 00:18:01,296
-des décisions
-publiques sur leur
-
-589
-00:18:01,376 --> 00:18:02,469
-bien-être.
-
-590
-00:18:02,523 --> 00:18:04,763
-Ce texte n'interdit
-pas l'élevage en soi,
-
-591
-00:18:04,789 --> 00:18:06,656
-mais il a déplacé le
-débat sur un terrain
-
-592
-00:18:06,976 --> 00:18:08,736
-institutionnel qui
-pèse désormais sur les
-
-593
-00:18:08,816 --> 00:18:10,696
-investisseurs
-européens.
-
-594
-00:18:11,376 --> 00:18:13,616
-Aux États-Unis, le
-législateur est allé
-
-595
-00:18:13,656 --> 00:18:14,656
-beaucoup plus loin.
-
-596
-00:18:14,736 --> 00:18:16,416
-En mars deux mille
-vingt-quatre, l'État
-
-597
-00:18:16,456 --> 00:18:18,336
-de Washington a signé
-la première
-
-598
-00:18:18,456 --> 00:18:19,936
-interdiction légale
-de l'élevage
-
-599
-00:18:20,216 --> 00:18:22,376
-commercial de poulpes
-sur son territoire.
-
-600
-00:18:22,416 --> 00:18:24,216
-Six mois plus tard,
-la Californie a
-
-601
-00:18:24,256 --> 00:18:26,096
-adopté une loi entrée
-en vigueur en
-
-602
-00:18:26,176 --> 00:18:27,376
-janvier deux mille
-vingt-cinq qui
-
-603
-00:18:27,536 --> 00:18:28,976
-interdit non
-seulement d'élever des
-
-604
-00:18:29,016 --> 00:18:30,576
-poulpes dans l'État
-pour la consommation
-
-605
-00:18:30,696 --> 00:18:32,176
-humaine, mais aussi
-de vendre des
-
-606
-00:18:32,336 --> 00:18:33,456
-produits issus
-d'un élevage
-
-607
-00:18:33,976 --> 00:18:34,549
-commercial.
-
-608
-00:18:34,603 --> 00:18:36,576
-Enfin, en juin deux
-mille vingt-cinq, un
-
-609
-00:18:36,656 --> 00:18:39,376
-projet de loi fédéral
-baptisé OCTOPUS Act
-
-610
-00:18:39,416 --> 00:18:41,376
-a été déposé au Sénat
-américain pour
-
-611
-00:18:41,456 --> 00:18:43,616
-étendre cette
-interdiction à tout le pays
-
-612
-00:18:43,696 --> 00:18:45,536
-et bloquer les
-importations, mais ce
-
-613
-00:18:45,656 --> 00:18:47,616
-texte reste
-aujourd'hui un simple projet
-
-614
-00:18:47,696 --> 00:18:50,056
-renvoyé en
-commission, sans force de loi.
-
-615
-00:18:50,976 --> 00:18:52,976
-Ces lois américaines
-n'ont évidemment pas
-
-616
-00:18:53,056 --> 00:18:55,216
-interdit le chantier
-espagnol, et rien ne
-
-617
-00:18:55,256 --> 00:18:56,736
-prouve que les
-chaînes de supermarchés
-
-618
-00:18:56,896 --> 00:18:58,416
-européennes auraient
-officiellement
-
-619
-00:18:58,456 --> 00:18:59,803
-boycotté le produit.
-
-620
-00:18:59,829 --> 00:19:01,056
-Mais elles traduisent
-un changement
-
-621
-00:19:01,256 --> 00:19:03,056
-profond de contexte
-commercial et
-
-622
-00:19:03,136 --> 00:19:04,536
-réputationnel.
-
-623
-00:19:04,576 --> 00:19:06,576
-Même si Nueva
-Pescanova avait obtenu
-
-624
-00:19:06,629 --> 00:19:08,376
-toutes ses
-autorisations aux Canaries,
-
-625
-00:19:08,416 --> 00:19:10,016
-l'entreprise aurait
-encore dû convaincre
-
-626
-00:19:10,096 --> 00:19:11,696
-des distributeurs
-prudents et des
-
-627
-00:19:11,776 --> 00:19:13,856
-consommateurs
-sensibilisés d'acheter un
-
-628
-00:19:13,896 --> 00:19:15,776
-poulpe d'usine
-probablement coûteux à
-
-629
-00:19:15,936 --> 00:19:18,256
-produire, devenu un
-produit controversé
-
-630
-00:19:18,336 --> 00:19:20,056
-aux risques d'image
-sérieux.
-
-631
-00:19:20,928 --> 00:19:22,848
-C'est dans ce climat
-déjà tendu que la
-
-632
-00:19:22,928 --> 00:19:24,928
-mécanique
-administrative s'est grippée
-
-633
-00:19:25,048 --> 00:19:27,248
-étape après étape aux
-îles Canaries.
-
-634
-00:19:27,288 --> 00:19:29,248
-Pomper en continu de
-l'eau de mer sur le
-
-635
-00:19:29,301 --> 00:19:31,248
-quai de La Esfinge
-pour rejeter ensuite
-
-636
-00:19:31,328 --> 00:19:33,088
-des effluents au cœur
-d'un grand port
-
-637
-00:19:33,168 --> 00:19:35,088
-commercial a suscité
-une vigilance
-
-638
-00:19:35,141 --> 00:19:37,168
-soutenue des
-autorités, qui ont exigé une
-
-639
-00:19:37,208 --> 00:19:39,008
-évaluation d'impact
-environnemental
-
-640
-00:19:39,128 --> 00:19:40,688
-ordinaire plutôt
-qu'une procédure
-
-641
-00:19:40,728 --> 00:19:42,075
-simplifiée.
-
-642
-00:19:42,101 --> 00:19:43,408
-D'après elDiario.
-
-643
-00:19:43,608 --> 00:19:45,568
-es, qui s'appuie sur
-le dossier déposé en
-
-644
-00:19:45,648 --> 00:19:47,248
-mai deux mille vingt
-et un, la procédure
-
-645
-00:19:47,301 --> 00:19:49,328
-d'autorisation des
-rejets a expiré en
-
-646
-00:19:49,408 --> 00:19:51,008
-janvier deux mille
-vingt-six faute de
-
-647
-00:19:51,448 --> 00:19:51,968
-documents.
-
-648
-00:19:52,048 --> 00:19:53,868
-Le quatorze avril
-deux mille vingt-six,
-
-649
-00:19:53,928 --> 00:19:55,808
-Nueva Pescanova
-reconnaissait ne pas
-
-650
-00:19:55,888 --> 00:19:58,101
-avoir encore commencé
-cette évaluation.
-
-651
-00:19:58,155 --> 00:20:00,128
-Le huit mai,
-l'autorité portuaire de Las
-
-652
-00:20:00,208 --> 00:20:02,448
-Palmas ouvrait une
-procédure de déchéance
-
-653
-00:20:02,528 --> 00:20:04,448
-de la demande de
-concession, distincte
-
-654
-00:20:04,501 --> 00:20:06,088
-d'un refus de
-construire, avant que
-
-655
-00:20:06,128 --> 00:20:07,808
-l'entreprise ne
-retire finalement sa
-
-656
-00:20:07,888 --> 00:20:09,768
-demande le
-vingt-trois juillet.
-
-657
-00:20:10,584 --> 00:20:12,584
-Officiellement, Nueva
-Pescanova a
-
-658
-00:20:12,704 --> 00:20:14,424
-expliqué son retrait
-par l'allongement
-
-659
-00:20:14,504 --> 00:20:16,024
-des délais, de
-nouvelles exigences
-
-660
-00:20:16,104 --> 00:20:17,864
-administratives et
-l'évolution du
-
-661
-00:20:18,064 --> 00:20:19,864
-contexte
-réglementaire, sans fermer la
-
-662
-00:20:19,984 --> 00:20:21,784
-porte à d'autres
-recherches ou à d'autres
-
-663
-00:20:21,944 --> 00:20:23,571
-configurations
-ailleurs.
-
-664
-00:20:23,597 --> 00:20:25,304
-L'entreprise n'a
-jamais présenté les
-
-665
-00:20:25,384 --> 00:20:26,744
-verrous biologiques
-comme la cause
-
-666
-00:20:26,824 --> 00:20:28,704
-officielle de
-son départ.
-
-667
-00:20:28,744 --> 00:20:30,584
-Mais lorsque l'on
-replace ce retrait dans
-
-668
-00:20:30,611 --> 00:20:32,584
-l'ensemble de
-l'enquête, le contraste
-
-669
-00:20:32,664 --> 00:20:34,424
-saute aux yeux : un
-animal dont les
-
-670
-00:20:34,544 --> 00:20:36,424
-larves exigent des
-proies vivantes, dont
-
-671
-00:20:36,504 --> 00:20:38,024
-les femelles meurent
-après une seule
-
-672
-00:20:38,064 --> 00:20:40,104
-ponte, qui s'évade,
-supporte mal la
-
-673
-00:20:40,184 --> 00:20:42,584
-promiscuité, réclame
-un régime carnivore
-
-674
-00:20:42,664 --> 00:20:44,424
-et cristallise une
-opposition publique
-
-675
-00:20:44,504 --> 00:20:46,424
-grandissante cumule
-presque tous les
-
-676
-00:20:46,504 --> 00:20:48,024
-obstacles qu'une
-filière industrielle
-
-677
-00:20:48,104 --> 00:20:49,104
-redoute.
-
-678
-00:20:49,896 --> 00:20:51,416
-L'histoire de Las
-Palmas laisse
-
-679
-00:20:51,456 --> 00:20:53,176
-finalement une leçon
-plus large que le
-
-680
-00:20:53,256 --> 00:20:54,536
-seul cas du poulpe.
-
-681
-00:20:54,616 --> 00:20:56,296
-La plupart des
-espèces que l'industrie
-
-682
-00:20:56,336 --> 00:20:58,056
-sait aujourd'hui
-élever à grande échelle
-
-683
-00:20:58,216 --> 00:21:00,136
-tolèrent la vie en
-groupe, acceptent des
-
-684
-00:21:00,216 --> 00:21:02,456
-aliments formulés et
-se reproduisent sur
-
-685
-00:21:02,536 --> 00:21:03,576
-plusieurs cycles.
-
-686
-00:21:03,616 --> 00:21:05,736
-Le poulpe résiste
-à chacun de ces
-
-687
-00:21:05,816 --> 00:21:06,696
-principes.
-
-688
-00:21:06,736 --> 00:21:07,976
-On sait désormais le
-faire naître en
-
-689
-00:21:08,056 --> 00:21:10,776
-laboratoire, à Vigo
-comme à Oita, mais un
-
-690
-00:21:10,896 --> 00:21:13,016
-succès sous
-microscope ne suffit jamais à
-
-691
-00:21:13,056 --> 00:21:14,696
-bâtir une industrie
-mondiale.
-
-692
-00:21:14,776 --> 00:21:16,536
-Pour l'instant,
-l'aquaculture n'est pas
-
-693
-00:21:16,616 --> 00:21:18,296
-devenue une source
-régulière de poulpe
-
-694
-00:21:18,376 --> 00:21:20,256
-commercial, et le
-poulpe qui arrive dans
-
-695
-00:21:20,296 --> 00:21:21,656
-nos assiettes
-provient encore
-
-696
-00:21:21,696 --> 00:21:23,336
-principalement de la
-pêche sauvage.
+00:22:50,940 --> 00:22:52,260
+tudo para o descarte.
 
