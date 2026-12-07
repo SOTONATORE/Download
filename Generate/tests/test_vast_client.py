@@ -1005,3 +1005,20 @@ def test_min_inet_up_mbps_query_and_filter(key):
 
     with pytest.raises(vc.VastInputError):
         c.search_offers(OfferFilter(min_inet_up_mbps=-1.0))
+
+
+def test_min_cpu_ram_gb_query_filter_and_parse(key):
+    assert "cpu_ram" not in vc.VastClient._build_query(OfferFilter())
+    assert vc.VastClient._build_query(OfferFilter(min_cpu_ram_gb=48.0))["cpu_ram"] == {"gte": 48.0 * 1024}
+
+    low = bundle(1)
+    low["cpu_ram"] = 32 * 1024
+    ok = bundle(2)
+    ok["cpu_ram"] = 48 * 1024
+    c = make(lambda r: httpx.Response(200, json={"offers": [low, ok]}))
+    offers = c.search_offers(OfferFilter(min_cpu_ram_gb=48.0))
+    assert [o.offer_id for o in offers] == [2]
+    assert offers[0].cpu_ram_gb == 48.0
+
+    with pytest.raises(vc.VastInputError):
+        c.search_offers(OfferFilter(min_cpu_ram_gb=-1.0))

@@ -12,6 +12,7 @@ from typing import Any, Dict, Optional
 from urllib.parse import parse_qs
 
 try:
+    from .comfy_client import ComfyError
     from .worker_constants import (
         CHUNK_SIZE, LOGS_PATH, LOG_NEXT_HEADER, MAX_BODY_BYTES, MAX_INPUT_IMAGE_BYTES, TOKEN_HEADER,
         _RE_ACK, _RE_FILE, _RE_INPUT_IMAGE, _RE_TASK,
@@ -23,6 +24,7 @@ try:
         _validate_input_image, _validate_payload, validate_profile_name,
     )
 except ImportError:
+    from comfy_client import ComfyError
     from worker_constants import (
         CHUNK_SIZE, LOGS_PATH, LOG_NEXT_HEADER, MAX_BODY_BYTES, MAX_INPUT_IMAGE_BYTES, TOKEN_HEADER,
         _RE_ACK, _RE_FILE, _RE_INPUT_IMAGE, _RE_TASK,

@@ -230,6 +230,7 @@ def _read_inputs() -> tuple[OfferFilter, int]:
     max_price = _env_float("PROBE_MAX_PRICE", DEFAULT_MAX_PRICE)
     min_inet = _env_float("PROBE_MIN_INET_MBPS", DEFAULT_MIN_INET_MBPS)
     min_rel = _env_float("PROBE_MIN_RELIABILITY", DEFAULT_MIN_RELIABILITY)
+    min_cpu_ram_gb = _env_float("PROBE_MIN_CPU_RAM_GB", 48.0)
     show_count = _env_int("PROBE_SHOW_COUNT", DEFAULT_SHOW_COUNT)
 
     if max_price <= 0:
@@ -240,6 +241,8 @@ def _read_inputs() -> tuple[OfferFilter, int]:
         raise ProbeInputError("min_reliability должен быть от 0 до 1")
     if min_inet < 0:
         raise ProbeInputError("min_inet_mbps не может быть отрицательным")
+    if min_cpu_ram_gb < 0:
+        raise ProbeInputError("min_cpu_ram_gb не может быть отрицательным")
     if show_count < 0:
         raise ProbeInputError("show_count не может быть отрицательным")
 
@@ -249,6 +252,7 @@ def _read_inputs() -> tuple[OfferFilter, int]:
         max_price=max_price,
         min_reliability=min_rel,
         min_inet_mbps=min_inet,
+        min_cpu_ram_gb=min_cpu_ram_gb,
         # явно прерываемые (bid), как до смены умолчания OfferFilter на обычную аренду
         interruptible=True,
     )
@@ -267,6 +271,7 @@ def _filter_text(f: OfferFilter) -> str:
     return (
         f"GPU «{f.gpu_name or 'любая'}», цена {f.min_price}–{f.max_price} USD/ч, "
         f"inet_down ≥ {f.min_inet_mbps} Мбит/с, надёжность ≥ {f.min_reliability}, "
+        f"CPU RAM ≥ {f.min_cpu_ram_gb} ГБ, "
         f"потолок трафика {f.max_inet_price_per_tb} USD/ТБ"
     )
 

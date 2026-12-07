@@ -12,12 +12,12 @@ from pathlib import Path
 
 try:
     from Generate.core.weights_log import parse_line
-    from Generate.worker.comfy_client import ComfyExecutionError
+    from Generate.worker.comfy_client import ComfyConnectionError, ComfyExecutionError
     from Generate.worker import server as srv
     from Generate.worker.server import DeadManSwitch, WorkerApp, parse_range, strip_url_queries
 except ImportError:
     from core.weights_log import parse_line
-    from worker.comfy_client import ComfyExecutionError
+    from worker.comfy_client import ComfyConnectionError, ComfyExecutionError
     from worker import server as srv
     from worker.server import DeadManSwitch, WorkerApp, parse_range, strip_url_queries
 
@@ -263,6 +263,17 @@ def test_health(make_app):
     assert body["busy"] is False
     assert body["profile"] == "ltx25"
     assert body["switch"] == "idle"
+
+
+def test_health_comfy_connection_error(make_app):
+    app, _ = make_app()
+    def _raise():
+        raise ComfyConnectionError("connection refused")
+    app.comfy.check_health = _raise
+    with client_for(app) as c:
+        resp = c.get("/health")
+    assert resp.status_code == 200
+    assert resp.json()["ok"] is False
 
 
 # --- Dead-Man Switch ---

@@ -51,6 +51,7 @@ _REJECT_LABELS = (
     ("reliability", "надёжность"),
     ("network", "сеть"),
     ("vram", "VRAM"),
+    ("cpu_ram", "CPU RAM"),
     ("gpu_name", "имя GPU"),
     ("disk", "диск меньше запрошенного"),
     ("cuda", "CUDA ниже минимума"),
@@ -383,6 +384,7 @@ class VastDestroyError(VastRuntimeError):
 class OfferFilter:
     gpu_name: Optional[str] = "RTX 5090"
     min_vram_gb: float = 0.0
+    min_cpu_ram_gb: float = 0.0
     # Нижняя граница цены отсекает подозрительно дешёвые (нерабочие) хосты.
     min_price: float = 0.35
     max_price: float = 1.00
@@ -416,6 +418,7 @@ class GpuOffer:
     inet_up_mbps: float
     machine_id: int
     is_interruptible: bool
+    cpu_ram_gb: float = 0.0
     inet_up_price_per_tb: Optional[float] = None
     inet_down_price_per_tb: Optional[float] = None
     # dph_total из поиска (цена обычной аренды): запасной расчёт бюджета, если Vast не ответил ставкой bid.
@@ -707,6 +710,8 @@ class VastClient:
             q["verified"] = {"eq": True}
         if f.min_vram_gb > 0:
             q["gpu_ram"] = {"gte": f.min_vram_gb * 1024}
+        if f.min_cpu_ram_gb > 0:
+            q["cpu_ram"] = {"gte": f.min_cpu_ram_gb * 1024}
         if f.gpu_name:
             q["gpu_name"] = {"eq": f.gpu_name}
         return q
@@ -737,6 +742,7 @@ class VastClient:
             inet_up_mbps=_to_float(b.get("inet_up")),
             machine_id=_to_int(b.get("machine_id")) or 0,
             is_interruptible=interruptible,
+            cpu_ram_gb=_to_float(b.get("cpu_ram")) / 1024.0,
             inet_up_price_per_tb=_per_tb_or_none(b.get(INET_UP_COST_FIELD)),
             inet_down_price_per_tb=_per_tb_or_none(b.get(INET_DOWN_COST_FIELD)),
             dph_total=_to_float(b.get("dph_total")),
@@ -756,7 +762,12 @@ class VastClient:
             )
         if not 0.0 <= filters.min_reliability <= 1.0:
             raise VastInputError("Неверный фильтр: min_reliability должен быть от 0 до 1")
-        if filters.min_inet_mbps < 0 or filters.min_inet_up_mbps < 0 or filters.min_vram_gb < 0:
+        if (
+            filters.min_inet_mbps < 0
+            or filters.min_inet_up_mbps < 0
+            or filters.min_vram_gb < 0
+            or filters.min_cpu_ram_gb < 0
+        ):
             raise VastInputError("Неверный фильтр: отрицательные значения не допускаются")
         if not filters.max_inet_price_per_tb > 0:
             raise VastInputError("Неверный фильтр: max_inet_price_per_tb должен быть больше нуля")
@@ -815,6 +826,8 @@ class VastClient:
             return "network", None
         if offer.vram_gb < filters.min_vram_gb:
             return "vram", None
+        if filters.min_cpu_ram_gb > 0 and offer.cpu_ram_gb < filters.min_cpu_ram_gb:
+            return "cpu_ram", None
         if filters.gpu_name and offer.gpu_name != filters.gpu_name:
             return "gpu_name", None
         # диск предложения меньше запрошенного; поле не прочитано — предложение не отбрасывается (см. DISK_SPACE_FIELD)

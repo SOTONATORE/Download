@@ -35,6 +35,11 @@ on:
         required: false
         default: "0.95"
         type: string
+      min_cpu_ram_gb:
+        description: "Минимальный объём системной памяти (CPU RAM), ГБ"
+        required: false
+        default: "48"
+        type: string
       show_count:
         description: "Сколько первых предложений показать с сырыми значениями"
         required: false
@@ -73,6 +78,7 @@ jobs:
           PROBE_MAX_PRICE: ${{ inputs.max_price_per_hour }}
           PROBE_MIN_INET_MBPS: ${{ inputs.min_inet_mbps }}
           PROBE_MIN_RELIABILITY: ${{ inputs.min_reliability }}
+          PROBE_MIN_CPU_RAM_GB: ${{ inputs.min_cpu_ram_gb }}
           PROBE_SHOW_COUNT: ${{ inputs.show_count }}
           PROBE_MIN_BALANCE: ${{ inputs.min_balance_usd }}
         run: python Generate/tools/vast_probe.py
