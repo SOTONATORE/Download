@@ -1,543 +1,572 @@
 {
   "schema_version": 1,
-  "language": "pt",
+  "language": "fr",
   "mood_segments": [
     {
       "start": 0.0,
-      "end": 81.118,
+      "end": 81.91,
       "mood": "curiosity",
       "fade_out_sec": 15.0
     },
     {
-      "start": 81.118,
-      "end": 183.715,
+      "start": 81.91,
+      "end": 218.32,
+      "mood": "tension",
+      "fade_out_sec": 16.0
+    },
+    {
+      "start": 218.32,
+      "end": 399.68,
+      "mood": "reveal",
+      "fade_out_sec": 16.0
+    },
+    {
+      "start": 399.68,
+      "end": 555.49,
+      "mood": "tension",
+      "fade_out_sec": 16.0
+    },
+    {
+      "start": 555.49,
+      "end": 733.63,
+      "mood": "reveal",
+      "fade_out_sec": 18.0
+    },
+    {
+      "start": 733.63,
+      "end": 867.12,
+      "mood": "curiosity",
+      "fade_out_sec": 15.0
+    },
+    {
+      "start": 867.12,
+      "end": 1000.14,
+      "mood": "tension",
+      "fade_out_sec": 16.0
+    },
+    {
+      "start": 1000.14,
+      "end": 1097.05,
       "mood": "calm",
       "fade_out_sec": 15.0
     },
     {
-      "start": 183.715,
-      "end": 277.913,
-      "mood": "reveal",
-      "fade_out_sec": 15.0
-    },
-    {
-      "start": 277.913,
-      "end": 470.316,
-      "mood": "tension",
-      "fade_out_sec": 18.0
-    },
-    {
-      "start": 470.316,
-      "end": 554.289,
-      "mood": "curiosity",
-      "fade_out_sec": 15.0
-    },
-    {
-      "start": 554.289,
-      "end": 688.974,
-      "mood": "tension",
-      "fade_out_sec": 18.0
-    },
-    {
-      "start": 688.974,
-      "end": 825.482,
+      "start": 1097.05,
+      "end": 1209.01,
       "mood": "action",
-      "fade_out_sec": 18.0
+      "fade_out_sec": 16.0
     },
     {
-      "start": 825.482,
-      "end": 960.479,
-      "mood": "calm",
-      "fade_out_sec": 15.0
-    },
-    {
-      "start": 960.479,
-      "end": 1170.809,
-      "mood": "tension",
-      "fade_out_sec": 18.0
-    },
-    {
-      "start": 1170.809,
-      "end": 1267.263,
+      "start": 1209.01,
+      "end": 1304.71,
       "mood": "reveal",
-      "fade_out_sec": 15.0
-    },
-    {
-      "start": 1267.263,
-      "end": 1372.26,
-      "mood": "calm",
       "fade_out_sec": 0.0
     }
   ],
   "hard_music_cuts": [
     {
-      "start": 51.519,
+      "start": 42.24,
       "duration": 2.5,
-      "reason": "myth_bust"
+      "reason": "myth_bust_twist"
     },
     {
-      "start": 183.715,
+      "start": 178.82,
       "duration": 2.5,
-      "reason": "tenderness_shift"
+      "reason": "pilot_quota_shock"
     },
     {
-      "start": 277.913,
+      "start": 255.23,
       "duration": 3.0,
-      "reason": "first_wall"
+      "reason": "price_shock_reveal"
     },
     {
-      "start": 509.411,
-      "duration": 3.0,
-      "reason": "midpoint_trap"
-    },
-    {
-      "start": 688.974,
+      "start": 399.68,
       "duration": 2.5,
-      "reason": "highway_logistics"
+      "reason": "trichinella_trap"
     },
     {
-      "start": 960.479,
+      "start": 658.68,
       "duration": 3.0,
-      "reason": "poaching_crisis"
+      "reason": "import_paradox_reveal"
     },
     {
-      "start": 1170.809,
+      "start": 733.63,
+      "duration": 3.5,
+      "reason": "midpoint_reset"
+    },
+    {
+      "start": 934.67,
       "duration": 3.0,
-      "reason": "brazil_border_wall"
+      "reason": "african_swine_fever_threat"
     },
     {
-      "start": 1267.263,
+      "start": 1097.05,
       "duration": 2.5,
-      "reason": "final_takeaway"
+      "reason": "nemrod_counterexample"
+    },
+    {
+      "start": 1209.01,
+      "duration": 3.0,
+      "reason": "double_cost_climax"
     }
   ],
   "ambience_segments": [],
   "accent_subtitles": [
     {
-      "start": 5.48,
-      "end": 7.92,
-      "text": "ERRO DE DIGITAÇÃO",
-      "style": "neutral"
-    },
-    {
-      "start": 13.04,
-      "end": 15.36,
-      "text": "CARCAÇA INTEIRA",
+      "start": 2.1,
+      "end": 3.8,
+      "text": "CAP HISTORIQUE",
       "style": "stat"
     },
     {
-      "start": 22.479,
-      "end": 24.879,
-      "text": "NÃO TEM VENENO",
-      "style": "positive"
-    },
-    {
-      "start": 36.879,
-      "end": 37.999,
-      "text": "NA PRATELEIRA",
+      "start": 15.52,
+      "end": 18.12,
+      "text": "COLLISIONS ROUTIÈRES",
       "style": "danger"
     },
     {
-      "start": 51.519,
-      "end": 53.879,
-      "text": "ESTÃO ERRADAS",
-      "style": "danger"
-    },
-    {
-      "start": 58.638,
-      "end": 60.585,
-      "text": "POR LEI",
-      "style": "positive"
-    },
-    {
-      "start": 67.358,
-      "end": 68.958,
-      "text": "MAIS MACIOS",
-      "style": "positive"
-    },
-    {
-      "start": 74.558,
-      "end": 77.118,
-      "text": "RELÓGIO BIOLÓGICO",
-      "style": "danger"
-    },
-    {
-      "start": 83.638,
-      "end": 86.158,
-      "text": "PEGADINHA DE BALANÇA",
+      "start": 29.44,
+      "end": 31.12,
+      "text": "SUPERMARCHÉ",
       "style": "neutral"
     },
     {
-      "start": 126.357,
-      "end": 128.517,
-      "text": "EMPATE TÉCNICO",
+      "start": 48.398,
+      "end": 50.998,
+      "text": "C'EST FAUX",
+      "style": "danger"
+    },
+    {
+      "start": 61.4,
+      "end": 63.12,
+      "text": "CIRCUIT PRIVÉ",
+      "style": "neutral"
+    },
+    {
+      "start": 81.91,
+      "end": 84.0,
+      "text": "PREMIER VERROU",
+      "style": "danger"
+    },
+    {
+      "start": 92.75,
+      "end": 95.15,
+      "text": "ENTIER, ÉVISCÉRÉ",
+      "style": "danger"
+    },
+    {
+      "start": 108.31,
+      "end": 110.55,
+      "text": "SANS LOCAL SÉPARÉ",
+      "style": "neutral"
+    },
+    {
+      "start": 124.96,
+      "end": 126.88,
+      "text": "FICHE DE SUIVI",
+      "style": "neutral"
+    },
+    {
+      "start": 141.56,
+      "end": 143.36,
+      "text": "EN PEAU",
+      "style": "danger"
+    },
+    {
+      "start": 158.33,
+      "end": 160.09,
+      "text": "GRAND GIBIER",
+      "style": "neutral"
+    },
+    {
+      "start": 173.65,
+      "end": 175.61,
+      "text": "RÊVE SE BRISE",
+      "style": "danger"
+    },
+    {
+      "start": 189.26,
+      "end": 191.18,
+      "text": "NON GÉNÉRALISÉE",
+      "style": "danger"
+    },
+    {
+      "start": 206.05,
+      "end": 207.5,
+      "text": "VRAI MARCHÉ",
+      "style": "neutral"
+    },
+    {
+      "start": 218.32,
+      "end": 220.5,
+      "text": "QUELQUES DIZAINES",
+      "style": "stat"
+    },
+    {
+      "start": 238.76,
+      "end": 239.64,
+      "text": "BATTUE",
+      "style": "neutral"
+    },
+    {
+      "start": 255.23,
+      "end": 256.99,
+      "text": "CHOC DES ÉTIQUETTES",
+      "style": "danger"
+    },
+    {
+      "start": 270.31,
+      "end": 272.11,
+      "text": "PORC CLASSIQUE",
+      "style": "neutral"
+    },
+    {
+      "start": 286.43,
+      "end": 288.43,
+      "text": "PORC D'ÉLEVAGE",
+      "style": "neutral"
+    },
+    {
+      "start": 308.0,
+      "end": 310.0,
+      "text": "PARAGE",
+      "style": "neutral"
+    },
+    {
+      "start": 319.99,
+      "end": 321.39,
+      "text": "VIANDE NETTE",
+      "style": "stat"
+    },
+    {
+      "start": 336.53,
+      "end": 338.06,
+      "text": "À LA CHAÎNE",
+      "style": "neutral"
+    },
+    {
+      "start": 352.37,
+      "end": 354.17,
+      "text": "EN CHUTE",
+      "style": "danger"
+    },
+    {
+      "start": 368.45,
+      "end": 370.57,
+      "text": "FRAIS VÉTÉRINAIRES",
+      "style": "neutral"
+    },
+    {
+      "start": 384.97,
+      "end": 386.93,
+      "text": "CUISSOT AU VOISIN",
       "style": "positive"
     },
     {
-      "start": 161.612,
-      "end": 164.252,
-      "text": "ESQUELETO PESADO",
+      "start": 405.043,
+      "end": 407.643,
+      "text": "TEST OBLIGATOIRE",
       "style": "danger"
     },
     {
-      "start": 180.331,
-      "end": 182.931,
-      "text": "CARNE LIMPA",
+      "start": 418.08,
+      "end": 419.84,
+      "text": "DIGESTION PEPSIQUE",
+      "style": "neutral"
+    },
+    {
+      "start": 440.79,
+      "end": 443.0,
+      "text": "LE CHRONOMÈTRE",
+      "style": "danger"
+    },
+    {
+      "start": 465.43,
+      "end": 466.59,
+      "text": "NOUVELLE IMPASSE",
+      "style": "danger"
+    },
+    {
+      "start": 481.9,
+      "end": 483.74,
+      "text": "INVISIBLE",
+      "style": "danger"
+    },
+    {
+      "start": 497.58,
+      "end": 499.12,
+      "text": "AVIS SANS DÉTOUR",
+      "style": "danger"
+    },
+    {
+      "start": 528.86,
+      "end": 531.02,
+      "text": "CRUS OU MAL CUITS",
+      "style": "danger"
+    },
+    {
+      "start": 545.06,
+      "end": 546.9,
+      "text": "MICROPARTICULES",
+      "style": "danger"
+    },
+    {
+      "start": 565.0,
+      "end": 568.0,
+      "text": "FLUX TENDU",
+      "style": "neutral"
+    },
+    {
+      "start": 577.29,
+      "end": 579.45,
+      "text": "PLANIFIÉES",
+      "style": "neutral"
+    },
+    {
+      "start": 594.02,
+      "end": 595.42,
+      "text": "SUR LA BALANCE",
+      "style": "neutral"
+    },
+    {
+      "start": 610.86,
+      "end": 612.58,
+      "text": "RÉGIMES DIFFÉRENTS",
+      "style": "neutral"
+    },
+    {
+      "start": 627.82,
+      "end": 629.66,
+      "text": "IMPRÉVISIBILITÉ",
+      "style": "danger"
+    },
+    {
+      "start": 642.98,
+      "end": 644.54,
+      "text": "PALETTES PRÊTES",
+      "style": "neutral"
+    },
+    {
+      "start": 658.68,
+      "end": 660.52,
+      "text": "PARADOXE ABSURDE",
+      "style": "danger"
+    },
+    {
+      "start": 691.64,
+      "end": 693.32,
+      "text": "FILIÈRES D'EXPORTATION",
+      "style": "neutral"
+    },
+    {
+      "start": 707.67,
+      "end": 709.27,
+      "text": "RÔTI SURGELÉ",
+      "style": "neutral"
+    },
+    {
+      "start": 724.15,
+      "end": 725.43,
+      "text": "BATTUES LOCALES",
+      "style": "neutral"
+    },
+    {
+      "start": 741.39,
+      "end": 742.83,
+      "text": "RENVERSEZ L'HYPOTHÈSE",
       "style": "positive"
     },
     {
-      "start": 201.395,
-      "end": 202.995,
-      "text": "DURO COMO PNEU",
-      "style": "danger"
-    },
-    {
-      "start": 220.754,
-      "end": 222.514,
-      "text": "CARNE BOVINA",
+      "start": 756.43,
+      "end": 757.55,
+      "text": "CÔTES DE PORC",
       "style": "neutral"
     },
     {
-      "start": 234.954,
-      "end": 237.674,
-      "text": "CARNE DURA",
+      "start": 772.93,
+      "end": 775.49,
+      "text": "TROP SAUVAGE",
       "style": "danger"
     },
     {
-      "start": 265.473,
-      "end": 267.593,
-      "text": "NÃO RESSECAR",
+      "start": 782.0,
+      "end": 785.0,
+      "text": "GOÛT DE VERRAT",
+      "style": "danger"
+    },
+    {
+      "start": 803.12,
+      "end": 804.96,
+      "text": "BLOCAGE CULINAIRE",
+      "style": "danger"
+    },
+    {
+      "start": 835.2,
+      "end": 837.4,
+      "text": "SEC ET CORIACE",
+      "style": "danger"
+    },
+    {
+      "start": 850.78,
+      "end": 852.3,
+      "text": "ESCALOPES DE POULET",
       "style": "neutral"
     },
     {
-      "start": 280.193,
-      "end": 282.393,
-      "text": "PRIMEIRO MURO",
+      "start": 867.12,
+      "end": 868.72,
+      "text": "AUTANT D'IMPASSES",
       "style": "danger"
     },
     {
-      "start": 297.632,
-      "end": 300.032,
-      "text": "NOVO BOI",
+      "start": 883.84,
+      "end": 885.76,
+      "text": "SURPRISES DE LA CHASSE",
       "style": "neutral"
     },
     {
-      "start": 327.671,
-      "end": 330.284,
-      "text": "AINDA ESPERA",
+      "start": 899.68,
+      "end": 900.56,
+      "text": "MATHÉMATIQUE",
+      "style": "stat"
+    },
+    {
+      "start": 915.88,
+      "end": 917.16,
+      "text": "GUERRE DES PRIX",
       "style": "danger"
     },
     {
-      "start": 346.831,
-      "end": 349.471,
-      "text": "MATURIDADE SEXUAL",
+      "start": 931.68,
+      "end": 933.64,
+      "text": "ENCLOS DE CHASSE",
       "style": "neutral"
     },
     {
-      "start": 379.07,
-      "end": 380.55,
-      "text": "QUALQUER FAZENDA",
+      "start": 937.0,
+      "end": 940.0,
+      "text": "PESTE PORCINE",
       "style": "danger"
     },
     {
-      "start": 392.302,
-      "end": 394.942,
-      "text": "CAPIM BARATO",
+      "start": 964.31,
+      "end": 966.03,
+      "text": "EXPORTATIONS",
+      "style": "danger"
+    },
+    {
+      "start": 979.54,
+      "end": 980.93,
+      "text": "DOUBLES CLÔTURES",
+      "style": "neutral"
+    },
+    {
+      "start": 995.45,
+      "end": 997.01,
+      "text": "DERNIÈRE OBJECTION",
+      "style": "neutral"
+    },
+    {
+      "start": 1027.18,
+      "end": 1028.9,
+      "text": "GIBIER EN RÉGION",
       "style": "positive"
     },
     {
-      "start": 408.181,
-      "end": 410.341,
-      "text": "ESCALA INDUSTRIAL",
+      "start": 1029.808,
+      "end": 1032.408,
+      "text": "MODÈLE ALLEMAND",
+      "style": "neutral"
+    },
+    {
+      "start": 1043.81,
+      "end": 1045.49,
+      "text": "MORCEAUX NOBLES",
+      "style": "neutral"
+    },
+    {
+      "start": 1060.5,
+      "end": 1062.54,
+      "text": "SECONDE FAILLE",
+      "style": "danger"
+    },
+    {
+      "start": 1078.094,
+      "end": 1080.694,
+      "text": "CÉSIUM RADIOACTIF",
+      "style": "danger"
+    },
+    {
+      "start": 1107.97,
+      "end": 1110.17,
+      "text": "ATELIER NEMROD",
       "style": "positive"
     },
     {
-      "start": 416.341,
-      "end": 418.261,
-      "text": "PASTO RASTEIRO",
-      "style": "danger"
-    },
-    {
-      "start": 452.564,
-      "end": 455.284,
-      "text": "ALGO IMPOSSÍVEL",
-      "style": "danger"
-    },
-    {
-      "start": 473.356,
-      "end": 475.516,
-      "text": "PARECE GENIAL",
+      "start": 1131.072,
+      "end": 1133.672,
+      "text": "KEBAB DE GIBIER",
       "style": "positive"
     },
     {
-      "start": 496.315,
-      "end": 498.555,
-      "text": "DE GRAÇA",
+      "start": 1156.8,
+      "end": 1157.66,
+      "text": "ÉVITER LE GÂCHIS",
       "style": "positive"
     },
     {
-      "start": 511.891,
-      "end": 514.424,
-      "text": "ARMADILHA BRUTAL",
-      "style": "danger"
-    },
-    {
-      "start": 523.81,
-      "end": 526.797,
-      "text": "ALTÍSSIMO RISCO",
-      "style": "danger"
-    },
-    {
-      "start": 546.45,
-      "end": 548.81,
-      "text": "CABO DE AÇO",
-      "style": "neutral"
-    },
-    {
-      "start": 556.649,
-      "end": 559.036,
-      "text": "LIMITE DA FÍSICA",
-      "style": "danger"
-    },
-    {
-      "start": 591.062,
-      "end": 593.568,
-      "text": "BOMBA HIDRÁULICA",
-      "style": "neutral"
-    },
-    {
-      "start": 606.216,
-      "end": 608.376,
-      "text": "PRECISÃO CIRÚRGICA",
+      "start": 1172.6,
+      "end": 1174.28,
+      "text": "CIRCUITS COURTS",
       "style": "positive"
     },
     {
-      "start": 635.135,
-      "end": 637.815,
-      "text": "COLAPSO MUSCULAR",
+      "start": 1189.32,
+      "end": 1191.08,
+      "text": "MINUSCULE FRACTION",
       "style": "danger"
     },
     {
-      "start": 644.671,
-      "end": 646.791,
-      "text": "FÓRMULA UM",
+      "start": 1205.83,
+      "end": 1208.07,
+      "text": "RARE ET CHÈRE",
       "style": "neutral"
     },
     {
-      "start": 683.47,
-      "end": 686.07,
-      "text": "EQUIPE DE ELITE",
+      "start": 1221.57,
+      "end": 1223.38,
+      "text": "DÉGÂTS AGRICOLES",
       "style": "danger"
     },
     {
-      "start": 694.254,
-      "end": 696.054,
-      "text": "ENGENHARIA PESADA",
-      "style": "danger"
-    },
-    {
-      "start": 723.773,
-      "end": 726.493,
-      "text": "VIAJAM EM PÉ",
+      "start": 1237.33,
+      "end": 1239.09,
+      "text": "DEVANT LA CAISSE",
       "style": "neutral"
     },
     {
-      "start": 746.732,
-      "end": 749.052,
-      "text": "TETO AJUSTÁVEL",
+      "start": 1252.57,
+      "end": 1254.29,
+      "text": "ANALYSES SANITAIRES",
       "style": "neutral"
     },
     {
-      "start": 768.679,
-      "end": 771.852,
-      "text": "LOTE BARATO",
+      "start": 1269.01,
+      "end": 1270.01,
+      "text": "MARDI SOIR PRESSÉ",
+      "style": "neutral"
+    },
+    {
+      "start": 1279.432,
+      "end": 1281.832,
+      "text": "MÉGA-FERME",
+      "style": "neutral"
+    },
+    {
+      "start": 1298.231,
+      "end": 1299.804,
+      "text": "LE POULPE",
       "style": "positive"
-    },
-    {
-      "start": 781.18,
-      "end": 783.979,
-      "text": "ÚLTIMO GARGALO",
-      "style": "danger"
-    },
-    {
-      "start": 807.419,
-      "end": 810.579,
-      "text": "PADRÃO BOVINO",
-      "style": "neutral"
-    },
-    {
-      "start": 815.819,
-      "end": 817.939,
-      "text": "FORA DO PADRÃO",
-      "style": "danger"
-    },
-    {
-      "start": 836.802,
-      "end": 838.522,
-      "text": "PRODUTOS REGULARES",
-      "style": "positive"
-    },
-    {
-      "start": 859.482,
-      "end": 861.801,
-      "text": "CABEM NA LOGÍSTICA",
-      "style": "positive"
-    },
-    {
-      "start": 878.236,
-      "end": 881.009,
-      "text": "PARA O LIXO",
-      "style": "positive"
-    },
-    {
-      "start": 892.049,
-      "end": 894.689,
-      "text": "SEM COZIMENTO",
-      "style": "neutral"
-    },
-    {
-      "start": 919.096,
-      "end": 921.496,
-      "text": "TURISMO FOTOGRÁFICO",
-      "style": "positive"
-    },
-    {
-      "start": 946.455,
-      "end": 949.015,
-      "text": "ANIMAL VIVO",
-      "style": "positive"
-    },
-    {
-      "start": 955.495,
-      "end": 958.055,
-      "text": "CRISE EXPLODIR",
-      "style": "danger"
-    },
-    {
-      "start": 968.399,
-      "end": 971.519,
-      "text": "MAIS SOMBRIO",
-      "style": "danger"
-    },
-    {
-      "start": 986.838,
-      "end": 989.198,
-      "text": "FLAGRARAM",
-      "style": "danger"
-    },
-    {
-      "start": 1009.638,
-      "end": 1012.398,
-      "text": "TROCA CLANDESTINA",
-      "style": "danger"
-    },
-    {
-      "start": 1025.029,
-      "end": 1027.789,
-      "text": "ROTAS PARALELAS",
-      "style": "danger"
-    },
-    {
-      "start": 1041.909,
-      "end": 1045.029,
-      "text": "EM SILÊNCIO",
-      "style": "danger"
-    },
-    {
-      "start": 1056.988,
-      "end": 1059.868,
-      "text": "VULNERÁVEL",
-      "style": "danger"
-    },
-    {
-      "start": 1083.508,
-      "end": 1086.428,
-      "text": "ANEXO DOIS",
-      "style": "neutral"
-    },
-    {
-      "start": 1106.387,
-      "end": 1109.107,
-      "text": "NÃO PROÍBE",
-      "style": "positive"
-    },
-    {
-      "start": 1134.058,
-      "end": 1136.005,
-      "text": "RELÓGIO DA VALIDADE",
-      "style": "danger"
-    },
-    {
-      "start": 1158.818,
-      "end": 1161.445,
-      "text": "FECHA A CONTA",
-      "style": "danger"
-    },
-    {
-      "start": 1182.889,
-      "end": 1185.049,
-      "text": "MAIS RÍGIDAS",
-      "style": "danger"
-    },
-    {
-      "start": 1208.168,
-      "end": 1211.568,
-      "text": "PORTA SANITÁRIA",
-      "style": "danger"
-    },
-    {
-      "start": 1214.656,
-      "end": 1217.296,
-      "text": "SEM ANVISA",
-      "style": "neutral"
-    },
-    {
-      "start": 1229.016,
-      "end": 1230.976,
-      "text": "ACORDO SANITÁRIO",
-      "style": "neutral"
-    },
-    {
-      "start": 1262.295,
-      "end": 1264.655,
-      "text": "CANAL SANITÁRIO",
-      "style": "danger"
-    },
-    {
-      "start": 1272.583,
-      "end": 1274.703,
-      "text": "REGRA INVISÍVEL",
-      "style": "neutral"
-    },
-    {
-      "start": 1286.462,
-      "end": 1288.502,
-      "text": "RÉGUA HUMANA",
-      "style": "neutral"
-    },
-    {
-      "start": 1314.307,
-      "end": 1316.494,
-      "text": "FORA DAS PRATELEIRAS",
-      "style": "danger"
-    },
-    {
-      "start": 1337.221,
-      "end": 1339.261,
-      "text": "TRAVA SANITÁRIA",
-      "style": "neutral"
-    },
-    {
-      "start": 1354.021,
-      "end": 1355.741,
-      "text": "MEDALHAS DE OURO",
-      "style": "positive"
-    },
-    {
-      "start": 1368.18,
-      "end": 1370.9,
-      "text": "DIRETO NA MALA",
-      "style": "danger"
     }
   ]
 }
