@@ -40,7 +40,7 @@ def test_default_file_loads_and_matches_spec_values():
     assert cfg.max_cards == 1
     assert cfg.limit_clips == 0
     assert cfg.max_price_per_hour == 1.0
-    assert cfg.min_inet_mbps == 500
+    assert cfg.min_inet_mbps == 800
     assert cfg.job_deadline_min == 330
     assert cfg.gpu_max_sec is None          # берётся из профиля модели
     assert cl.load_profile_number(cfg.model_profile, "gpu_max_sec") == 10.0
@@ -107,7 +107,7 @@ def test_generate_workflow_defaults_match_config_default():
     cfg = cl.load_config()
     assert inputs["limit_clips"]["default"] == "0" and cfg.limit_clips == 0
     assert inputs["max_price_per_hour"]["default"] == "1.00" and cfg.max_price_per_hour == 1.0
-    assert inputs["min_inet_mbps"]["default"] == "500" and cfg.min_inet_mbps == 500
+    assert inputs["min_inet_mbps"]["default"] == "800" and cfg.min_inet_mbps == 800
     assert inputs["rental_type"]["default"] == "on-demand" and cfg.rental_type == "on-demand"
     # типы входов не менялись: числовые строки остаются строками, выбор остаётся выбором
     assert inputs["limit_clips"]["type"] == "string"

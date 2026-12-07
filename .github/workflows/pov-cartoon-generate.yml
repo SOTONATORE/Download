@@ -105,7 +105,7 @@ on:
       min_inet_mbps:
         description: "Минимальная скорость скачивания карты для отбора предложений, Мбит/с"
         type: string
-        default: "500"
+        default: "800"
       min_inet_up_mbps:
         description: "Минимальная скорость выгрузки карты для отбора предложений, Мбит/с"
         type: string

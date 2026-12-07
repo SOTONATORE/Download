@@ -26,7 +26,7 @@ on:
       min_inet_mbps:
         description: "Минимальная скорость входящего канала, Мбит/с"
         type: string
-        default: "500"
+        default: "800"
       max_inet_price_per_tb:
         description: "Потолок цены трафика карты, USD за ТБ"
         type: string
